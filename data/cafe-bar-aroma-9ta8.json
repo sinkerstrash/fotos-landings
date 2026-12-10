@@ -1,0 +1,78 @@
+{
+ "slug": "cafe-bar-aroma-9ta8",
+ "name": "Café Bar Aroma",
+ "city": "Almería",
+ "cat": "Café · Desayunos · Tapas",
+ "opened": "26 mar 2026",
+ "addr": "C. Javier Sanz, 11, 04004 Almería",
+ "ig": "@aromacafe.almeria",
+ "theme": {
+  "bg": "#f7f4ef",
+  "surf": "#ffffff",
+  "ink": "#151515",
+  "muted": "#5e5a55",
+  "line": "#e7e1d8",
+  "acc": "#151515",
+  "acc2": "#d9b56a",
+  "hero": "#151515",
+  "heroInk": "#ffffff"
+ },
+ "font": [
+  "DM Serif Display",
+  "DM Sans"
+ ],
+ "logo": "cafe-bar-aroma-almeria/logo.webp",
+ "hero_img": "cafe-bar-aroma-almeria/terraza.webp",
+ "tagline": "Desayunos, tardes y noches a un paso de la Rambla.",
+ "intro": "Tostadas clásicas y de autor, bowls y batidos por la mañana; tapas a mediodía y servicio ampliado los viernes.",
+ "stars": [
+  [
+   "Tostada de Lotus",
+   "Dulce, crujiente y muy de foto.",
+   "cafe-bar-aroma-almeria/tostada-lotus.webp"
+  ],
+  [
+   "Gambas",
+   "Para la tapa de mediodía.",
+   "cafe-bar-aroma-almeria/gambas.webp"
+  ],
+  [
+   "Batidos",
+   "Fríos y recién hechos.",
+   "cafe-bar-aroma-almeria/batido.webp"
+  ],
+  [
+   "Tapas de la casa",
+   "Con su salsa, para compartir.",
+   "cafe-bar-aroma-almeria/pollo.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "En plena calle Javier Sanz."
+  ],
+  [
+   "Barra",
+   "Desayunos y café."
+  ]
+ ],
+ "hours": [
+  [
+   "Desayunos",
+   "Mañanas"
+  ],
+  [
+   "Tapas",
+   "Mediodía y tarde"
+  ],
+  [
+   "Noches",
+   "Según su Instagram"
+  ]
+ ],
+ "hours_note": "Horario exacto por confirmar con vosotros.",
+ "reserve": "Reserva de mesa y pedidos por WhatsApp directamente desde la web.",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@78184385084d4b71189f8f0c24908b505b70a6bb/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "boludo-cafe-ogwr",
+ "name": "Boludo Café",
+ "city": "Almería",
+ "cat": "Café & Food argentino",
+ "opened": "jul 2026",
+ "addr": "Parque Gloria Fuertes, Almería",
+ "ig": "@boludo.cafe",
+ "theme": {
+  "bg": "#faf5ea",
+  "surf": "#ffffff",
+  "ink": "#23384f",
+  "muted": "#5b6b7c",
+  "line": "#e9e0cc",
+  "acc": "#2f4a68",
+  "acc2": "#d8a73a",
+  "hero": "#2f4a68",
+  "heroInk": "#ffffff"
+ },
+ "font": [
+  "Bricolage Grotesque",
+  "Inter"
+ ],
+ "logo": "boludo-cafe-almeria/logo.webp",
+ "hero_img": "boludo-cafe-almeria/quiosco.webp",
+ "tagline": "Un quilombo de sabores en el Parque Gloria Fuertes.",
+ "intro": "Empanadas, alfajores, crepes y café con buena onda. Carla y Thomas traen Buenos Aires y Francia a un quiosco del parque.",
+ "stars": [
+  [
+   "Crepes",
+   "Dulces y saladas, hechas en el momento.",
+   "boludo-cafe-almeria/crepe.webp"
+  ],
+  [
+   "Nuestras noches",
+   "Jueves a sábado: empanada de carne frita, entraña con chimichurri, mini choripán con salsa criolla, mini sándwich de milanesa…",
+   "boludo-cafe-almeria/noches.webp"
+  ],
+  [
+   "Carla y Thomas",
+   "Los de detrás de la barra.",
+   "boludo-cafe-almeria/carla-y-thomas.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Quiosco",
+   "En pleno Parque Gloria Fuertes."
+  ],
+  [
+   "Terraza",
+   "Al aire libre, en el parque."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "Cerrado"
+  ],
+  [
+   "Martes a viernes",
+   "8:00 – 15:00"
+  ],
+  [
+   "Sábado y domingo",
+   "9:00 – 15:00"
+  ],
+  [
+   "Jueves a sábado",
+   "También noches"
+  ]
+ ],
+ "hours_note": "Según vuestro Instagram (agosto). Desayunos hasta las 12, tapas hasta las 15.",
+ "reserve": "Pedidos y reservas por WhatsApp directamente desde la web.",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@78184385084d4b71189f8f0c24908b505b70a6bb/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

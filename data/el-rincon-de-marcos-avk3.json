@@ -1,0 +1,67 @@
+{
+ "slug": "el-rincon-de-marcos-avk3",
+ "name": "El Rincón de Marcos",
+ "city": "Almería",
+ "cat": "Café-bar",
+ "opened": "21 nov 2026",
+ "addr": "C. Celia Viñas, 12, 04001 Almería",
+ "ig": "@elrincondemarcosalmeria",
+ "theme": {
+  "bg": "#f4fbfd",
+  "surf": "#ffffff",
+  "ink": "#111111",
+  "muted": "#4d5b60",
+  "line": "#d7edf3",
+  "acc": "#1d9bbd",
+  "acc2": "#e4ca6d",
+  "hero": "#2ab9d7",
+  "heroInk": "#ffffff"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ],
+ "logo": "el-rincon-de-marcos-almeria/logo.webp",
+ "tagline": "El bar de barrio de siempre, frente al Nicolás Salmerón.",
+ "intro": "Desayunos almerienses desde las 7:00, cocina tradicional con Yessica en los fogones y noches de música en directo.",
+ "stars": [
+  [
+   "Menú Felices Fiestas · 39 €/pp",
+   "Tosta de pan de pueblo con serrano y huevo de codorniz, ensalada, pollo relleno y carne en adobo, postres caseros, bebida y cava con uvas.",
+   "el-rincon-de-marcos-almeria/menu-navidad.webp"
+  ],
+  [
+   "Música en vivo",
+   "Baladas, bachata, boleros y salsa romántica en el café-bar.",
+   "el-rincon-de-marcos-almeria/musica-en-vivo.webp"
+  ],
+  [
+   "Fritada de conejo y choto al ajillo",
+   "La cocina de siempre, para compartir."
+  ],
+  [
+   "Tostada La Matadora",
+   "Tomate, tortilla francesa, lomo en orza y lascas de parmesano."
+  ]
+ ],
+ "zones": [
+  [
+   "Barra y salón",
+   "Interior reformado entero."
+  ],
+  [
+   "Terraza",
+   "Amplia y en parte cubierta."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a sábado",
+   "7:00 – 23:00"
+  ]
+ ],
+ "hours_note": "Horario publicado en prensa; lo confirmamos con vosotros.",
+ "reserve": "Reservas por teléfono o WhatsApp: 638 46 34 46. En la web, con un botón directo.",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@78184385084d4b71189f8f0c24908b505b70a6bb/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}
