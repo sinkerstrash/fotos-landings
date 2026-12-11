@@ -1,0 +1,77 @@
+{
+ "slug": "la-clasica-cordoba-6h1p",
+ "name": "La Clásica",
+ "city": "Córdoba",
+ "cat": "Cafetería de desayunos",
+ "opened": "24 ago 2026",
+ "addr": "C. Felipe II, 28, Ciudad Jardín, 14005 Córdoba",
+ "ig": "@cafeteria.laclasica",
+ "tagline": "La Clásica, tu sitio de siempre.",
+ "intro": "Desayunos que se crean a medida en Ciudad Jardín: 7 tipos de pan y unos 30 ingredientes para montar tu tostada o tu bocadillo. También montaditos, tapas y cervezas por la tarde.",
+ "logo": "la-clasica-cordoba/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-clasica-cordoba/hero.webp",
+ "stars": [
+  [
+   "Crea tu desayuno",
+   "7 tipos de pan y unos 30 ingredientes: elige pan y relleno y móntalo a tu gusto.",
+   "la-clasica-cordoba/carta.webp"
+  ],
+  [
+   "El equipo de La Clásica",
+   "Alejandro y su equipo abrieron su sueño en el barrio donde se criaron.",
+   "la-clasica-cordoba/proyecto.webp"
+  ],
+  [
+   "Montaditos y tapas",
+   "Pequeños bocados desde 2 € y tapas para acompañar la cerveza."
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "Para desayunar o tomar una cerveza en Ciudad Jardín."
+  ],
+  [
+   "Interior",
+   "Café, tostadas y bocadillos todo el día."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes y martes",
+   "8:00 – 15:00"
+  ],
+  [
+   "Miércoles",
+   "Cerrado"
+  ],
+  [
+   "Jueves a sábado",
+   "8:00 – 15:00 y 20:00 – 23:00"
+  ],
+  [
+   "Domingo",
+   "8:00 – 15:00"
+  ]
+ ],
+ "hours_note": "Desde noviembre, los miércoles cierran para descansar, según su Instagram. Horario según ficha pública.",
+ "reserve": "Haz tu pedido por teléfono: 639 041 502. También por WhatsApp.",
+ "theme": {
+  "bg": "#f5f0e1",
+  "surf": "#fffdf5",
+  "ink": "#22301f",
+  "muted": "#5f6b57",
+  "line": "#ddd5bd",
+  "acc": "#1d3a24",
+  "acc2": "#c9a227",
+  "hero": "#16281a",
+  "heroInk": "#f0e7cf"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Jost"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

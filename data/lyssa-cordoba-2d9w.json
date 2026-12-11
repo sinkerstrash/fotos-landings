@@ -1,0 +1,71 @@
+{
+ "slug": "lyssa-cordoba-2d9w",
+ "name": "Lyssa",
+ "city": "Córdoba",
+ "cat": "All Day Café & Kitchen",
+ "opened": "oct 2026",
+ "addr": "C/ Acera Fuente de la Salud, 25, Córdoba",
+ "ig": "@lyssagastro",
+ "tagline": "La vida ocurre entre un café y otro. Haz que cuente.",
+ "intro": "Desayunos, comida y tardeo todos los días en su local de la Acera Fuente de la Salud. Cocina con obrador propio: éclairs, cinnamon rolls y tortilla con cebolla.",
+ "logo": "lyssa-cordoba/logo.webp",
+ "logo_style": "",
+ "hero_img": "lyssa-cordoba/hero.webp",
+ "stars": [
+  [
+   "Éclairs de autor",
+   "Su postre insignia, de pistacho o de frutos rojos, hecho en su obrador.",
+   "lyssa-cordoba/hero.webp"
+  ],
+  [
+   "Sándwich de pastrami",
+   "Pura tentación: pastrami, rúcula y pan tostado.",
+   "lyssa-cordoba/pastrami.webp"
+  ],
+  [
+   "La tortilla",
+   "Tortilla de patatas con cebolla. Sí, con cebolla.",
+   "lyssa-cordoba/diciembre.webp"
+  ],
+  [
+   "El equipo",
+   "El motor de todo: el equipo que levantó Lyssa desde cero.",
+   "lyssa-cordoba/equipo.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Salón",
+   "Desayunos, comidas y tardeo en un mismo sitio."
+  ],
+  [
+   "Terraza",
+   "Para el café de la mañana y el tardeo."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "Desayunos, comida y tardeo"
+  ]
+ ],
+ "hours_note": "Abiertos todos los días, según su Instagram. Horario exacto pendiente de confirmar.",
+ "reserve": "Escríbeles por Instagram: @lyssagastro.",
+ "theme": {
+  "bg": "#f8f3ea",
+  "surf": "#ffffff",
+  "ink": "#1b1712",
+  "muted": "#6d6252",
+  "line": "#e6dcc6",
+  "acc": "#8a6d2f",
+  "acc2": "#c9a25e",
+  "hero": "#141210",
+  "heroInk": "#f2e3c2"
+ },
+ "font": [
+  "Marcellus",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

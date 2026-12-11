@@ -1,0 +1,60 @@
+{
+ "slug": "desvelo-linares-3f56",
+ "name": "Desvelo Coffee & Tardeo",
+ "city": "Linares",
+ "cat": "Cafetería y tardeo",
+ "opened": "5 dic 2026",
+ "addr": "Calle Nueva, 14, 23700 Linares, Jaén",
+ "ig": "@desvelocoffe",
+ "tagline": "Café, desayunos y tardeo.",
+ "intro": "Cafetería recién abierta en la calle Nueva de Linares: café, desayunos y tardeo en un local con pared de piedra y el logo en dorado. También tienen el Club Desvelo Lovers, con desayunos y recompensas para los habituales.",
+ "logo": "desvelo-linares/logo.webp",
+ "logo_style": "",
+ "hero_img": "desvelo-linares/hero.webp",
+ "stars": [
+  [
+   "Desvélate",
+   "Algo especial estaba a punto de llegar… y ya ha llegado: Desvelo abrió el 5 de diciembre.",
+   "desvelo-linares/teaser.webp"
+  ],
+  [
+   "La apertura",
+   "Abrieron el 5 de diciembre a las 16:00 h en Calle Nueva 14, Linares.",
+   "desvelo-linares/anuncio.webp"
+  ],
+  [
+   "Club Desvelo Lovers",
+   "Desayunos, sorpresas y recompensas especiales para los del club."
+  ]
+ ],
+ "zones": [
+  [
+   "El local",
+   "Mesas redondas y ambiente cálido en la calle Nueva."
+  ],
+  [
+   "Tardeo",
+   "Café y copas para alargar la tarde en Linares."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario pendiente de confirmar: todavía no lo publican en su Instagram.",
+ "reserve": "Escríbeles por Instagram: @desvelocoffe",
+ "theme": {
+  "bg": "#eef3e4",
+  "surf": "#ffffff",
+  "ink": "#22361f",
+  "muted": "#5a6b52",
+  "line": "#d5e0c6",
+  "acc": "#2c4a2a",
+  "acc2": "#c9a24b",
+  "hero": "#22361f",
+  "heroInk": "#f2ead2"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

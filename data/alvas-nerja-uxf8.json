@@ -1,0 +1,74 @@
+{
+ "slug": "alvas-nerja-uxf8",
+ "name": "Alva's Brunch & Bubbles",
+ "city": "Nerja",
+ "cat": "Brunch y burbujas",
+ "opened": "jun 2026",
+ "addr": "Paseo Burriana, 5, 29780 Nerja, Málaga",
+ "ig": "@alvas_nerja",
+ "tagline": "It's BRUNCH O'CLOCK!",
+ "intro": "Tu nuevo rincón favorito para el brunch en Nerja, junto a la playa Burriana: fruta fresca, pancakes, shakshuka y burbujas, de martes a domingo de 10:00 a 17:00. Desde octubre, también cenas de viernes a domingo.",
+ "logo": "alvas-nerja/logo.webp",
+ "logo_style": "",
+ "hero_img": "alvas-nerja/hero.webp",
+ "stars": [
+  [
+   "El plato de fruta de Alva's",
+   "Fruta fresca de temporada junto a la playa Burriana.",
+   "alvas-nerja/fruit-plate.webp"
+  ],
+  [
+   "Albóndigas suecas de la abuela",
+   "Mormors köttbullar: el especial semanal con puré y pepino encurtido.",
+   "alvas-nerja/meatballs.webp"
+  ],
+  [
+   "Shakshuka con feta",
+   "Huevos en salsa de tomate con feta y perejil fresco.",
+   "alvas-nerja/shakshuka.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Brunch frente al paseo de Burriana, a un paso de la playa."
+  ],
+  [
+   "Eventos",
+   "Reserva el restaurante para tu próximo evento: escríbeles por Instagram."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a domingo",
+   "10:00 – 17:00"
+  ],
+  [
+   "Viernes a domingo",
+   "19:00 – 23:00 (cenas, desde octubre)"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram y Google.",
+ "reserve": "Escríbeles por Instagram (@alvas_nerja) o por correo: alvagsson2004@gmail.com.",
+ "theme": {
+  "bg": "#fbf3e8",
+  "surf": "#ffffff",
+  "ink": "#3d2c22",
+  "muted": "#8a7568",
+  "line": "#eadfc9",
+  "acc": "#c96f4a",
+  "acc2": "#7fa88f",
+  "hero": "#43302a",
+  "heroInk": "#fbeedc"
+ },
+ "font": [
+  "Playfair Display",
+  "Jost"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

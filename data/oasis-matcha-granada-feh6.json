@@ -1,0 +1,71 @@
+{
+ "slug": "oasis-matcha-granada-feh6",
+ "name": "Oasis Matcha",
+ "city": "Granada",
+ "cat": "Matcha, café y bakery",
+ "opened": "14 nov 2026",
+ "addr": "C. San Juan de Dios, 20, Granada",
+ "ig": "@oasisspain_",
+ "tagline": "Start with matcha!",
+ "intro": "Matcha, café y bakery en la calle San Juan de Dios, abierto el 14 de noviembre de 2026. Matcha premium, matcha con pistacho, ube y repostería recién horneada, en un local pequeño y luminoso junto a la iglesia de San Juan de Dios.",
+ "logo": "oasis-matcha-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "oasis-matcha-granada/hero.webp",
+ "stars": [
+  [
+   "Matcha & pistacho",
+   "Matcha con pistacho, uno de sus rituales favoritos.",
+   "oasis-matcha-granada/hero.webp"
+  ],
+  [
+   "Matcha y ube",
+   "Del matcha al ube: descubre tu nuevo ritual en OASIS.",
+   "oasis-matcha-granada/matcha-ube.webp"
+  ],
+  [
+   "Matcha time",
+   "Matcha helado y café para llevar, con el sello OASIS.",
+   "oasis-matcha-granada/matcha-time.webp"
+  ],
+  [
+   "El local",
+   "Un rincón luminoso en San Juan de Dios para parar y respirar.",
+   "oasis-matcha-granada/matcha-latte.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Matcha",
+   "Matcha premium, caliente o helado, solo o con pistacho y ube."
+  ],
+  [
+   "Bakery",
+   "Repostería recién horneada para acompañar."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario pendiente de confirmar; consulta su Instagram.",
+ "reserve": "Pásate por el local o escríbeles por Instagram (@oasisspain_).",
+ "theme": {
+  "bg": "#f4f6ee",
+  "surf": "#ffffff",
+  "ink": "#1e2e1a",
+  "muted": "#5f7058",
+  "line": "#dde3d2",
+  "acc": "#2f5d33",
+  "acc2": "#8fae6b",
+  "hero": "#1e2e1a",
+  "heroInk": "#f4f6ee"
+ },
+ "font": [
+  "Marcellus",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "calma-fuengirola-kk5p",
+ "name": "Calma Specialty Coffee Bar",
+ "city": "Fuengirola",
+ "cat": "Café de especialidad y cócteles",
+ "opened": "abr 2026",
+ "addr": "P.º Marítimo Rey de España, 115, Bajo 8, 29640 Fuengirola, Málaga",
+ "ig": "@calma_torreblanca",
+ "tagline": "Por la mañana café; por la tarde ron.",
+ "intro": "Café de especialidad junto a la playa de Torreblanca, en Fuengirola: espresso, matcha y café de origen —Etiopía o Colombia— por la mañana, y cócteles como el Espresso Martini por la tarde. Abrió en abril de 2026.",
+ "logo": "calma-fuengirola/logo.webp",
+ "logo_style": "",
+ "hero_img": "calma-fuengirola/hero.webp",
+ "stars": [
+  [
+   "Café de origen, Etiopía o Colombia",
+   "Granos seleccionados, también para llevar a casa.",
+   "calma-fuengirola/favoritos.webp"
+  ],
+  [
+   "Specialty Espresso Martini",
+   "El café se convierte en cóctel cuando cae la tarde.",
+   "calma-fuengirola/espresso-martini.webp"
+  ],
+  [
+   "Avo toast",
+   "El esencial del brunch, con ensalada fresca.",
+   "calma-fuengirola/avo-toast.webp"
+  ],
+  [
+   "Iced strawberry matcha latte",
+   "Matcha con fresa, para tomar junto a la playa.",
+   "calma-fuengirola/matcha.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Junto a la playa",
+   "A unos pasos de la arena de Torreblanca, en el paseo marítimo."
+  ],
+  [
+   "De la mañana a la tarde",
+   "Café por la mañana, cócteles por la tarde: el día entero en Calma."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a domingo",
+   "09:00 – 17:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según Google; pendiente de confirmar.",
+ "reserve": "Escríbeles por Instagram (@calma_torreblanca) o pásate por el paseo marítimo de Torreblanca.",
+ "theme": {
+  "bg": "#f6f3ea",
+  "surf": "#ffffff",
+  "ink": "#1e2b1f",
+  "muted": "#6d7a68",
+  "line": "#dde0cd",
+  "acc": "#1f4d2e",
+  "acc2": "#c8a24a",
+  "hero": "#14261a",
+  "heroInk": "#eef3df"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

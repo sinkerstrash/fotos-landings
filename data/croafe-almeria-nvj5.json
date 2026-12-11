@@ -1,0 +1,77 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "croafe-almeria-nvj5",
+ "name": "CROAFÉ",
+ "city": "Almería",
+ "cat": "Cafetería takeaway de café y croasanes",
+ "opened": "29 ene 2026",
+ "addr": "C/ Hermanos Machado, 18, 04004 Almería",
+ "ig": "@croafecoffee",
+ "tagline": "Buen café, mucho croasan y cero postureo. A nuestra manera.",
+ "intro": "CROAFÉ abrió el 29 de enero de 2026 en la calle Hermanos Machado. Cafetería solo para llevar: café de especialidad tostado en La Mojonera por By Alex Coffee Roaster, matcha, mocha y mucha bollería artesanal. Admite perros.",
+ "logo": "croafe-almeria/logo.webp",
+ "logo_style": "",
+ "hero_img": "croafe-almeria/hero.webp",
+ "stars": [
+  [
+   "Iced latte",
+   "Su producto más vendido: 3,50 €. Fresco, suave y para llevar.",
+   "croafe-almeria/iced-latte.webp"
+  ],
+  [
+   "Café para llevar",
+   "Café de especialidad en vaso, tostado en La Mojonera.",
+   "croafe-almeria/dia-cafe.webp"
+  ],
+  [
+   "Combo Estudio",
+   "Latte o kids latte + bollería a elegir (croasán, donut o napolitana) por 3,80 €."
+  ],
+  [
+   "Matcha y mocha",
+   "Matcha, mocha y chocolate casero, también para llevar."
+  ]
+ ],
+ "zones": [
+  [
+   "Para llevar",
+   "Sin mesas: pides en barra y te lo llevas. Café, croasanes y bollería."
+  ],
+  [
+   "Café de especialidad",
+   "Café tostado por By Alex Coffee Roaster, en La Mojonera."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "9:00 – 14:00 · 16:30 – 20:00"
+  ],
+  [
+   "Sábado",
+   "10:00 – 14:00"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario con fuentes en conflicto: unos directorios dan tardes de lunes a viernes y otros solo mañanas. Pendiente de confirmar.",
+ "reserve": "Pide por WhatsApp al 614 05 48 32 o pásate por C/ Hermanos Machado, 18.",
+ "theme": {
+  "bg": "#f4f1e8",
+  "surf": "#ffffff",
+  "ink": "#2e2a22",
+  "muted": "#6f6a5c",
+  "line": "#ddd6c2",
+  "acc": "#5f7050",
+  "acc2": "#b07a45",
+  "hero": "#33402c",
+  "heroInk": "#f2efe3"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

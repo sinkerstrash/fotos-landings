@@ -1,0 +1,67 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "luma-almeria-n1n4",
+ "name": "LUMA",
+ "city": "Almería",
+ "cat": "Cafetería y pastelería",
+ "opened": "18 oct 2026",
+ "addr": "Ctra. del Maní, 7, Almería (Los Molinos)",
+ "ig": "@luma.almeria",
+ "tagline": "Café, dulces y buenos momentos.",
+ "intro": "LUMA Cafetería-Pastelería celebró su gran apertura el domingo 18 de octubre de 2026 en Los Molinos. Café de especialidad, matcha con jalea, bollería artesanal y desayunos especiales.",
+ "logo": "luma-almeria/logo.webp",
+ "logo_style": "",
+ "hero_img": "luma-almeria/hero.webp",
+ "stars": [
+  [
+   "Café de especialidad",
+   "Café de especialidad con latte art, el corazón de LUMA."
+  ],
+  [
+   "Matcha con jalea",
+   "Su matcha con jalea, uno de los reclamos de la apertura."
+  ],
+  [
+   "Bollería artesanal",
+   "Cruasanes, napolitanas y dulces hechos en su obrador."
+  ],
+  [
+   "Desayunos especiales",
+   "Tostadas, bowls de fruta y desayunos para empezar bien el día."
+  ]
+ ],
+ "zones": [
+  [
+   "Desayunos",
+   "Café de especialidad, matcha y bollería artesanal desde por la mañana."
+  ],
+  [
+   "Meriendas",
+   "Dulces y bebidas frías para la tarde en Los Molinos."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario pendiente de confirmar: no publicado en su Instagram.",
+ "reserve": "Pásate por Ctra. del Maní, 7 o escríbeles por WhatsApp al 603 92 98 20.",
+ "theme": {
+  "bg": "#f6f3ea",
+  "surf": "#ffffff",
+  "ink": "#22302e",
+  "muted": "#5f7268",
+  "line": "#ddd8c4",
+  "acc": "#2f6f6a",
+  "acc2": "#6b7c3f",
+  "hero": "#1d3a37",
+  "heroInk": "#eef4ef"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Inter"
+ ]
+}

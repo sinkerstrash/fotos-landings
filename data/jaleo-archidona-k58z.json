@@ -1,0 +1,78 @@
+{
+ "slug": "jaleo-archidona-k58z",
+ "name": "Jaleo",
+ "city": "Archidona",
+ "cat": "Café, copas y molletes",
+ "opened": "3 sep 2026",
+ "addr": "C. Nueva, 53, 29300 Archidona, Málaga",
+ "ig": "@jaleoarchidona",
+ "tagline": "El tardeo de Archidona.",
+ "intro": "Café, copas y molletes en la calle Nueva de Archidona: cocina abierta todo el día, el mollete “Cipote” como estrella —ventresca de atún, carne mechá, pastrami o campero— y tardeo con música. Abrió sus puertas en septiembre de 2026.",
+ "logo": "jaleo-archidona/logo.webp",
+ "logo_style": "",
+ "hero_img": "jaleo-archidona/hero.webp",
+ "stars": [
+  [
+   "El Cipote Campero",
+   "Tan largo como un día sin pan y tan rico como un buen mollete.",
+   "jaleo-archidona/cipote-campero.webp"
+  ],
+  [
+   "El Cipote, su mollete estrella",
+   "Ventresca de atún, carne mechá, pastrami, caballa, hot dog o campero.",
+   "jaleo-archidona/cipote.webp"
+  ],
+  [
+   "El tardeo, con copa en mano",
+   "Cócteles y buen ambiente para alargar la tarde en Archidona.",
+   "jaleo-archidona/refrescate.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Café, copas y picoteo a cualquier hora."
+  ],
+  [
+   "Tardeo",
+   "Música y copas para terminar el día sin prisa."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles y jueves",
+   "17:00 – 00:00"
+  ],
+  [
+   "Viernes y sábado",
+   "13:00 – 01:00"
+  ],
+  [
+   "Domingo",
+   "13:00 – 00:00"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Escríbeles por Instagram (@jaleoarchidona) o pásate por la calle Nueva, 53.",
+ "theme": {
+  "bg": "#fbf4ec",
+  "surf": "#ffffff",
+  "ink": "#2e1a14",
+  "muted": "#8a6f63",
+  "line": "#ecd9c8",
+  "acc": "#8c1f28",
+  "acc2": "#d9a441",
+  "hero": "#3a1512",
+  "heroInk": "#fbeed3"
+ },
+ "font": [
+  "DM Serif Display",
+  "Manrope"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

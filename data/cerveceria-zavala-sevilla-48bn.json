@@ -1,0 +1,72 @@
+{
+ "slug": "cerveceria-zavala-sevilla-48bn",
+ "name": "Cervecería Zavala",
+ "city": "Sevilla",
+ "cat": "Cervecería de barrio",
+ "opened": "abr 2026",
+ "addr": "C. Diego Angulo Íñiguez, 8, 41018 Sevilla",
+ "ig": "@cerv_zavala",
+ "tagline": "Cervecería de barrio en Nervión, con tapas contundentes.",
+ "intro": "Cervecería nueva en Nervión, a un paso del Sánchez-Pizjuán: cocina mediterránea informal para compartir, cerveza bien tirada y montaditos a 3,95 €. Tablas ibéricas, gildas y un local moderno que no pierde el aire de bar de barrio.",
+ "stars": [
+  [
+   "Gildas y aperitivos",
+   "Gildas, huevos rellenos, papas aliñás o ensaladilla de langostino, a 2,50–3,50 €."
+  ],
+  [
+   "Montaditos",
+   "Pollo dorado, pringá con huevo frito, carne mechá o gambas con alioli, a 3,95 €."
+  ],
+  [
+   "Tabla surtida ibérica",
+   "Para compartir, a 19,50 €. También tabla de queso a 12,95 €."
+  ],
+  [
+   "La cervecería",
+   "Microcemento gris, mesas altas de madera y ratán: moderna, pero de barrio."
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Cerveza bien tirada y tapeo para compartir."
+  ],
+  [
+   "Interior",
+   "Mesas altas y ambiente sevillista, a un paso del Sánchez-Pizjuán."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a jueves",
+   "13:00 – 17:00 / 20:00 – 24:00"
+  ],
+  [
+   "Viernes a domingo",
+   "13:00 – 24:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google.",
+ "reserve": "Reserva por WhatsApp 692 20 21 06.",
+ "theme": {
+  "bg": "#f6f3ee",
+  "surf": "#ffffff",
+  "ink": "#232323",
+  "muted": "#63605a",
+  "line": "#e2ddd2",
+  "acc": "#1f4d3a",
+  "acc2": "#c9a227",
+  "hero": "#232323",
+  "heroInk": "#f2ead8"
+ },
+ "font": [
+  "Montserrat",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

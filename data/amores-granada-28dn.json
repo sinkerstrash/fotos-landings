@@ -1,0 +1,66 @@
+{
+ "slug": "amores-granada-28dn",
+ "name": "Amore's Granada",
+ "city": "Granada",
+ "cat": "Cafetería de zumos y frappuccinos",
+ "opened": "ago 2026",
+ "addr": "C. Gracia, 7, Granada",
+ "ig": "@amores.granada",
+ "tagline": "Zumos naturales, frappuccinos y matcha.",
+ "intro": "Cafetería de zumos naturales y frappuccinos en la calle Gracia, abierta en agosto de 2026. Zumos 100% naturales, frappuccinos, smoothies, matcha y tartas caseras, en un local pequeño y con mucho amor. También pet friendly.",
+ "logo": "amores-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "amores-granada/hero.webp",
+ "stars": [
+  [
+   "Frappuccino Baileys Pasas",
+   "Su frappuccino más pedido, con nata y chocolate.",
+   "amores-granada/hero.webp"
+  ],
+  [
+   "Zumos 100% naturales",
+   "Frescura natural: sabor, color y frescura en cada sorbo.",
+   "amores-granada/zumos.webp"
+  ],
+  [
+   "Café con leche",
+   "Un buen café con leche, con el aroma recién hecho.",
+   "amores-granada/cafe-leche.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Para llevar",
+   "Take away: zumos, frappuccinos y café para llevar."
+  ],
+  [
+   "Desayunos y meriendas",
+   "Tartas caseras, matcha y smoothies a cualquier hora."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario pendiente de confirmar; consulta su Instagram.",
+ "reserve": "Pásate por el local o escríbeles por Instagram (@amores.granada).",
+ "theme": {
+  "bg": "#fbf3f0",
+  "surf": "#ffffff",
+  "ink": "#2b2320",
+  "muted": "#7a6560",
+  "line": "#eedcd6",
+  "acc": "#a63d57",
+  "acc2": "#d9a441",
+  "hero": "#2b2320",
+  "heroInk": "#fbf3f0"
+ },
+ "font": [
+  "Great Vibes",
+  "Jost"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

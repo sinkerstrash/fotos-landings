@@ -1,0 +1,70 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-pelota-aguadulce-sz0i",
+ "name": "La Pelota",
+ "city": "Aguadulce, Roquetas de Mar",
+ "cat": "Café brunch y comida cubana",
+ "opened": "9 mar 2026",
+ "addr": "C/ Las Vegas, 2, 04720 Aguadulce, Roquetas de Mar, Almería",
+ "ig": "@somos_la_pelota_",
+ "tagline": "Brunch, comida cubana y música en vivo en Aguadulce.",
+ "intro": "La Pelota Café abrió en 2026 en Aguadulce (empresa constituida el 9 de marzo de 2026). Brunch y comida cubana con música en vivo, y Primer Premio al Desayuno de Roquetas de Mar 2026.",
+ "logo": "la-pelota-aguadulce/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-pelota-aguadulce/hero.webp",
+ "stars": [
+  [
+   "Fritura de malanga con miel",
+   "Croquetas crujientes de malanga con miel, uno de sus platos cubanos.",
+   "la-pelota-aguadulce/hero.webp"
+  ],
+  [
+   "El Capitolio",
+   "Tosta con carne a la brasa, huevo revuelto y aguacate. Un símbolo, como el de La Habana.",
+   "la-pelota-aguadulce/capitolio.webp"
+  ],
+  [
+   "Cheesecake de mango y coco",
+   "Tarta de queso con mango y coco, el dulce de la casa.",
+   "la-pelota-aguadulce/dulce-vida.webp"
+  ],
+  [
+   "Tamal cubano y ropa vieja",
+   "La Matancera: ropa vieja cubana y tamal, dos clásicos de su carta."
+  ]
+ ],
+ "zones": [
+  [
+   "Brunch",
+   "Desayunos premiados y brunch cubano, con café de especialidad."
+  ],
+  [
+   "Música en vivo",
+   "Conciertos y coctelería cubana: el plan de tarde en Aguadulce."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a domingo",
+   "8:00 – 16:00"
+  ]
+ ],
+ "hours_note": "Horario con fuentes en conflicto: unos directorios dan 8:00–16:00 de lunes a domingo con miércoles cerrado y otros 7:00–17:00 todos los días. Pendiente de confirmar.",
+ "reserve": "Reserva por teléfono 850 985 669 o por Instagram @somos_la_pelota_.",
+ "theme": {
+  "bg": "#f7f1e3",
+  "surf": "#ffffff",
+  "ink": "#17130c",
+  "muted": "#6d5f43",
+  "line": "#e5d9b8",
+  "acc": "#a67c00",
+  "acc2": "#d4a017",
+  "hero": "#14100a",
+  "heroInk": "#f5e6c4"
+ },
+ "font": [
+  "DM Serif Display",
+  "Inter"
+ ]
+}

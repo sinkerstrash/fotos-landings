@@ -1,0 +1,74 @@
+{
+ "slug": "makanao-torremolinos-030p",
+ "name": "Makanao Café Bar",
+ "city": "Torremolinos",
+ "cat": "Café bar venezolano y fútbol",
+ "opened": "24 jun 2026",
+ "addr": "C. Jamaica, 2, Local 9, 29620 Torremolinos, Málaga",
+ "ig": "@makanao.cafe",
+ "tagline": "Cafés, copas y sabor venezolano.",
+ "intro": "Café bar venezolano en Torremolinos: desayunos, empanaditas, salchipapa, arepas y la Súper Makanao, con el fútbol siempre en pantalla y paella gratis los domingos con tu consumición. Abrió el 24 de junio de 2026.",
+ "logo": "makanao-torremolinos/logo.webp",
+ "logo_style": "",
+ "hero_img": "makanao-torremolinos/hero.webp",
+ "stars": [
+  [
+   "La salchipapa",
+   "Crujientes papas fritas, chorizo, carne y maíz: el antojo perfecto para compartir.",
+   "makanao-torremolinos/salchipapa.webp"
+  ],
+  [
+   "Empanaditas venezolanas",
+   "Crujientes por fuera, jugosas por dentro y hechas al momento.",
+   "makanao-torremolinos/empanaditas.webp"
+  ],
+  [
+   "Paella gratis los domingos",
+   "Cada domingo, con tu consumición, la tapa de paella va por la casa.",
+   "makanao-torremolinos/paella.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Cafés, copas y picoteo venezolano a cualquier hora."
+  ],
+  [
+   "El fútbol",
+   "Todos los partidos en pantalla grande: en Makanao se vive todo el fútbol."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "10:30 – 00:00"
+  ],
+  [
+   "Sábado",
+   "12:00 – 03:00"
+  ],
+  [
+   "Domingo",
+   "11:30 – 22:30"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Escríbeles por Instagram (@makanao.cafe) o pásate por la calle Jamaica, 2, local 9.",
+ "theme": {
+  "bg": "#fff6e8",
+  "surf": "#ffffff",
+  "ink": "#26221c",
+  "muted": "#7d7264",
+  "line": "#f0dfc2",
+  "acc": "#e86a1c",
+  "acc2": "#0e7c7b",
+  "hero": "#20312e",
+  "heroInk": "#ffe9c9"
+ },
+ "font": [
+  "Titan One",
+  "Poppins"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

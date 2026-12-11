@@ -1,0 +1,79 @@
+{
+ "slug": "jamando-sevilla-bmi5",
+ "name": "Jamando",
+ "city": "Sevilla",
+ "cat": "Cervecería · Jamón asado",
+ "opened": "oct 2026",
+ "addr": "Av. San Francisco Javier, 15, Local 1, 41005 Sevilla",
+ "ig": "@somosjamando",
+ "tagline": "Por jamón al arte.",
+ "intro": "El mejor Fast Good de Sevilla: jamón asado en espeto vertical a la vista, arroz seco de jamón asado al oloroso los domingos, bomba de pato y croquetas gourmet. Tres emprendedores sevillanos detrás del mostrador.",
+ "logo": "jamando-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "jamando-sevilla/hero.webp",
+ "stars": [
+  [
+   "Jamón asado",
+   "Asado en espeto vertical, a la vista, y cortado al momento.",
+   "jamando-sevilla/hero.webp"
+  ],
+  [
+   "Arroz seco de jamón asado",
+   "Al oloroso, todos los domingos desde las 14:00.",
+   "jamando-sevilla/arroz.webp"
+  ],
+  [
+   "Bomba de pato",
+   "Tosta crujiente de foie a la plancha con escamas de sal.",
+   "jamando-sevilla/bomba.webp"
+  ],
+  [
+   "El top 3",
+   "Jamandito (3,50 €), brioche del crimen (5,50 €) y tacos en busca y captura (6 €).",
+   "jamando-sevilla/top3.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "El espeto vertical de jamón asado, a la vista."
+  ],
+  [
+   "Domingos",
+   "Arroz seco de jamón asado al oloroso desde las 14:00."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "12:00 – 16:00"
+  ],
+  [
+   "Martes a sábado",
+   "12:00 – 00:00"
+  ],
+  [
+   "Domingo",
+   "12:00 – 17:00"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Pásate directamente o escríbeles por Instagram (@somosjamando).",
+ "theme": {
+  "bg": "#f7f1e6",
+  "surf": "#ffffff",
+  "ink": "#1a1512",
+  "muted": "#6e6259",
+  "line": "#e8dcc8",
+  "acc": "#c8102e",
+  "acc2": "#b8860b",
+  "hero": "#111111",
+  "heroInk": "#f7ead0"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

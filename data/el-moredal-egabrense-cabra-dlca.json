@@ -1,0 +1,77 @@
+{
+ "slug": "el-moredal-egabrense-cabra-dlca",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "name": "El Moredal Egabrense",
+ "city": "Cabra",
+ "cat": "Panadería, cafetería y bar de copas",
+ "opened": "26 sep 2026",
+ "addr": "Av. Pedro Iglesias, Cabra, Córdoba",
+ "ig": "@el.moredal_egabrense",
+ "tagline": "Bar · Terraza · Buen ambiente",
+ "intro": "Panadería, cafetería y bar de copas en Cabra. Abrió el 26 de septiembre de 2026 con su gran inauguración y su arroz como novedad: tostadas y pan por la mañana, tapas y croissants al mediodía y copas por la noche.",
+ "logo": "el-moredal-egabrense-cabra/logo.webp",
+ "logo_style": "",
+ "hero_img": "el-moredal-egabrense-cabra/hero.webp",
+ "stars": [
+  [
+   "Sábado de alitas",
+   "Alitas fritas con tu cerveza, el plan del sábado.",
+   "el-moredal-egabrense-cabra/alitas.webp"
+  ],
+  [
+   "Carne en salsa de almendra",
+   "El plato perfecto para el sábado, con su cerveza bien fría.",
+   "el-moredal-egabrense-cabra/carne-almendra.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Panadería",
+   "Pan y tostadas desde las 6:30 de la mañana."
+  ],
+  [
+   "Barra y terraza",
+   "Tapas, croissants y buen ambiente."
+  ],
+  [
+   "Noches",
+   "Viernes y sábado, copas hasta el cierre."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "desde las 6:30"
+  ],
+  [
+   "Sábado",
+   "desde las 7:30"
+  ],
+  [
+   "Tardes martes a jueves",
+   "17:30 – 20:30"
+  ],
+  [
+   "Viernes y sábado",
+   "desde las 18:00 y copas hasta el cierre"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram; el domingo no está publicado.",
+ "reserve": "Venid directamente o escribidnos por Instagram @el.moredal_egabrense",
+ "theme": {
+  "bg": "#f4f8fc",
+  "surf": "#ffffff",
+  "ink": "#12263f",
+  "muted": "#5b6b7d",
+  "line": "#d7e2ee",
+  "acc": "#1d4a7a",
+  "acc2": "#e8a13c",
+  "hero": "#16355f",
+  "heroInk": "#f2f6fb"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

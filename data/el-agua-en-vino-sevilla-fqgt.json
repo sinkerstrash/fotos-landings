@@ -1,0 +1,75 @@
+{
+ "slug": "el-agua-en-vino-sevilla-fqgt",
+ "name": "El Agua en Vino",
+ "city": "Sevilla",
+ "cat": "Tasca de Triana",
+ "opened": "jul 2026",
+ "addr": "C. San Jorge, 9, Triana, 41010 Sevilla",
+ "ig": "@elaguaenvino_tascadetriana",
+ "tagline": "No hace falta ser de Triana para quererla.",
+ "intro": "Tasca trianera de Nacho Zamudio: tapeo clásico servido como manda, con solomillo al whisky, gilda de atún ahumado y chuletitas de conejo al ajillo. No hacen reservas.",
+ "logo": "el-agua-en-vino-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "el-agua-en-vino-sevilla/solomillo.webp",
+ "stars": [
+  [
+   "Solomillo al whisky",
+   "Carne, ajo y una salsa que en Sevilla no necesita explicaciones.",
+   "el-agua-en-vino-sevilla/solomillo.webp"
+  ],
+  [
+   "Gilda de atún ahumado",
+   "Atún ahumado, aceituna y piparra en un solo bocado.",
+   "el-agua-en-vino-sevilla/atun.webp"
+  ],
+  [
+   "Chuletitas de conejo al ajillo",
+   "Se cogen por el hueso. Para eso está.",
+   "el-agua-en-vino-sevilla/chuletitas.webp"
+  ],
+  [
+   "La tasca entre dos mesas",
+   "El minuto de sentarse a una mesa y pedir al centro.",
+   "el-agua-en-vino-sevilla/tasca.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "El tapeo clásico de Triana, de pie en la barra."
+  ],
+  [
+   "Mesa",
+   "Ensaladilla al Compás, pijotas fritas o garbanzos con calamares para compartir."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a domingo",
+   "12:00 – 16:30 / 20:30 – 00:00"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "No realizan reservas: se atiende por orden de llegada.",
+ "theme": {
+  "bg": "#faf6ef",
+  "surf": "#ffffff",
+  "ink": "#2b2320",
+  "muted": "#6b5d55",
+  "line": "#e8ddd2",
+  "acc": "#7a2233",
+  "acc2": "#22304a",
+  "hero": "#7a2233",
+  "heroInk": "#f8ecec"
+ },
+ "font": [
+  "Playfair Display",
+  "DM Sans"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

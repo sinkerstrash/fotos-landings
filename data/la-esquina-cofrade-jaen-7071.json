@@ -1,0 +1,68 @@
+{
+ "slug": "la-esquina-cofrade-jaen-7071",
+ "name": "La Esquina Cofrade",
+ "city": "Jaén",
+ "cat": "Taberna cofrade",
+ "opened": "jun 2026",
+ "addr": "Calle Muñoz Garnica, 1, 23001 Jaén",
+ "ig": "@esquinacofradejaen",
+ "tagline": "La esencia de la Semana Santa durante todo el año.",
+ "intro": "Taberna en la calle Muñoz Garnica de Jaén que vive la Semana Santa todo el año: vinos, gastronomía y tradición cofrade. Abrió en junio de 2026 con una carta que mezcla clásicos jiennenses y bocados de autor: pulpo a la brasa, burrata de la huerta, baos, rabo de toro y gildas de La Rioja.",
+ "logo": "la-esquina-cofrade-jaen/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-esquina-cofrade-jaen/hero.webp",
+ "stars": [
+  [
+   "Burrata de la huerta",
+   "Con tomate y almendra, fresca del patio.",
+   "la-esquina-cofrade-jaen/burrata.webp"
+  ],
+  [
+   "Pan bao",
+   "De carrillera de cerdo o de pollo asado con salsa de yogur.",
+   "la-esquina-cofrade-jaen/baos.webp"
+  ],
+  [
+   "Rabo de toro",
+   "El clásico, con patatas.",
+   "la-esquina-cofrade-jaen/rabo-toro.webp"
+  ],
+  [
+   "La carta",
+   "Ensaladilla rusa, torreznos de Soria, tartar de atún, anchoa del Cantábrico y jamón ibérico con queso viejo de Levasa.",
+   "la-esquina-cofrade-jaen/carta.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La taberna",
+   "Fotos cofrades, túnicas y flores: la Semana Santa, todo el año.",
+   "la-esquina-cofrade-jaen/local.webp"
+  ]
+ ],
+ "hours": [
+  [
+   "Jueves a domingo",
+   "Abierto"
+  ]
+ ],
+ "hours_note": "Abren de jueves a domingo según su Instagram; en Feria de San Lucas abren todos los días. Horario de cocina pendiente de confirmar.",
+ "reserve": "Reserva por teléfono o WhatsApp: 600 44 33 09 (también 692 73 72 31)",
+ "theme": {
+  "bg": "#f6efe3",
+  "surf": "#fffdf7",
+  "ink": "#1c1512",
+  "muted": "#6f5f52",
+  "line": "#e3d5bd",
+  "acc": "#8a6d1f",
+  "acc2": "#7a1f2b",
+  "hero": "#14100c",
+  "heroInk": "#f2e3c2"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

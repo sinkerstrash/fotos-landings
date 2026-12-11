@@ -1,0 +1,74 @@
+{
+ "slug": "lunares-antequera-wskk",
+ "name": "Tasca Lunares",
+ "city": "Antequera",
+ "cat": "Tasca de cocina casera y vinos",
+ "opened": "9 jul 2026",
+ "addr": "C. Infante Don Fernando, 9, 29200 Antequera, Málaga",
+ "ig": "@lunaresatq",
+ "tagline": "Con vino, sensaciones y ratitos.",
+ "intro": "Tasca informal en pleno centro de Antequera, con la cocina casera de la madre de su dueña María Barrio: flamenquín, encurtidos caseros y cinta de lomo, y terraza con vistas al casco histórico. Abrió en julio de 2026 y admite animalillos educados.",
+ "logo": "lunares-antequera/logo.webp",
+ "logo_style": "",
+ "hero_img": "lunares-antequera/hero.webp",
+ "stars": [
+  [
+   "Así nace Lunares",
+   "Un rincón sencillo y con mimo en el centro de Antequera.",
+   "lunares-antequera/asi-nace.webp"
+  ],
+  [
+   "Cinta de lomo, como en casa",
+   "Especias, tiempo y el secreto de la madre de María.",
+   "lunares-antequera/cinta-lomo.webp"
+  ],
+  [
+   "Terraza con vistas",
+   "Las vistas las pone Antequera: cerveza fría, buen vino y cocina de toda la vida.",
+   "lunares-antequera/terraza.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Tapas y raciones para compartir, con vinos de la tierra."
+  ],
+  [
+   "Terraza",
+   "Al fresco, con vistas al casco histórico de Antequera."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes y miércoles",
+   "20:00 – 00:00"
+  ],
+  [
+   "Jueves a sábado",
+   "13:00 – 16:00 y 20:00 – 00:00"
+  ],
+  [
+   "Martes y domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar en su Instagram.",
+ "reserve": "Escríbeles por Instagram (@lunaresatq) o pásate por la tasca: C. Infante Don Fernando, 9.",
+ "theme": {
+  "bg": "#faf5ec",
+  "surf": "#ffffff",
+  "ink": "#2b2118",
+  "muted": "#7a6a58",
+  "line": "#e8dcc8",
+  "acc": "#7a1f2b",
+  "acc2": "#c9a227",
+  "hero": "#2b1a12",
+  "heroInk": "#f7ead2"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "la-era-jaen-3rhi",
+ "name": "La Era",
+ "city": "Jaén",
+ "cat": "Restaurante de cocina andaluza",
+ "opened": "mar 2026",
+ "addr": "C. Millán de Priego, 26, 23007 Jaén",
+ "ig": "@laera.jaen",
+ "tagline": "Cocina con carácter andaluz en Jaén.",
+ "intro": "Restaurante de cocina andaluza en la calle Millán de Priego de Jaén. Abrió en marzo de 2026 y sirve almuerzos de miércoles a domingo y cenas de miércoles a sábado.",
+ "logo": "la-era-jaen/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-era-jaen/hero.webp",
+ "stars": [
+  [
+   "Cocina andaluza",
+   "Cocina con carácter andaluz, en pleno centro de Jaén."
+  ],
+  [
+   "Reservas",
+   "Mejor reservar: 614 539 497."
+  ]
+ ],
+ "zones": [
+  [
+   "El comedor",
+   "Un local con paredes de ladrillo visto y ambiente cálido."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a domingo",
+   "13:30 – 16:30"
+  ],
+  [
+   "Miércoles a sábado",
+   "20:30 – 23:30"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram (oct 2026).",
+ "reserve": "Reserva por teléfono o WhatsApp: 614 539 497",
+ "theme": {
+  "bg": "#f7f1e6",
+  "surf": "#fffdf8",
+  "ink": "#3a1f1f",
+  "muted": "#7a5c4e",
+  "line": "#e5d5c3",
+  "acc": "#7a2230",
+  "acc2": "#b0703f",
+  "hero": "#3a1f1f",
+  "heroInk": "#f7ead9"
+ },
+ "font": [
+  "Libre Baskerville",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

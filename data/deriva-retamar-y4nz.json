@@ -1,0 +1,60 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "deriva-retamar-y4nz",
+ "name": "DERIVA",
+ "city": "Retamar, Almería",
+ "cat": "Rooftop",
+ "opened": "11 dic 2026",
+ "addr": "Camino de la Botica, 41, 04131 Retamar, Almería",
+ "ig": "",
+ "tagline": "El nuevo rooftop de Retamar.",
+ "intro": "DERIVA abre hoy, 11 de diciembre de 2026, en Retamar: una azotea con vistas para tomar algo al atardecer. Es el rooftop nuevo de la zona, anunciado hoy mismo en redes.",
+ "stars": [
+  [
+   "Rooftop con vistas",
+   "Una azotea en Retamar, junto al mar, para ver caer el sol."
+  ],
+  [
+   "Atardeceres",
+   "El plan de tarde: subir a la azotea y quedarse hasta que se ponga el sol."
+  ],
+  [
+   "Copas",
+   "Copas al atardecer en el nuevo rooftop de la zona."
+  ]
+ ],
+ "zones": [
+  [
+   "La azotea",
+   "Vistas y aire libre, el corazón de DERIVA."
+  ],
+  [
+   "El atardecer",
+   "El mejor momento del día, desde arriba."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Abre hoy 11 de diciembre de 2026; horario y carta pendientes de confirmar. Sin Instagram ni fotos localizados: ficha solo de texto.",
+ "reserve": "Llama al 950 678 267 para confirmar horarios y reservas.",
+ "theme": {
+  "bg": "#fdf1e7",
+  "surf": "#ffffff",
+  "ink": "#2b1d16",
+  "muted": "#7d5a47",
+  "line": "#ecd8c4",
+  "acc": "#c65a2e",
+  "acc2": "#e8a13a",
+  "hero": "#2e1a12",
+  "heroInk": "#fdeede"
+ },
+ "font": [
+  "Marcellus",
+  "Inter"
+ ]
+}

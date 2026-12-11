@@ -1,0 +1,69 @@
+{
+ "slug": "carbon-y-lena-cordoba-7k2m",
+ "name": "Carbón y Leña",
+ "city": "Córdoba",
+ "cat": "Bar de cocina a la brasa",
+ "opened": "21 nov 2026",
+ "addr": "Calle Levante, 1, 14007 Córdoba",
+ "ig": "@barcarbonylena",
+ "tagline": "Una mesa siempre es un buen plan.",
+ "intro": "Cocina a la brasa, vinos y copas en la calle Levante. Un bar como los de siempre, con la brasa como protagonista y reservas por teléfono.",
+ "logo": "carbon-y-lena-cordoba/logo.webp",
+ "logo_style": "",
+ "hero_img": "carbon-y-lena-cordoba/hero.webp",
+ "stars": [
+  [
+   "La brasa",
+   "Leña y carbón encendidos a la vista: el corazón de la cocina.",
+   "carbon-y-lena-cordoba/hero.webp"
+  ],
+  [
+   "Apertura 21 de noviembre",
+   "Inauguración el sábado 21 de noviembre, de 12:00 a 00:00 h.",
+   "carbon-y-lena-cordoba/preparando.webp"
+  ],
+  [
+   "Vinos y copas",
+   "Para alargar la sobremesa después de comer."
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Como los bares de siempre."
+  ],
+  [
+   "Salón",
+   "Mesas para comer en familia o con amigos."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "7:00 – 16:00 y 20:00 – 00:00"
+  ],
+  [
+   "Sábado y domingo",
+   "12:00 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario según ficha pública.",
+ "reserve": "Reservas por teléfono o WhatsApp: 608 595 763.",
+ "theme": {
+  "bg": "#f7f1e6",
+  "surf": "#fffdf7",
+  "ink": "#211a13",
+  "muted": "#6b5d4c",
+  "line": "#e5d9c3",
+  "acc": "#b3401a",
+  "acc2": "#d9a441",
+  "hero": "#1c1510",
+  "heroInk": "#f6e8d2"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "abaceria-jm-sevilla-ejmg",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "name": "Abacería JM",
+ "city": "Sevilla",
+ "cat": "Abacería de desayunos y tapas",
+ "opened": "5 oct 2026",
+ "addr": "C. Mateo Alemán, 19, Sevilla",
+ "ig": "@abaceriajm",
+ "tagline": "Desayunos y tapas junto a la Magdalena.",
+ "intro": "Abacería sevillana que reabrió el 5 de octubre de 2026 en su primer local, en la calle Mateo Alemán junto a la iglesia de la Magdalena. Misma oferta de siempre: desayunos y tapas, vinos y guisos caseros. Su ensaladilla de gambas, la carne con tomate y el potaje de garbanzos son de obligada parada.",
+ "logo": "abaceria-jm-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "abaceria-jm-sevilla/hero.webp",
+ "stars": [
+  [
+   "Manjares de la casa",
+   "Cocido de acelgas, potaje y guisos caseros.",
+   "abaceria-jm-sevilla/manjares.webp"
+  ],
+  [
+   "Ensaladilla de gambas",
+   "Deja sin sentido, según los que la prueban."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para tapear con una copa de manzanilla."
+  ],
+  [
+   "El comedor",
+   "Local grande junto a la Magdalena."
+  ],
+  [
+   "Para llevar",
+   "Pide tu comida para llevar."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a miércoles",
+   "8:00 – 22:30"
+  ],
+  [
+   "Jueves a sábado",
+   "9:00 – 23:00"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Instagram.",
+ "reserve": "Reserva por WhatsApp al 620 94 81 35",
+ "theme": {
+  "bg": "#fbf5ea",
+  "surf": "#ffffff",
+  "ink": "#241a12",
+  "muted": "#6f5b45",
+  "line": "#e8dcc4",
+  "acc": "#7a4a1f",
+  "acc2": "#b08d2f",
+  "hero": "#1a120a",
+  "heroInk": "#fbf5ea"
+ },
+ "font": [
+  "Lora",
+  "Inter"
+ ]
+}

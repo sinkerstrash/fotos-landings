@@ -1,0 +1,64 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-pulpera-adra-jnks",
+ "name": "La Pulpera",
+ "city": "Adra",
+ "cat": "Chiringuito de pulpo y marisco",
+ "opened": "23 jun 2026",
+ "addr": "Paseo Marítimo de Adra, C/ El País, 59, 04770 Adra, Almería",
+ "ig": "",
+ "tagline": "El pulpo de Adra, frente al mar.",
+ "intro": "La Pulpera comenzó su nueva etapa el 23 de junio de 2026, con la concesión del quiosco del paseo marítimo de Adra. Pulpo de Adra, pescado y marisco del día y pinchos, en la primera línea de playa.",
+ "stars": [
+  [
+   "Pulpo de Adra",
+   "La especialidad de la casa: pulpo de Adra, tierno y a la brasa."
+  ],
+  [
+   "Pescado del día",
+   "Pescado fresco de la lonja, según la temporada."
+  ],
+  [
+   "Pinchos",
+   "Pinchos y tapas para picar frente al mar."
+  ],
+  [
+   "Marisco",
+   "Marisco fresco para compartir en la terraza."
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Mesas frente al mar en el paseo marítimo de Adra."
+  ],
+  [
+   "La barra",
+   "Pulpo, pinchos y cañas en la barra del chiringuito."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a domingo",
+   "11:00 – 16:00 · 20:00 – 23:30"
+  ]
+ ],
+ "hours_note": "Horario según directorios locales. Nueva etapa / nueva gestión desde el 23 de junio de 2026; sin Instagram localizado.",
+ "reserve": "Reserva por WhatsApp al 608 860 513.",
+ "theme": {
+  "bg": "#f2f7f5",
+  "surf": "#ffffff",
+  "ink": "#12262b",
+  "muted": "#54707a",
+  "line": "#d4e4e0",
+  "acc": "#0e7c7b",
+  "acc2": "#e8a13a",
+  "hero": "#0c2f33",
+  "heroInk": "#e6f4f1"
+ },
+ "font": [
+  "Poppins",
+  "Inter"
+ ]
+}

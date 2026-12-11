@@ -1,0 +1,74 @@
+{
+ "slug": "vorari-alhaurin-ai0j",
+ "name": "Vorari",
+ "city": "Alhaurín de la Torre",
+ "cat": "Cheesecake & Burger Club",
+ "opened": "26 jun 2026",
+ "addr": "Av. Cristóbal Colón, 15, 29130 Alhaurín de la Torre, Málaga",
+ "ig": "@vorarialh",
+ "tagline": "No te resistas al sabor de la tentación.",
+ "intro": "Hamburguesas y tartas de queso en Alhaurín de la Torre: carne Angus, brioche tostado en mantequilla y cheesecakes de Lotus o pistacho. La Sweet Smoke y el Solsticio Negro son las de la casa. Abrió el 26 de junio de 2026.",
+ "logo": "vorari-alhaurin/logo.webp",
+ "logo_style": "",
+ "hero_img": "vorari-alhaurin/hero.webp",
+ "stars": [
+  [
+   "Cheesecakes de Lotus y pistacho",
+   "¿Por qué elegir, cuando puedes probar las dos?",
+   "vorari-alhaurin/cheesecakes.webp"
+  ],
+  [
+   "Camembert con bacon",
+   "Queso Camembert con bacon y cebolla caramelizada: aviso, provoca peleas por el último trozo.",
+   "vorari-alhaurin/camembert.webp"
+  ],
+  [
+   "Burger y patatas gajo",
+   "Una buena burger, patatitas y alguien con quien compartir el momento.",
+   "vorari-alhaurin/burger-patatas.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El club",
+   "Hamburguesas con producto fresco y mucho mimo, para comer o llevar."
+  ],
+  [
+   "El dulce",
+   "Tartas de queso caseras para terminar (o empezar) por el postre."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a jueves",
+   "19:00 – 23:30"
+  ],
+  [
+   "Viernes a domingo",
+   "13:00 – 16:00 y 19:00 – 00:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según Google; pendiente de confirmar.",
+ "reserve": "Llámanos al 952 71 60 10 o escríbenos por Instagram (@vorarialh). Carta en vorari.turbopos.es.",
+ "theme": {
+  "bg": "#14100f",
+  "surf": "#1f1917",
+  "ink": "#f5ead9",
+  "muted": "#b8a894",
+  "line": "#3a2f28",
+  "acc": "#ff4d8d",
+  "acc2": "#ffc93c",
+  "hero": "#0d0a09",
+  "heroInk": "#ffe9f2"
+ },
+ "font": [
+  "Bebas Neue",
+  "Archivo"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

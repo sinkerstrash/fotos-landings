@@ -1,0 +1,65 @@
+{
+ "slug": "cafe-entre-naranjos-almeria-4xfa",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "name": "Café Entre Naranjos",
+ "city": "Almería",
+ "cat": "Cafetería de la Universidad de Almería",
+ "opened": "13 jul 2026",
+ "addr": "Edificio Central, Universidad de Almería, Ctra. Sacramento s/n, 04120 La Cañada, Almería",
+ "ig": "@cafeentrenaranjos",
+ "tagline": "Comparte un buen café con nuestra pequeña familia.",
+ "intro": "La cafetería central de la Universidad de Almería con nombre nuevo y nueva gestión desde julio de 2026. Desayunos y café en el Patio de los Naranjos, con la esencia de la cafetería de siempre y un equipo que formó parte de la casa durante años.",
+ "logo": "cafe-entre-naranjos-almeria/logo.webp",
+ "logo_style": "",
+ "hero_img": "cafe-entre-naranjos-almeria/hero.webp",
+ "stars": [
+  [
+   "La barra",
+   "Café y desayunos en la UAL, con su nueva barra renovada.",
+   "cafe-entre-naranjos-almeria/barra.webp"
+  ],
+  [
+   "Carta de precios",
+   "Productos principales y especiales del día.",
+   "cafe-entre-naranjos-almeria/carta.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para el café de media mañana."
+  ],
+  [
+   "El Patio de los Naranjos",
+   "La terraza más bonita de la UAL."
+  ],
+  [
+   "El comedor",
+   "Para estudiar, comer y quedar."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "7:30 – 20:00"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Venid directamente o escribidnos por Instagram @cafeentrenaranjos",
+ "theme": {
+  "bg": "#fdf8f0",
+  "surf": "#ffffff",
+  "ink": "#24303a",
+  "muted": "#6b7a85",
+  "line": "#eadfc8",
+  "acc": "#1f4e79",
+  "acc2": "#e8730c",
+  "hero": "#1f4e79",
+  "heroInk": "#fdf8f0"
+ },
+ "font": [
+  "Quicksand",
+  "Inter"
+ ]
+}

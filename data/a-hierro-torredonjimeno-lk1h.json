@@ -1,0 +1,69 @@
+{
+ "slug": "a-hierro-torredonjimeno-lk1h",
+ "name": "A Hierro",
+ "city": "Torredonjimeno",
+ "cat": "Bar de tapeo y copas",
+ "opened": "30 abr 2026",
+ "addr": "Pl. Pablo Casals, 3, 23650 Torredonjimeno, Jaén",
+ "ig": "@ahierro_tapeo",
+ "tagline": "Tu nuevo lugar de encuentro para disfrutar tapeando.",
+ "intro": "Bar de tapeo y copas en la plaza Pablo Casals de Torredonjimeno. Abrió el 30 de abril de 2026 con una inauguración solidaria a favor de ASPACE Jaén, y desde entonces combina desayunos, tapeo con carácter y música en directo en su terraza de la plaza.",
+ "logo": "a-hierro-torredonjimeno/logo.webp",
+ "logo_style": "",
+ "hero_img": "a-hierro-torredonjimeno/hero.webp",
+ "stars": [
+  [
+   "Desayunos",
+   "De lunes a sábado de 8:00 a 12:00: croissants, tostadas y tostadas gratinadas con café.",
+   "a-hierro-torredonjimeno/desayunos.webp"
+  ],
+  [
+   "Tapeo con carácter",
+   "Arroz meloso a banda, carpaccio de ibérico con parmesano y piñones, hamburguesa de buey con salsa cheddar, flamenquín casero y tarta de queso."
+  ],
+  [
+   "Música en directo",
+   "Conciertos en la plaza, como el de Marta Jiménez en plena romería.",
+   "a-hierro-torredonjimeno/concierto.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La plaza",
+   "Terraza en la plaza Pablo Casals, con música en directo en verano."
+  ],
+  [
+   "La barra",
+   "Tapeo y copas desde el mediodía."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a sábado",
+   "8:00 – 12:00 (desayunos)"
+  ],
+  [
+   "Todos los días",
+   "Desde el mediodía"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram; la cocina abre desde el mediodía.",
+ "reserve": "Reserva por teléfono o WhatsApp: 614 54 30 01",
+ "theme": {
+  "bg": "#faf7f2",
+  "surf": "#ffffff",
+  "ink": "#1a1a1a",
+  "muted": "#6b6259",
+  "line": "#e8ded2",
+  "acc": "#e85d04",
+  "acc2": "#1a1a1a",
+  "hero": "#141414",
+  "heroInk": "#f7f1e6"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

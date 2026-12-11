@@ -1,0 +1,71 @@
+{
+ "slug": "la-favorita-cordoba-8z3n",
+ "name": "La Favorita",
+ "city": "Córdoba",
+ "cat": "Panadería, pastelería y café",
+ "opened": "26 sep 2026",
+ "addr": "C. María Cristina, 3, Córdoba",
+ "ig": "@lafavoritacordoba",
+ "tagline": "Pequeño espacio, grandes sabores.",
+ "intro": "Pan y dulces elaborados cada día en el centro: susos de crema, rolls de canela, napolitanas, pastelón cordobés y croissants para rellenar como quieras. Café y takeaway.",
+ "logo": "la-favorita-cordoba/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-favorita-cordoba/hero.webp",
+ "stars": [
+  [
+   "Suso de crema",
+   "El dulce que no falta en el mostrador.",
+   "la-favorita-cordoba/suso.webp"
+  ],
+  [
+   "Roll de canela",
+   "Hojaldre con canela y azúcar glas.",
+   "la-favorita-cordoba/roll-canela.webp"
+  ],
+  [
+   "Pastelón Cordobés",
+   "El clásico cordobés, también por encargo.",
+   "la-favorita-cordoba/pastelon.webp"
+  ],
+  [
+   "Tarjeta Quicio",
+   "10 cafés y 1 gratis con tu tarjeta de Quicio.",
+   "la-favorita-cordoba/quicio.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Mostrador",
+   "Pan, dulces y café para llevar."
+  ],
+  [
+   "Barra",
+   "Desayunos en el local."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a sábado",
+   "Por confirmar"
+  ]
+ ],
+ "hours_note": "Horario exacto pendiente de confirmar con el negocio.",
+ "reserve": "Escríbeles por WhatsApp al 624 547 460.",
+ "theme": {
+  "bg": "#fdf6ec",
+  "surf": "#ffffff",
+  "ink": "#23403a",
+  "muted": "#5f7a72",
+  "line": "#dfe8dd",
+  "acc": "#177e74",
+  "acc2": "#e9a8a0",
+  "hero": "#14665f",
+  "heroInk": "#eafaf3"
+ },
+ "font": [
+  "Gloock",
+  "DM Sans"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "gurisas-mijas-a41h",
+ "name": "Empanadas Gurisas",
+ "city": "La Cala de Mijas",
+ "cat": "Empanadas argentinas y pan artesanal",
+ "opened": "ago 2026",
+ "addr": "C. Júzcar, 6, 29649 La Cala de Mijas, Mijas, Málaga",
+ "ig": "@empanadasgurisas",
+ "tagline": "El auténtico sabor de Argentina en cada bocado.",
+ "intro": "Empanadas argentinas artesanales en La Cala de Mijas: clásicas y especiales como la de secreto ibérico o rabo de toro, además de pan de molde casero, medialunas y alfajores de maicena. La marca nació en enero de 2026 y su local abrió en verano.",
+ "logo": "gurisas-mijas/logo.webp",
+ "logo_style": "",
+ "hero_img": "gurisas-mijas/hero.webp",
+ "stars": [
+  [
+   "Alfajores de maicena",
+   "Bien caseros: el compañero ideal para el café de la tarde.",
+   "gurisas-mijas/alfajores.webp"
+  ],
+  [
+   "Empanadas artesanales",
+   "Mucho relleno y muchos sabores: pollo, ternera, secreto ibérico…",
+   "gurisas-mijas/empanadas.webp"
+  ],
+  [
+   "Medialunas argentinas",
+   "Doraditas, esponjosas y llenas de sabor, los fines de semana.",
+   "gurisas-mijas/medialunas.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El obrador",
+   "Todo artesanal: empanadas, pan y dulce hechos en el local."
+  ],
+  [
+   "Para llevar",
+   "Empanadas congeladas para tener siempre en casa."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a sábado",
+   "08:00 – 15:00 y 17:00 – 20:00"
+  ],
+  [
+   "Domingo",
+   "08:00 – 15:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Escríbeles por WhatsApp al 652 83 43 91 o por Instagram (@empanadasgurisas).",
+ "theme": {
+  "bg": "#fbf5e9",
+  "surf": "#ffffff",
+  "ink": "#33301f",
+  "muted": "#7a7263",
+  "line": "#e8dcc0",
+  "acc": "#3f6b2f",
+  "acc2": "#c98a2e",
+  "hero": "#2c3a22",
+  "heroInk": "#f6ead0"
+ },
+ "font": [
+  "Libre Baskerville",
+  "Work Sans"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

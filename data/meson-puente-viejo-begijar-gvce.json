@@ -1,0 +1,67 @@
+{
+ "slug": "meson-puente-viejo-begijar-gvce",
+ "name": "Mesón Puente Viejo",
+ "city": "Begíjar",
+ "cat": "Mesón de guisos caseros",
+ "opened": "6 dic 2026",
+ "addr": "C. Zurbarán, 18, 23520 Begíjar, Jaén",
+ "ig": "@meson.puenteviejo",
+ "tagline": "Desayunos, guisos caseros, carnes y revueltos.",
+ "intro": "Mesón recién abierto en la calle Zurbarán de Begíjar: desayunos desde las 7:00, guisos caseros — menudo de ternera, carne con tomate, pisto con huevo —, pescados a la plancha y carnes como el solomillo al whisky o la presa.",
+ "logo": "meson-puente-viejo-begijar/logo.webp",
+ "logo_style": "",
+ "hero_img": "meson-puente-viejo-begijar/hero.webp",
+ "stars": [
+  [
+   "Guisos caseros",
+   "Menudo de ternera, carne con tomate, albóndigas, pisto con huevo y bacalao con tomate."
+  ],
+  [
+   "Carnes",
+   "Solomillo al whisky, al mojo o al Pedro Ximénez, filete de pollo y presa."
+  ],
+  [
+   "Desayunos",
+   "Desde las 7:00 de lunes a viernes."
+  ]
+ ],
+ "zones": [
+  [
+   "El mesón",
+   "Comida casera en Begíjar, junto al puente viejo."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a jueves",
+   "7:00 – 16:00"
+  ],
+  [
+   "Viernes",
+   "7:00 – 19:00"
+  ],
+  [
+   "Sábado y domingo",
+   "12:00 – 19:00"
+  ]
+ ],
+ "hours_note": "Horario de invierno según su Instagram.",
+ "reserve": "Reserva por teléfono o WhatsApp: 640 751 347",
+ "theme": {
+  "bg": "#f8f3ea",
+  "surf": "#fffdf7",
+  "ink": "#231a12",
+  "muted": "#6d5b45",
+  "line": "#e4d6bd",
+  "acc": "#8a1f1f",
+  "acc2": "#c9a227",
+  "hero": "#17110b",
+  "heroInk": "#f6e8c8"
+ },
+ "font": [
+  "Bitter",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

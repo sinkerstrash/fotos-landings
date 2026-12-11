@@ -1,0 +1,68 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "new-siena-almeria-qwsd",
+ "name": "New Siena",
+ "city": "Almería",
+ "cat": "Bar de tapas tradicionales",
+ "opened": "primavera 2026",
+ "addr": "C/ Pedro Jover, 26, 04002 Almería (La Almedina)",
+ "ig": "",
+ "tagline": "El bar de siempre, con nueva familia al frente.",
+ "intro": "El New Siena reabrió en la primavera de 2026 bajo nueva gestión familiar, tras décadas como bar de barrio en La Almedina. Tapas tradicionales y pescado fresco, con la tortilla y los callos como señas de identidad.",
+ "stars": [
+  [
+   "Atún a la plancha",
+   "Pescado fresco del día, a la plancha, como mandan los cánones."
+  ],
+  [
+   "Callos",
+   "Los callos de la casa, plato de cuchara de los de siempre."
+  ],
+  [
+   "Tortilla de patatas",
+   "Tortilla jugosa, de las que se recuerdan."
+  ],
+  [
+   "Gallo-pedro frito",
+   "Pescado frito de la lonja, crujiente por fuera."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Tapas y cañas en la barra, como toda la vida."
+  ],
+  [
+   "El comedor",
+   "Para sentarse a comer pescado fresco y platos de siempre."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a sábado",
+   "7:30 – 17:00"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorios locales. Reapertura bajo nueva gestión en primavera de 2026; el bar existía desde antes de 1986.",
+ "reserve": "Reserva por WhatsApp al 676 61 57 90 o llama al 650 18 24 31.",
+ "theme": {
+  "bg": "#f7f2e9",
+  "surf": "#ffffff",
+  "ink": "#23201a",
+  "muted": "#6b6257",
+  "line": "#e2d7c2",
+  "acc": "#8a1f2d",
+  "acc2": "#c9a227",
+  "hero": "#2a1a16",
+  "heroInk": "#f5ead0"
+ },
+ "font": [
+  "Lora",
+  "Inter"
+ ]
+}

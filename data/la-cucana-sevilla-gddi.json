@@ -1,0 +1,66 @@
+{
+ "slug": "la-cucana-sevilla-gddi",
+ "name": "La Cucaña Cervecería",
+ "city": "Sevilla",
+ "cat": "Cervecería trianera",
+ "opened": "jul 2026",
+ "addr": "C. San Jacinto, 10, Triana, 41010 Sevilla",
+ "ig": "@lacucanacerveceria",
+ "tagline": "Ambiente 10, carta 10, cerveza muy fría.",
+ "intro": "Cervecería en plena calle San Jacinto con croquetas caseras, tortillitas de camarones y un rincón con alma andaluza. Cerveza muy fría y servicio de almuerzo y cena.",
+ "logo": "la-cucana-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-cucana-sevilla/croquetas.webp",
+ "stars": [
+  [
+   "Croquetas caseras",
+   "Doraditas y crujientes por fuera, cremosas por dentro. De las que nunca fallan.",
+   "la-cucana-sevilla/croquetas.webp"
+  ],
+  [
+   "Tortillitas de camarones",
+   "Crujientes, doraditas y con todo el sabor del mar.",
+   "la-cucana-sevilla/bocados.webp"
+  ],
+  [
+   "Un rincón con alma andaluza",
+   "Detalles de tradición y ambiente acogedor en pleno corazón de Triana.",
+   "la-cucana-sevilla/rincon.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Interior",
+   "Rincones con encanto y detalles que recuerdan a nuestras tradiciones."
+  ],
+  [
+   "Barra",
+   "Cerveza muy fría y tapeo casero."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a domingo",
+   "12:00 – 00:30"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google.",
+ "reserve": "Reserva tu mesa: 954 018 424.",
+ "theme": {
+  "bg": "#faf5e6",
+  "surf": "#ffffff",
+  "ink": "#1c1a16",
+  "muted": "#6d675c",
+  "line": "#e8dfc8",
+  "acc": "#141414",
+  "acc2": "#b98a1d",
+  "hero": "#141414",
+  "heroInk": "#f7ead0"
+ },
+ "font": [
+  "DM Serif Display",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

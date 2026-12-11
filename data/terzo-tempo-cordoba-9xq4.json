@@ -1,0 +1,75 @@
+{
+ "slug": "terzo-tempo-cordoba-9xq4",
+ "name": "Terzo Tempo",
+ "city": "Córdoba",
+ "cat": "Pizzería napolitana",
+ "opened": "sep 2026",
+ "addr": "C. Isadora Duncan, 7 (esquina María la Judía), 14011 Córdoba",
+ "ig": "@terzotempocordoba",
+ "tagline": "Pizza napolitana. Otro punto de vista.",
+ "intro": "Pizza napolitana de horno de piedra en Arruzafilla: masa napolitana, buenos ingredientes y buen ambiente. De lunes a miércoles, la 2ª pizza al 50%.",
+ "logo": "terzo-tempo-cordoba/logo.webp",
+ "logo_style": "",
+ "hero_img": "terzo-tempo-cordoba/hero.webp",
+ "stars": [
+  [
+   "Il Primo Amore",
+   "Guanciale, cherry amarillo y crema de queso de cabra. La pizza de la casa, 19 €.",
+   "terzo-tempo-cordoba/hero.webp"
+  ],
+  [
+   "Horno de piedra",
+   "Masa napolitana recién salida del horno, con ese toque que no se puede explicar.",
+   "terzo-tempo-cordoba/horno.webp"
+  ],
+  [
+   "La terraza",
+   "Pizza napolitana al aire libre en el barrio, todas las tardes a partir de las 20:00.",
+   "terzo-tempo-cordoba/lanzamiento.webp"
+  ],
+  [
+   "Pide y recoge",
+   "Margarita 9,50 €, Cotto 11 €, Prosciutto Bacon 11,50 € y 5 Formaggi 13,50 €.",
+   "terzo-tempo-cordoba/carta.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "Mesas en la calle para las tardes de pizza."
+  ],
+  [
+   "Interior",
+   "El horno de piedra a la vista."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a miércoles",
+   "20:00 – 00:00"
+  ],
+  [
+   "Jueves a domingo",
+   "13:00 – 16:00 y 20:00 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario según ficha pública.",
+ "reserve": "Pide tu pizza por WhatsApp al 615 635 791 y recógela en el local.",
+ "theme": {
+  "bg": "#faf5ec",
+  "surf": "#ffffff",
+  "ink": "#1c1a17",
+  "muted": "#6a6258",
+  "line": "#e8dcc8",
+  "acc": "#b3122e",
+  "acc2": "#c9a227",
+  "hero": "#111010",
+  "heroInk": "#f5e6c8"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

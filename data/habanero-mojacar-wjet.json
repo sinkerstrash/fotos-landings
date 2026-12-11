@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "habanero-mojacar-wjet",
+ "name": "Habanero",
+ "city": "Mojácar Pueblo",
+ "cat": "Bar cafetería",
+ "opened": "1 may 2026",
+ "addr": "Mojácar Pueblo, Almería",
+ "ig": "@habaneromojacarpueblo",
+ "tagline": "Espíritu de La Habana en Mojácar Pueblo.",
+ "intro": "El Habanero volvió el 1 de mayo de 2026 con una nueva etapa: nueva imagen para un bar de siempre en Mojácar Pueblo. Desayunos, tapas, fútbol y copas, con terraza para las noches de verano. Admite perros.",
+ "logo": "habanero-mojacar/logo.webp",
+ "logo_style": "",
+ "hero_img": "habanero-mojacar/hero.webp",
+ "stars": [
+  [
+   "Desayuno inglés",
+   "Huevos, salchichas, bacon, beans y hash browns. El desayuno fuerte de la casa.",
+   "habanero-mojacar/desayuno-ingles.webp"
+  ],
+  [
+   "Cóctel de frutos rojos",
+   "Cóctel rojo con frutos del bosque, menta y lima, para la tarde.",
+   "habanero-mojacar/coctel.webp"
+  ],
+  [
+   "Cubo de Estrella de Levante",
+   "Cubos de cerveza fría para compartir en la terraza.",
+   "habanero-mojacar/cerveza.webp"
+  ],
+  [
+   "La terraza de noche",
+   "La terraza llena al caer el sol, con el partido en pantalla.",
+   "habanero-mojacar/futbol.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Noches de verano en Mojácar Pueblo, con fútbol y copas."
+  ],
+  [
+   "La barra",
+   "Desayunos, tapas y cervezas en el corazón del pueblo."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario pendiente de confirmar: no publicado en su Instagram. Reapertura / nueva etapa el 1 de mayo de 2026, no negocio creado desde cero.",
+ "reserve": "Escríbeles por Instagram @habaneromojacarpueblo.",
+ "theme": {
+  "bg": "#fdf3e7",
+  "surf": "#ffffff",
+  "ink": "#2a1a12",
+  "muted": "#7d5a45",
+  "line": "#ecd9c0",
+  "acc": "#c0392b",
+  "acc2": "#e67e22",
+  "hero": "#3d130c",
+  "heroInk": "#fdeeda"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ]
+}

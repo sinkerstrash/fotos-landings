@@ -1,0 +1,70 @@
+{
+ "slug": "oliva-y-sesamo-sevilla-0f49",
+ "name": "Oliva y Sésamo",
+ "city": "Sevilla",
+ "cat": "Unlimited Tapas Experience",
+ "opened": "23 jun 2026",
+ "addr": "C. Jesús de las Tres Caídas, 3, 41004 Sevilla",
+ "ig": "@olivaysesamo_",
+ "tagline": "Tapas ilimitadas hechas al momento.",
+ "intro": "El primer buffet libre de tapas de Sevilla: más de 60 tapas pedidas por tablet y hechas al momento, desde 18,80 € por persona. Cocina andaluza y especialidades asiáticas en plena Alfalfa.",
+ "logo": "oliva-y-sesamo-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "oliva-y-sesamo-sevilla/gambas.webp",
+ "stars": [
+  [
+   "Gambas de Huelva",
+   "Jugosas y preparadas al momento, una de las tapas nuevas de la carta.",
+   "oliva-y-sesamo-sevilla/gambas.webp"
+  ],
+  [
+   "Pasta carbonara",
+   "Una de las novedades: pasta artesana dentro del buffet ilimitado.",
+   "oliva-y-sesamo-sevilla/novedad.webp"
+  ],
+  [
+   "La carta, más de 60 tapas",
+   "Entrantes, fritos, guisos y plancha, y especialidades asiáticas (Sésamo).",
+   "oliva-y-sesamo-sevilla/carta.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Salón",
+   "Tapas ilimitadas pedidas por tablet, hechas al momento."
+  ],
+  [
+   "Cenas",
+   "Por la noche conviene reservar; al mediodía, por orden de llegada."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a jueves y domingo",
+   "12:30 – 17:00 / 20:00 – 23:30"
+  ],
+  [
+   "Viernes y sábado",
+   "12:30 – 17:00 / 20:00 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google.",
+ "reserve": "Reserva por WhatsApp 659 673 242 (cenas); al mediodía se atiende por orden de llegada.",
+ "theme": {
+  "bg": "#faf7ec",
+  "surf": "#ffffff",
+  "ink": "#2c2f1e",
+  "muted": "#6b6f57",
+  "line": "#e6e0c8",
+  "acc": "#556b2f",
+  "acc2": "#b98a2f",
+  "hero": "#3f4d1f",
+  "heroInk": "#f5efdc"
+ },
+ "font": [
+  "Libre Baskerville",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

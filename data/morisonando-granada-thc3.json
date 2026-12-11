@@ -1,0 +1,78 @@
+{
+ "slug": "morisonando-granada-thc3",
+ "name": "Morisoñando",
+ "city": "Granada",
+ "cat": "Cafetería de brunch americano",
+ "opened": "sept 2026",
+ "addr": "C. Moral de la Magdalena, 3, Centro, 18002 Granada",
+ "ig": "@morisonando.es",
+ "tagline": "Brunch y tardeo para todos los antojos.",
+ "intro": "Cafetería de brunch americano en el centro de Granada, abierta a finales de septiembre de 2026. La llevan Michele y Juan José, y es pet friendly. Pancakes caseros enormes con salsas y toppings, sándwiches, huevos y café a cualquier hora.",
+ "logo": "morisonando-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "morisonando-granada/hero.webp",
+ "stars": [
+  [
+   "Café y magdalenas",
+   "Café con leche y dulces caseros, como sus magdalenas.",
+   "morisonando-granada/hero.webp"
+  ],
+  [
+   "Pumpkin spice",
+   "La semana se lleva mejor con un pumpkin spice en la mano.",
+   "morisonando-granada/pumpkin-spice.webp"
+  ],
+  [
+   "Coffee and chill",
+   "Café de especialidad y ambiente cálido en su salón.",
+   "morisonando-granada/desayuno.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Brunch",
+   "Pancakes caseros, sándwiches y huevos a cualquier hora."
+  ],
+  [
+   "Tardeo",
+   "Meriendas y tardeo, también para llevar con Glovo."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a viernes",
+   "08:30 – 14:30 y 16:30 – 19:30"
+  ],
+  [
+   "Sábado",
+   "09:30 – 19:00"
+  ],
+  [
+   "Domingo",
+   "09:30 – 14:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según Google.",
+ "reserve": "Reserva con tiempo por Instagram (@morisonando.es) o pídelo para llevar en Glovo.",
+ "theme": {
+  "bg": "#fdf6f0",
+  "surf": "#ffffff",
+  "ink": "#3a2318",
+  "muted": "#7a5a48",
+  "line": "#f0dcd0",
+  "acc": "#e86a4a",
+  "acc2": "#f2a93b",
+  "hero": "#3a2318",
+  "heroInk": "#fdf6f0"
+ },
+ "font": [
+  "Caveat",
+  "Nunito"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

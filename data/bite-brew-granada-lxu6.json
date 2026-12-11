@@ -1,0 +1,84 @@
+{
+ "slug": "bite-brew-granada-lxu6",
+ "name": "Bite&Brew",
+ "city": "Granada",
+ "cat": "Cocina marroquí y cafetería",
+ "opened": "sept 2026",
+ "addr": "C. Neptuno, 3, 18004 Granada",
+ "ig": "@bitenbrewgranada",
+ "tagline": "Cocina marroquí en el corazón de Granada.",
+ "intro": "Cafetería y restaurante marroquí en la calle Neptuno, abierto en septiembre de 2026. Msemen, harira, rfissa, tajines, cuscús los viernes, smoothies y croissant de chocolate. Comer por menos de 10 € en pleno centro.",
+ "logo": "bite-brew-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "bite-brew-granada/hero.webp",
+ "stars": [
+  [
+   "Msemen",
+   "Con miel, queso o nutella, y en sándwich con pavo y queso.",
+   "bite-brew-granada/hero.webp"
+  ],
+  [
+   "Rfissa",
+   "Su fabulosa rfissa, cada miércoles y jueves.",
+   "bite-brew-granada/rfissa.webp"
+  ],
+  [
+   "Harira",
+   "La auténtica harira marroquí.",
+   "bite-brew-granada/harira.webp"
+  ],
+  [
+   "Smoothies",
+   "Tu nuevo smoothie favorito: fresa, mango y más.",
+   "bite-brew-granada/smoothie.webp"
+  ],
+  [
+   "La carta",
+   "Desayunos desde 3 € y tajines desde 12,50 €.",
+   "bite-brew-granada/carta.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Desayunos",
+   "Msemen, baghrir, batbout y té chamali desde las 10:00."
+  ],
+  [
+   "Almuerzos",
+   "Tajines, m9ila, loubya y cuscús los viernes."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a sábado",
+   "10:00 – 20:00"
+  ],
+  [
+   "Domingo",
+   "10:00 – 21:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según Google.",
+ "reserve": "Reserva por WhatsApp (678 60 25 72) o llama al 601 50 60 49.",
+ "theme": {
+  "bg": "#faf5ec",
+  "surf": "#ffffff",
+  "ink": "#2a2118",
+  "muted": "#6e5f4c",
+  "line": "#e8dcc6",
+  "acc": "#8a6d1f",
+  "acc2": "#c0392b",
+  "hero": "#2a2118",
+  "heroInk": "#faf5ec"
+ },
+ "font": [
+  "Space Grotesk",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

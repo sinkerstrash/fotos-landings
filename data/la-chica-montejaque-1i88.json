@@ -1,0 +1,74 @@
+{
+ "slug": "la-chica-montejaque-1i88",
+ "name": "La Chica",
+ "city": "Montejaque",
+ "cat": "Bar restaurante de cocina casera",
+ "opened": "13 feb 2026",
+ "addr": "Av. Andalucía, 2, 29360 Montejaque, Málaga",
+ "ig": "@lachicamontejaque",
+ "tagline": "Platos caseros en el corazón de Montejaque.",
+ "intro": "Bar restaurante en la plaza de Montejaque, de los hermanos Rubén y Borja Tornay: cocina casera con producto de la sierra —rabo de toro, arroz con bogavante, tartar de atún rojo y el mollete “Zorruño”—, junto a la plaza principal. Abrió el 13 de febrero de 2026.",
+ "logo": "la-chica-montejaque/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-chica-montejaque/hero.webp",
+ "stars": [
+  [
+   "Rabo de toro",
+   "Una auténtica delicia: tierno, con su salsa y patatas.",
+   "la-chica-montejaque/rabo-toro.webp"
+  ],
+  [
+   "Tartar de atún rojo",
+   "Atún rojo con aguacate y crujiente: el mar en la sierra.",
+   "la-chica-montejaque/tartar-atun.webp"
+  ],
+  [
+   "Hamburguesa La Chica",
+   "Pan brioche artesano, carne 100% ternera, bacon y cheddar, con vistas al pueblo.",
+   "la-chica-montejaque/hamburguesa.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El comedor",
+   "Cocina casera con vistas a la plaza de Montejaque."
+  ],
+  [
+   "La carta",
+   "Carnes, pescados y tapas: amplia variedad para todos los gustos."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a sábado",
+   "11:00 – 00:00"
+  ],
+  [
+   "Domingo",
+   "11:00 – 17:00"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según Google; pendiente de confirmar.",
+ "reserve": "Escríbeles por WhatsApp al 610 67 13 00 o por Instagram (@lachicamontejaque).",
+ "theme": {
+  "bg": "#f7f2e7",
+  "surf": "#ffffff",
+  "ink": "#2b2b26",
+  "muted": "#7a7568",
+  "line": "#e3d9c2",
+  "acc": "#1f4e79",
+  "acc2": "#c2571b",
+  "hero": "#22303c",
+  "heroInk": "#f2e8d5"
+ },
+ "font": [
+  "Bitter",
+  "Source Sans 3"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

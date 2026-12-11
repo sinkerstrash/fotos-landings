@@ -1,0 +1,83 @@
+{
+ "slug": "cafeteando-cordoba-4j6q",
+ "name": "Cafeteando",
+ "city": "Córdoba",
+ "cat": "Café-bar",
+ "opened": "23 ene 2026",
+ "addr": "C/ Doña Berenguela (esquina con Joaquín Sama Naharro, 1), 14006 Córdoba",
+ "ig": "@cafeteando_cordoba",
+ "tagline": "El buen café empieza aquí.",
+ "intro": "Café-bar de barrio detrás del Hotel Córdoba Center: café de especialidad, tartas caseras, bocadillos y tapas gratis con la consumición. Caracoles en caldo y en salsa.",
+ "logo": "cafeteando-cordoba/logo.webp",
+ "logo_style": "",
+ "hero_img": "cafeteando-cordoba/hero.webp",
+ "stars": [
+  [
+   "Tarta Red Velvet",
+   "La tarta de la casa, con nata y sirope de frutos rojos.",
+   "cafeteando-cordoba/red-velvet.webp"
+  ],
+  [
+   "Bocadillos",
+   "Tortilla, atún, york con queso, jamón, pulled pork o perrito.",
+   "cafeteando-cordoba/bocadillos.webp"
+  ],
+  [
+   "Caracoles",
+   "En caldo y en salsa, un clásico cordobés.",
+   "cafeteando-cordoba/caracoles.webp"
+  ],
+  [
+   "Café de verdad",
+   "En cada grano hay tiempo, cuidado y respeto por el origen.",
+   "cafeteando-cordoba/cafe.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Café, cervezas y tapas."
+  ],
+  [
+   "Mesas",
+   "Desayunos y comidas en el local."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes, miércoles a viernes",
+   "7:30 – 23:30"
+  ],
+  [
+   "Martes",
+   "Cerrado"
+  ],
+  [
+   "Sábado",
+   "9:00 – 23:30"
+  ],
+  [
+   "Domingo",
+   "9:00 – 15:30"
+  ]
+ ],
+ "hours_note": "Horario según ficha pública.",
+ "reserve": "Escríbeles por Instagram: @cafeteando_cordoba.",
+ "theme": {
+  "bg": "#f6efe3",
+  "surf": "#ffffff",
+  "ink": "#241a12",
+  "muted": "#6d5c48",
+  "line": "#e5d6bd",
+  "acc": "#8a5a2b",
+  "acc2": "#c9a227",
+  "hero": "#171310",
+  "heroInk": "#f3e2c2"
+ },
+ "font": [
+  "Bebas Neue",
+  "Archivo"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

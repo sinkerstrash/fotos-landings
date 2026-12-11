@@ -1,0 +1,60 @@
+{
+ "slug": "redentor-sevilla-4ev1",
+ "name": "Redentor",
+ "city": "Sevilla",
+ "cat": "Café y desayunos",
+ "opened": "may 2026",
+ "addr": "C. Astronomía, 1, n.º 89, Torre 4, 41015 Sevilla",
+ "ig": "@cafe_redentor_",
+ "tagline": "Un nuevo rincón para los amantes del buen café.",
+ "intro": "Cafetería de especialidad en el Parque Empresarial Nuevo Torneo: buen café hecho con pasión, desayunos y una terraza amplia para empezar la jornada.",
+ "logo": "redentor-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "redentor-sevilla/hero.webp",
+ "stars": [
+  [
+   "La terraza",
+   "Mesas al aire libre bajo la pérgola azul, frente a la Torre 4.",
+   "redentor-sevilla/hero.webp"
+  ],
+  [
+   "Café de especialidad",
+   "Hecho con pasión, para compartir momentos y conversaciones."
+  ],
+  [
+   "Desayunos",
+   "Para empezar la jornada antes de entrar a trabajar."
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "Mesas al aire libre bajo la pérgola azul, frente a la Torre 4."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "07:30 – 13:00"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Sin reservas: pásate directamente en horario de mañana.",
+ "theme": {
+  "bg": "#f7f5f0",
+  "surf": "#ffffff",
+  "ink": "#1d1a16",
+  "muted": "#6b655a",
+  "line": "#e5ded0",
+  "acc": "#1f4e79",
+  "acc2": "#c9a227",
+  "hero": "#141414",
+  "heroInk": "#f2e7c9"
+ },
+ "font": [
+  "Merriweather",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

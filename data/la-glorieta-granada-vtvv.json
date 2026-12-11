@@ -1,0 +1,75 @@
+{
+ "slug": "la-glorieta-granada-vtvv",
+ "name": "La Glorieta",
+ "city": "Granada",
+ "cat": "Cafetería Cervecería",
+ "opened": "8 sept 2026",
+ "addr": "Camino de Ronda, 99, 18003 Granada",
+ "ig": "@laglorieta.cafeteria",
+ "tagline": "Un sitio para desayunar, picar y disfrutar.",
+ "intro": "Cafetería cervecería en la esquina de Camino de Ronda con Glorieta de Arabial, abierta el 8 de septiembre de 2026. Segundo local de Alejandro, tras la Taberna Triple A. Desayunos, cervezas, conservas, embutidos y encurtidos, tapas cuidadas y noches de cócteles.",
+ "logo": "la-glorieta-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-glorieta-granada/hero.webp",
+ "stars": [
+  [
+   "Palmera y napolitana de chocolate",
+   "Ahora también para desayunar: palmera y napolitana de chocolate.",
+   "la-glorieta-granada/dulces.webp"
+  ],
+  [
+   "Café Sol & Crema",
+   "Tu día merece empezar así: café con crema en La Glorieta.",
+   "la-glorieta-granada/desayuno.webp"
+  ],
+  [
+   "AOVE propio",
+   "Aceite de oliva ecológico de Laroles, exclusivo para La Glorieta y Triple A.",
+   "la-glorieta-granada/aove.webp"
+  ],
+  [
+   "Noches de cócteles",
+   "Gin, cócteles y gastronomía: así fue la noche en La Glorieta.",
+   "la-glorieta-granada/noche-cocteles.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Desayunos",
+   "Café, dulces y tostadas desde las 7:30."
+  ],
+  [
+   "Cervecería y tardeo",
+   "Cervezas, conservas, embutidos y cócteles por la noche."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a sábado",
+   "07:30 – 23:30"
+  ],
+  [
+   "Domingo",
+   "09:00 – 20:00"
+  ]
+ ],
+ "hours_note": "Horario según Google.",
+ "reserve": "Pásate por el local o escríbeles por Instagram (@laglorieta.cafeteria).",
+ "theme": {
+  "bg": "#f5f1e8",
+  "surf": "#ffffff",
+  "ink": "#1f1f1f",
+  "muted": "#6b6560",
+  "line": "#e2dcd2",
+  "acc": "#1f1f1f",
+  "acc2": "#b08d3c",
+  "hero": "#1f1f1f",
+  "heroInk": "#f5f1e8"
+ },
+ "font": [
+  "Montserrat",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

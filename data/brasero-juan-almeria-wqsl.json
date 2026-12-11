@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "brasero-juan-almeria-wqsl",
+ "name": "El Brasero de Juan",
+ "city": "Almería",
+ "cat": "Bar restaurante de brasa",
+ "opened": "31 oct 2026",
+ "addr": "C/ Altamira, 35, 04005 Almería",
+ "ig": "@braserodejuan",
+ "tagline": "Brasa, desayunos y cocina tradicional en Altamira.",
+ "intro": "El Brasero de Juan abrió su segunda ubicación el 31 de octubre de 2026 en la calle Altamira (la primera está en la Rambla Amatisteros). Brasa, desayunos, cocina tradicional y tapas, con pan sin gluten disponible.",
+ "logo": "brasero-juan-almeria/logo.webp",
+ "logo_style": "",
+ "hero_img": "brasero-juan-almeria/hero.webp",
+ "stars": [
+  [
+   "Tosta de atún",
+   "Tosta de atún a la plancha con tomate y queso fresco.",
+   "brasero-juan-almeria/atun.webp"
+  ],
+  [
+   "Coulant de chocolate",
+   "Coulant de chocolate con nata, para cerrar la comida.",
+   "brasero-juan-almeria/coulant.webp"
+  ],
+  [
+   "Tosta de ahumados",
+   "Tosta de ahumados con patatas, de sus tapas de barra.",
+   "brasero-juan-almeria/tosta-ahumados.webp"
+  ],
+  [
+   "Desayunos",
+   "Desayunos de lunes a viernes de 7:30 a 12:00 y sábados de 8:30 a 12:00.",
+   "brasero-juan-almeria/desayuno.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La brasa",
+   "Cocina tradicional y platos a la brasa, de la casa."
+  ],
+  [
+   "Desayunos",
+   "Café con leche y tostadas para empezar el día en Altamira."
+  ]
+ ],
+ "hours": [
+  [
+   "Desayunos, lunes a viernes",
+   "7:30 – 12:00"
+  ],
+  [
+   "Desayunos, sábados",
+   "8:30 – 12:00"
+  ]
+ ],
+ "hours_note": "Horario de comidas y cenas pendiente de confirmar; solo se ha verificado el de desayunos (publicación propia). Segunda ubicación de un bar ya existente.",
+ "reserve": "Escríbeles por Instagram @braserodejuan.",
+ "theme": {
+  "bg": "#f8f3ec",
+  "surf": "#ffffff",
+  "ink": "#241a17",
+  "muted": "#6f5b50",
+  "line": "#e6d9c8",
+  "acc": "#7a1f2b",
+  "acc2": "#b08d57",
+  "hero": "#2e1518",
+  "heroInk": "#f3e6d3"
+ },
+ "font": [
+  "EB Garamond",
+  "Inter"
+ ]
+}

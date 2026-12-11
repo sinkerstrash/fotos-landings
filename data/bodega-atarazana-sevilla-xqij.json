@@ -1,0 +1,71 @@
+{
+ "slug": "bodega-atarazana-sevilla-xqij",
+ "name": "Bodega Atarazana",
+ "city": "Sevilla",
+ "cat": "Bodega · Tapeo clásico",
+ "opened": "jun 2026",
+ "addr": "C. Almirantazgo, 4, 41001 Sevilla",
+ "ig": "@bodegaatarazana",
+ "tagline": "El sabor de las tapas de toda la vida.",
+ "intro": "Bodega junto al Arco del Postigo, a dos pasos de la Catedral: tapas caseras de toda la vida, lagrimitas de pollo, gildas y buen adobo, con terraza para el solecito sevillano.",
+ "logo": "bodega-atarazana-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "bodega-atarazana-sevilla/hero.webp",
+ "stars": [
+  [
+   "Lagrimitas de pollo",
+   "Doraditas y crujientes por fuera, jugosas por dentro.",
+   "bodega-atarazana-sevilla/tapas.webp"
+  ],
+  [
+   "Gildas",
+   "Aceituna, anchoa y piparra: el aperitivo perfecto para empezar.",
+   "bodega-atarazana-sevilla/bocados.webp"
+  ],
+  [
+   "Adobo",
+   "Crujiente por fuera y jugoso por dentro, con ese aliño que sabe a tradición.",
+   "bodega-atarazana-sevilla/adobo.webp"
+  ],
+  [
+   "La terraza",
+   "Una cervecita bien fría a dos pasos de la Catedral.",
+   "bodega-atarazana-sevilla/terraza.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "A dos pasos de la Catedral, con solecito sevillano."
+  ],
+  [
+   "Barra",
+   "Tapas caseras y cervecita bien fría."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "09:00 – 24:00"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google.",
+ "reserve": "Reserva tu mesa por teléfono 955 19 28 61 o por email reservas@bodegaatarazana.com.",
+ "theme": {
+  "bg": "#f7f4ea",
+  "surf": "#ffffff",
+  "ink": "#1f2a22",
+  "muted": "#5f6b5c",
+  "line": "#e2dcc8",
+  "acc": "#1e4634",
+  "acc2": "#c9a227",
+  "hero": "#1e4634",
+  "heroInk": "#f5ead0"
+ },
+ "font": [
+  "Lora",
+  "DM Sans"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

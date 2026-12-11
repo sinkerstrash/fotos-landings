@@ -1,0 +1,70 @@
+{
+ "slug": "oasis-acai-cordoba-3f8v",
+ "name": "Oasis Açai",
+ "city": "Córdoba",
+ "cat": "Heladería y bowls de açaí",
+ "opened": "jun 2026",
+ "addr": "Av. de Manolete, 21, 14005 Córdoba",
+ "ig": "@oasisacai_cordoba",
+ "tagline": "El verdadero açaí, 100% original.",
+ "intro": "Açaí puro directo del Amazonas, batidos, tostadas, crepes y café en la avenida de Manolete. Bowls con fruta fresca, granola y toppings.",
+ "logo": "oasis-acai-cordoba/logo.webp",
+ "logo_style": "",
+ "hero_img": "oasis-acai-cordoba/hero.webp",
+ "stars": [
+  [
+   "Bowls de açaí",
+   "Açaí 100% original con plátano, fresa, arándanos, kiwi y granola.",
+   "oasis-acai-cordoba/hero.webp"
+  ],
+  [
+   "Batidos de fruta",
+   "Batido de fresa con nata y fruta fresca: pura fruta.",
+   "oasis-acai-cordoba/batido.webp"
+  ],
+  [
+   "Sabores de Brasil",
+   "Coxinhas, kibbeh y empanadas: el toque brasileño de la casa.",
+   "oasis-acai-cordoba/delicioso.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "Para disfrutar los bowls al aire libre."
+  ],
+  [
+   "Para llevar",
+   "Açaí en formato de 500 ml para casa."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "Cerrado"
+  ],
+  [
+   "Martes a domingo",
+   "10:00 – 14:30 y 18:30 – 22:00"
+  ]
+ ],
+ "hours_note": "Horario según ficha pública.",
+ "reserve": "Escríbeles por WhatsApp al 663 258 966.",
+ "theme": {
+  "bg": "#fdf8ef",
+  "surf": "#ffffff",
+  "ink": "#3d2b1f",
+  "muted": "#7a6a58",
+  "line": "#f0e2c8",
+  "acc": "#5b2a86",
+  "acc2": "#e8821e",
+  "hero": "#3d1a5e",
+  "heroInk": "#f6ead9"
+ },
+ "font": [
+  "Baloo 2",
+  "Nunito"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

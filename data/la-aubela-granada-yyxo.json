@@ -1,0 +1,71 @@
+{
+ "slug": "la-aubela-granada-yyxo",
+ "name": "La Aubela",
+ "city": "Granada",
+ "cat": "Cafetería de comida casera",
+ "opened": "oct 2026",
+ "addr": "C. Carril del Picón, Granada 18002",
+ "ig": "@aubelacafe",
+ "tagline": "Aquí comerás como en casa de tu abuela.",
+ "intro": "Cafetería de comida casera en Carril del Picón, abierta en octubre de 2026. Desayunos, almuerzos, meriendas y cenas; su especialidad son los desayunos y las meriendas, con los clásicos churros con chocolate. Tortilla de patatas casera, croquetas y bocadillos.",
+ "logo": "la-aubela-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-aubela-granada/hero.webp",
+ "stars": [
+  [
+   "Huevos revueltos con tomate y cottage",
+   "Huevos revueltos al gusto con tomate y queso cottage, con brotes frescos.",
+   "la-aubela-granada/huevos-revueltos.webp"
+  ],
+  [
+   "Tortilla de patatas casera",
+   "Hecha en casa, jugosa por dentro y con ese punto que nunca falla.",
+   "la-aubela-granada/tortilla.webp"
+  ],
+  [
+   "Croquetas caseras",
+   "Cremosas por dentro y con jamón, una receta que nunca pasa de moda.",
+   "la-aubela-granada/croquetas.webp"
+  ],
+  [
+   "Bocadillos",
+   "Bocadillos que conquistan desde el primer bocado, con patatas fritas.",
+   "la-aubela-granada/bocadillos.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Desayunos y meriendas",
+   "Su especialidad: churros con chocolate, tortilla y café."
+  ],
+  [
+   "Almuerzos y cenas",
+   "Platos caseros para comer a cualquier hora del día."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario pendiente de confirmar; consulta su Instagram.",
+ "reserve": "Reserva por WhatsApp (692 24 09 55) o por teléfono.",
+ "theme": {
+  "bg": "#fbf3ea",
+  "surf": "#ffffff",
+  "ink": "#3a241a",
+  "muted": "#7a5a48",
+  "line": "#ead9c8",
+  "acc": "#a64b28",
+  "acc2": "#c9a227",
+  "hero": "#7c3a1e",
+  "heroInk": "#fbefe3"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "13-bad-luck-estepona-f5gk",
+ "name": "13 Bad Luck Bar",
+ "city": "Estepona",
+ "cat": "Cocktail bar",
+ "opened": "sep 2026",
+ "addr": "P.º Marítimo Pedro Manrique, Mirador del Carmen, Local 2, 29680 Estepona, Málaga",
+ "ig": "@13badluckbar",
+ "tagline": "Lovers of good drink.",
+ "intro": "Cocktail bar en el Mirador del Carmen de Estepona: cócteles de autor como el Jasmin Sour, perfumado con azahar en la mesa, sangría y buena música, frente al paseo marítimo. Abrió en septiembre de 2026.",
+ "logo": "13-bad-luck-estepona/logo.webp",
+ "logo_style": "",
+ "hero_img": "13-bad-luck-estepona/hero.webp",
+ "stars": [
+  [
+   "Cócteles de autor",
+   "Un cóctel que no solo se bebe, también se perfuma: Jasmin Sour con azahar.",
+   "13-bad-luck-estepona/tardeo.webp"
+  ],
+  [
+   "Sangría y tardeo",
+   "Para compartir en la terraza, con vistas al paseo marítimo.",
+   "13-bad-luck-estepona/disfrutar.webp"
+  ],
+  [
+   "También café",
+   "Un café con sonrisa para empezar (o terminar) el día.",
+   "13-bad-luck-estepona/barra.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Coctelería de autor frente al mar."
+  ],
+  [
+   "La terraza",
+   "Atardeceres en el Mirador del Carmen, con música en directo."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a domingo",
+   "Tardes y noches"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Cierran lunes y martes por descanso del personal (según su Instagram). Hora exacta de apertura pendiente de confirmar.",
+ "reserve": "Escríbeles por Instagram (@13badluckbar) o por correo: badluckbar13@gmail.com.",
+ "theme": {
+  "bg": "#12100e",
+  "surf": "#1c1915",
+  "ink": "#f2ead8",
+  "muted": "#a99e86",
+  "line": "#38322a",
+  "acc": "#d4af37",
+  "acc2": "#8f1d2c",
+  "hero": "#0a0908",
+  "heroInk": "#f5e9c8"
+ },
+ "font": [
+  "Cinzel",
+  "Montserrat"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

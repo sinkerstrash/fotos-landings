@@ -1,0 +1,71 @@
+{
+ "slug": "mimo-cafe-granada-re5t",
+ "name": "Mimo Café",
+ "city": "Granada",
+ "cat": "Cafetería de café de especialidad",
+ "opened": "jun 2026",
+ "addr": "C. Moral de la Magdalena, 10, Puerta B, Centro, 18002 Granada",
+ "ig": "@mimo_cafe_granada",
+ "tagline": "Bebidas y comida caseras, con mucho mimo.",
+ "intro": "Cafetería de café de especialidad en el centro de Granada, abierta en junio de 2026. Bocadillos y tostadas, dulces y postres caseros — entre ellos sabores turcos — y el postre de la semana, como los rollitos de nuez o el Saray Sarmasi.",
+ "logo": "mimo-cafe-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "mimo-cafe-granada/hero.webp",
+ "stars": [
+  [
+   "Tostado turco de sucuk y queso",
+   "Doradito y crujiente, con queso fundido y un té.",
+   "mimo-cafe-granada/tostado-turco.webp"
+  ],
+  [
+   "Rollitos de nuez",
+   "El dulce de la semana: hechos en casa, con cariño.",
+   "mimo-cafe-granada/rollitos-nuez.webp"
+  ],
+  [
+   "Saray Sarmasi",
+   "Rollitos turcos de cacao y crema, con coco, pistacho y fresa fresca.",
+   "mimo-cafe-granada/postre-semana.webp"
+  ],
+  [
+   "Dulces y salados caseros",
+   "Nuevas variedades recién preparadas para acompañar tu café o tu té.",
+   "mimo-cafe-granada/dulces-caseros.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Café de especialidad",
+   "Café de especialidad y té, todos los días."
+  ],
+  [
+   "Dulces caseros",
+   "Postres caseros y sabores turcos, con el postre de la semana."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "09:00 – 21:00"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Pásate por el local o escríbeles por Instagram (@mimo_cafe_granada).",
+ "theme": {
+  "bg": "#f7f3e9",
+  "surf": "#ffffff",
+  "ink": "#2e3b28",
+  "muted": "#6b7263",
+  "line": "#e3dcc8",
+  "acc": "#3d5a3c",
+  "acc2": "#c85a2e",
+  "hero": "#2e3b28",
+  "heroInk": "#f7f3e9"
+ },
+ "font": [
+  "DM Serif Display",
+  "DM Sans"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

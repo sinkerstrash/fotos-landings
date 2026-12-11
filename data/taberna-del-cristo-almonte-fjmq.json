@@ -1,0 +1,65 @@
+{
+ "slug": "taberna-del-cristo-almonte-fjmq",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "name": "Taberna del Cristo",
+ "city": "Almonte",
+ "cat": "Taberna de brasas y cocina tradicional",
+ "opened": "26 abr 2026",
+ "addr": "C. Pocito, 2, Almonte, Huelva",
+ "ig": "@tabernadelcristo2026",
+ "tagline": "Sabor, tradición y alma de Almonte.",
+ "intro": "Taberna en Almonte con cocina tradicional y producto local. Brasas, carnes maduradas, Wagyu y chacina de la sierra, en un local con alma de pueblo. Abierta todos los días, con almuerzos y cenas.",
+ "logo": "taberna-del-cristo-almonte/logo.webp",
+ "logo_style": "",
+ "hero_img": "taberna-del-cristo-almonte/hero.webp",
+ "stars": [
+  [
+   "Caracoles",
+   "Ya tenemos caracoles en la taberna.",
+   "taberna-del-cristo-almonte/caracoles.webp"
+  ],
+  [
+   "Chacina de la sierra",
+   "Jamón, salchichón, lomo y queso de la sierra en tabla.",
+   "taberna-del-cristo-almonte/chacina.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para tapear con una copa."
+  ],
+  [
+   "El salón",
+   "Comidas y celebraciones."
+  ],
+  [
+   "Brasas",
+   "Carnes maduradas y Wagyu a la parrilla."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "Almuerzos y cenas"
+  ]
+ ],
+ "hours_note": "Abiertos todos los días según su Instagram; las horas exactas están pendientes de confirmar.",
+ "reserve": "Reserva por WhatsApp al 622 15 84 15",
+ "theme": {
+  "bg": "#f7f1e3",
+  "surf": "#fffdf6",
+  "ink": "#1c1a17",
+  "muted": "#6b6257",
+  "line": "#e6dcc8",
+  "acc": "#8a6d2f",
+  "acc2": "#7a2e1d",
+  "hero": "#241f18",
+  "heroInk": "#f7f1e3"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

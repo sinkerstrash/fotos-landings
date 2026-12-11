@@ -1,0 +1,83 @@
+{
+ "slug": "bar-oasis-cordoba-1v5s",
+ "name": "Bar Oasis",
+ "city": "Córdoba",
+ "cat": "Café-bar",
+ "opened": "ene 2026",
+ "addr": "C. Acera Alonso Gómez de Figueroa, 59, 14014 Córdoba",
+ "ig": "@bar_oasis_cordoba",
+ "tagline": "Café y tapas, comida casera.",
+ "intro": "Café-bar de barrio con desayunos y comida casera: tapas, platos para compartir y los sábados arroz o migas. Tapa con la consumición.",
+ "logo": "bar-oasis-cordoba/logo.webp",
+ "logo_style": "",
+ "hero_img": "bar-oasis-cordoba/hero.webp",
+ "stars": [
+  [
+   "Sándwich vegetal",
+   "Lechuga, tomate, tortilla y queso, con patatas paja.",
+   "bar-oasis-cordoba/hero.webp"
+  ],
+  [
+   "Patatas con bacon y queso",
+   "En tapa o en ración, las favoritas de la casa.",
+   "bar-oasis-cordoba/patatas.webp"
+  ],
+  [
+   "Patatas bravas",
+   "Como les gustan a sus clientes: con su salsa.",
+   "bar-oasis-cordoba/bravas.webp"
+  ],
+  [
+   "La carta",
+   "Tapas, platos para compartir y comida elaborada, también para llevar.",
+   "bar-oasis-cordoba/carta.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "Amplia terraza para disfrutar del sol."
+  ],
+  [
+   "Interior",
+   "Desayunos y comidas caseras."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes, miércoles y jueves",
+   "8:30 – 15:30 y 19:00 – 22:30"
+  ],
+  [
+   "Martes",
+   "Cerrado"
+  ],
+  [
+   "Viernes y sábado",
+   "8:30 – 16:00 y 19:00 – 23:00"
+  ],
+  [
+   "Domingo",
+   "12:00 – 16:00"
+  ]
+ ],
+ "hours_note": "Horario según ficha pública.",
+ "reserve": "Escríbeles por Instagram: @bar_oasis_cordoba.",
+ "theme": {
+  "bg": "#fbf3df",
+  "surf": "#ffffff",
+  "ink": "#173b2a",
+  "muted": "#55705f",
+  "line": "#e3d9b8",
+  "acc": "#157347",
+  "acc2": "#e8821e",
+  "hero": "#0f4d2e",
+  "heroInk": "#e9f7ec"
+ },
+ "font": [
+  "Poppins",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

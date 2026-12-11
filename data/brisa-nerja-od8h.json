@@ -1,0 +1,70 @@
+{
+ "slug": "brisa-nerja-od8h",
+ "name": "Brisa Brunch",
+ "city": "Nerja",
+ "cat": "Brunch y café de especialidad",
+ "opened": "feb 2026",
+ "addr": "C. Castilla Pérez, 24, 29780 Nerja, Málaga",
+ "ig": "@brisabrunch",
+ "tagline": "Your slow morning spot in Nerja.",
+ "intro": "Brunch acogedor y café de especialidad en Nerja, de Marina y Juan: tostas gourmet en pan de masa madre, bowls de fruta, focaccia casera y torrijas de brioche con leche de coco. Mañanas lentas, de lunes a sábado de 10:00 a 15:00.",
+ "logo": "brisa-nerja/logo.webp",
+ "logo_style": "",
+ "hero_img": "brisa-nerja/hero.webp",
+ "stars": [
+  [
+   "Cheesecake de Brisa",
+   "Cremoso y ligero: hay postres que se sienten como un brunch.",
+   "brisa-nerja/cheesecake.webp"
+  ],
+  [
+   "Focaccia casera",
+   "De aceitunas con mozzarella, alcaparras y tomate. Sabe a Mediterráneo.",
+   "brisa-nerja/focaccia.webp"
+  ],
+  [
+   "Eggs Benedict",
+   "Huevos benedictinos sobre pan tostado: un esencial del brunch.",
+   "brisa-nerja/eggs-benedict.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra de café",
+   "Café de especialidad: batch brew, espresso y matcha con calma."
+  ],
+  [
+   "El salón",
+   "Un rincón acogedor para mañanas lentas en Nerja."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a sábado",
+   "10:00 – 15:00"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Escríbeles por Instagram (@brisabrunch) o pásate por la calle Castilla Pérez, 24.",
+ "theme": {
+  "bg": "#f4efe4",
+  "surf": "#ffffff",
+  "ink": "#22332e",
+  "muted": "#6b7a70",
+  "line": "#e0d8c2",
+  "acc": "#2e7f8f",
+  "acc2": "#e8a13c",
+  "hero": "#1e4a52",
+  "heroInk": "#fdf6e3"
+ },
+ "font": [
+  "Quicksand",
+  "Nunito"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

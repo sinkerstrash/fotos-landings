@@ -1,0 +1,68 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "tejiendo-sabores-almeria-54x1",
+ "name": "Tejiendo Sabores",
+ "city": "Almería",
+ "cat": "Bar restaurante hispano-argentino",
+ "opened": "sep 2026",
+ "addr": "Av. de Cabo de Gata, 177, 04007 Almería (El Palmeral)",
+ "ig": "",
+ "tagline": "Fusión hispano-argentina en El Palmeral.",
+ "intro": "Tejiendo Sabores abrió hacia septiembre de 2026 en El Palmeral, en el local que dejó La Taberna de Domi tras casi 20 años. Fusión hispano-argentina: pescado fresco, arroces, carnes a la brasa y postres caseros.",
+ "stars": [
+  [
+   "Arroces",
+   "Arroces de la casa, con producto del mar."
+  ],
+  [
+   "Carnes a la brasa",
+   "Carnes a la brasa al estilo argentino."
+  ],
+  [
+   "Gambas",
+   "Gambas y pescado fresco, de la carta de siempre."
+  ],
+  [
+   "Volcán de chocolate con helado",
+   "El postre de la casa: volcán de chocolate con helado."
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Mesas fuera en la avenida de Cabo de Gata."
+  ],
+  [
+   "El salón",
+   "Comedor interior para las cenas en familia."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a domingo",
+   "13:00 – 16:30 · 20:00 – 00:30"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorios locales. Fecha de apertura aproximada (sep 2026): el local anterior cerró en agosto de 2026. Sin Instagram ni Facebook localizados.",
+ "reserve": "Reserva por teléfono 950 67 78 36.",
+ "theme": {
+  "bg": "#faf5ec",
+  "surf": "#ffffff",
+  "ink": "#2b2118",
+  "muted": "#75624e",
+  "line": "#e7dcc6",
+  "acc": "#9c3d1e",
+  "acc2": "#d9a441",
+  "hero": "#33200f",
+  "heroInk": "#f7e8d2"
+ },
+ "font": [
+  "Spectral",
+  "Inter"
+ ]
+}

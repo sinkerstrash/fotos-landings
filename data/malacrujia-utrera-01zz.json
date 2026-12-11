@@ -1,0 +1,69 @@
+{
+ "slug": "malacrujia-utrera-01zz",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "name": "Malacrujía",
+ "city": "Utrera",
+ "cat": "Bocadillos y delivery en Utrera",
+ "opened": "30 jul 2026",
+ "addr": "Recogida en Berrinche, Utrera, Sevilla",
+ "ig": "@malacrujia",
+ "tagline": "Masa allá del bocadillo.",
+ "intro": "Bocadillos de autor a domicilio en Utrera desde el 30 de julio de 2026. Doblaíllos de carrillada ibérica, katsu y pollo canalla, con patatas gratinadas, para pedir por Oidokocina o GoDelivery o recoger en Berrinche.",
+ "logo": "malacrujia-utrera/logo.webp",
+ "logo_style": "",
+ "hero_img": "malacrujia-utrera/hero.webp",
+ "stars": [
+  [
+   "Patatas gratinadas",
+   "Carrillada desmenuzada, mayonesa de su jugo, mozzarella, queso payoyo y cebolla frita.",
+   "malacrujia-utrera/patatas.webp"
+  ],
+  [
+   "Alitas Kentucky",
+   "Crujientes por fuera y jugosas por dentro, con patatas y salsa.",
+   "malacrujia-utrera/alitas.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Delivery",
+   "A domicilio en Utrera por @oidokocina y @godelivery.es."
+  ],
+  [
+   "Recogida en Berrinche",
+   "Recoge tu pedido en el local."
+  ],
+  [
+   "Jueves en Berrinche",
+   "Desde diciembre, los jueves también se disfruta en el local."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a domingo",
+   "13:00 – 15:30"
+  ],
+  [
+   "Cenas",
+   "20:00 – 23:30"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram (octubre 2026).",
+ "reserve": "Pide por WhatsApp al 644 10 57 80 o en @oidokocina y @godelivery.es",
+ "theme": {
+  "bg": "#f7f9ff",
+  "surf": "#ffffff",
+  "ink": "#0a2456",
+  "muted": "#4a5a7a",
+  "line": "#d5def2",
+  "acc": "#0b3d91",
+  "acc2": "#f59e0b",
+  "hero": "#0b3d91",
+  "heroInk": "#ffffff"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

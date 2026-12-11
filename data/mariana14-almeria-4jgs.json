@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "mariana14-almeria-4jgs",
+ "name": "Mariana14",
+ "city": "Almería",
+ "cat": "Restaurante de cocina inquieta",
+ "opened": "21 oct 2026",
+ "addr": "C/ Mariana, 14, 04003 Almería",
+ "ig": "@mariana14.almeria",
+ "tagline": "Producto con pasaporte. Cocina inquieta. Muy de aquí. Con mucho mundo.",
+ "intro": "Restaurante abierto el 21 de octubre de 2026 en la Plaza Vieja de Almería, en la calle que le da nombre. Cocina de crudos —ceviches, tartares y carpaccios—, bocados y platos con toques thai, chino y peruano sobre producto local.",
+ "logo": "mariana14-almeria/logo.webp",
+ "logo_style": "",
+ "hero_img": "mariana14-almeria/hero.webp",
+ "stars": [
+  [
+   "Pulpo asado",
+   "Sobre espuma de patata, con aceite de guindilla y cebollino. El plato de la casa.",
+   "mariana14-almeria/hero.webp"
+  ],
+  [
+   "Steak tartar",
+   "Sobre pan tostado, con alcaparras y yema. Uno de sus crudos más fotografiados.",
+   "mariana14-almeria/tartar.webp"
+  ],
+  [
+   "Huevos rotos",
+   "Con bonito en lascas y patatas, al estilo de la casa.",
+   "mariana14-almeria/huevos-rotos.webp"
+  ],
+  [
+   "Ostra con manzana verde",
+   "Ostra fresca con daditos de manzana verde. Producto con pasaporte.",
+   "mariana14-almeria/ostras.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para picar crudos y bocados sin reserva, en plena Plaza Vieja."
+  ],
+  [
+   "El salón",
+   "Cocina inquieta para una cena tranquila, muy de aquí y con mucho mundo."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "13:30 – 16:00 · 20:00 – 23:59"
+  ]
+ ],
+ "hours_note": "Solo se ha podido confirmar el horario del lunes (fuente: directorio de restaurantes). Resto de la semana pendiente de confirmar.",
+ "reserve": "Reserva por teléfono 950 500 072 o por Instagram @mariana14.almeria.",
+ "theme": {
+  "bg": "#faf3ec",
+  "surf": "#ffffff",
+  "ink": "#2b1512",
+  "muted": "#7a5a52",
+  "line": "#e8d8cc",
+  "acc": "#b3202c",
+  "acc2": "#c9a227",
+  "hero": "#1f0d0b",
+  "heroInk": "#f7ead9"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

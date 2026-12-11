@@ -1,0 +1,61 @@
+{
+ "slug": "santiamen-sevilla-2gw1",
+ "name": "Santiamén",
+ "city": "Sevilla",
+ "cat": "Abacería · Vinos · Copas",
+ "opened": "10 nov 2026",
+ "addr": "C. Procurador, 27, Triana, 41010 Sevilla",
+ "ig": "@santiamen_sevilla",
+ "tagline": "Lo bueno, sin esperar.",
+ "intro": "Abacería nueva en Triana con vinos, copas y cerveza Cruzcampo. Fachada verde con el nombre en blanco y montaditos que, según se comenta por el barrio, son de los mejores de Sevilla.",
+ "logo": "santiamen-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "santiamen-sevilla/hero.webp",
+ "stars": [
+  [
+   "Los montaditos",
+   "Se comenta por Triana que son de los mejores de Sevilla. Con patatas fritas de la casa.",
+   "santiamen-sevilla/montaditos.webp"
+  ],
+  [
+   "Esto empieza…",
+   "La puerta verde de Procurador 27 se abrió el 10 de noviembre.",
+   "santiamen-sevilla/hero.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Vinos, copas y montaditos en la barra."
+  ],
+  [
+   "Tardeo",
+   "El tardeo trianero, con Cruzcampo bien fría."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a domingo",
+   "Horario pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario pendiente de confirmar en su Instagram.",
+ "reserve": "Reserva tu mesa por teléfono (954 920 230).",
+ "theme": {
+  "bg": "#f6f1e3",
+  "surf": "#fffdf6",
+  "ink": "#14291f",
+  "muted": "#5c6b5f",
+  "line": "#e2d9c2",
+  "acc": "#14342b",
+  "acc2": "#c9a227",
+  "hero": "#14342b",
+  "heroInk": "#f6f1e3"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

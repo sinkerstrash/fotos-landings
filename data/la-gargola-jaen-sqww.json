@@ -1,0 +1,60 @@
+{
+ "slug": "la-gargola-jaen-sqww",
+ "name": "Taberna La Gárgola",
+ "city": "Jaén",
+ "cat": "Taberna frente a la Catedral",
+ "opened": "mar 2026",
+ "addr": "C. Ramón y Cajal, 8, 23001 Jaén",
+ "ig": "@lagargolacatedraljaen",
+ "tagline": "Sabor a tradición en pleno corazón de Jaén.",
+ "intro": "Taberna frente a la cripta de la Catedral de Jaén, en la calle Ramón y Cajal. Abrió en marzo de 2026: cerveza bien fría, tapas clásicas y una terraza con la Catedral enfrente.",
+ "logo": "la-gargola-jaen/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-gargola-jaen/hero.webp",
+ "stars": [
+  [
+   "Tabla de quesos",
+   "Con aceitunas, uvas y una Victoria bien fría, mirando a la Catedral.",
+   "la-gargola-jaen/quesos.webp"
+  ],
+  [
+   "La terraza",
+   "Un lugar incomparable: la Catedral de Jaén, justo enfrente.",
+   "la-gargola-jaen/terraza.webp"
+  ],
+  [
+   "Tapas de siempre",
+   "Patatas, tapas clásicas y cerveza bien fría."
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Frente a la Catedral, en la plaza."
+  ],
+  [
+   "El interior",
+   "Barra y mesas junto a la cripta de la Catedral."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario pendiente de confirmar: no lo publican en su Instagram.",
+ "reserve": "Escríbeles por Instagram: @lagargolacatedraljaen",
+ "theme": {
+  "bg": "#f7f2e7",
+  "surf": "#fffdf6",
+  "ink": "#241c12",
+  "muted": "#6e5f45",
+  "line": "#e2d3b4",
+  "acc": "#a67c1a",
+  "acc2": "#8a5a1e",
+  "hero": "#1a1712",
+  "heroInk": "#f5e9c8"
+ },
+ "font": [
+  "Marcellus",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "bc-bowls-cafe-granada-l3j8",
+ "name": "BC Bowls & Café",
+ "city": "Granada",
+ "cat": "Bowls y café",
+ "opened": "19 oct 2026",
+ "addr": "C. Moral de la Magdalena, Granada 18002",
+ "ig": "@bowlsandcafe_",
+ "tagline": "Good food, great coffee, happy moments.",
+ "intro": "Bowls y café en la calle Moral de la Magdalena, abierto el 19 de octubre de 2026. Un espacio pensado para reponer fuerzas con bowls de fruta y granola y buen café. Solo tiene dos publicaciones en Instagram, así que la landing usa su foto de presentación y su logo.",
+ "logo": "bc-bowls-cafe-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "bc-bowls-cafe-granada/hero.webp",
+ "stars": [
+  [
+   "Bowls",
+   "Bowls de fruta, granola y yogur para empezar el día."
+  ],
+  [
+   "Café",
+   "Buen café para acompañar, en pleno centro."
+  ]
+ ],
+ "zones": [
+  [
+   "Bowls",
+   "Fruta fresca, granola y yogur."
+  ],
+  [
+   "Café",
+   "Café para llevar o para quedarte."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario pendiente de confirmar; consulta su Instagram.",
+ "reserve": "Pásate por el local o escríbeles por Instagram (@bowlsandcafe_).",
+ "theme": {
+  "bg": "#f4f1e6",
+  "surf": "#ffffff",
+  "ink": "#2e3319",
+  "muted": "#6b7050",
+  "line": "#e0dcc8",
+  "acc": "#5a6b2f",
+  "acc2": "#a8b36a",
+  "hero": "#2e3319",
+  "heroInk": "#f4f1e6"
+ },
+ "font": [
+  "Quicksand",
+  "Nunito"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

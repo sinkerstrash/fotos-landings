@@ -1,0 +1,79 @@
+{
+ "slug": "splendor-cordoba-5m7t",
+ "name": "Splendor",
+ "city": "Córdoba",
+ "cat": "Centro de estética y bienestar",
+ "opened": "abr 2026",
+ "addr": "Pje. Pintor Córdoba, 1, Local 1, 14006 Córdoba",
+ "ig": "@estetica_bienestar_splendor",
+ "tagline": "Tu centro de estética en Córdoba, especializado en el cuidado y la regeneración de la piel.",
+ "intro": "Tratamientos faciales personalizados con tecnología de última generación: Meso Skin, Celluma LED y Diamond Lift Pro, con productos profesionales Utsukusy.",
+ "logo": "splendor-cordoba/logo.webp",
+ "logo_style": "",
+ "hero_img": "splendor-cordoba/hero.webp",
+ "stars": [
+  [
+   "Efecto Glass Skin",
+   "Piel luminosa y uniforme con la tecnología Meso Skin de Utsukusy.",
+   "splendor-cordoba/glass-skin.webp"
+  ],
+  [
+   "Terapia LED Celluma",
+   "Luz LED de grado médico para regenerar la piel sin agujas.",
+   "splendor-cordoba/celluma.webp"
+  ],
+  [
+   "Diamond Lift Pro",
+   "Lifting cosmético con efecto inmediato: firmeza, elasticidad y glow.",
+   "splendor-cordoba/diamond.webp"
+  ],
+  [
+   "Productos Utsukusy",
+   "Cosmética profesional de alta gama, también para el cuidado en casa.",
+   "splendor-cordoba/utsukusy.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Cabina de tratamientos",
+   "Atención cercana y personalizada."
+  ],
+  [
+   "Tienda",
+   "Productos profesionales Utsukusy para casa."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "9:30 – 13:30 y 16:30 – 20:00"
+  ],
+  [
+   "Sábado",
+   "10:30 – 13:30"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según ficha pública.",
+ "reserve": "Reserva tu cita por WhatsApp: 633 871 169.",
+ "theme": {
+  "bg": "#faf0f3",
+  "surf": "#ffffff",
+  "ink": "#3d2233",
+  "muted": "#7d5a6e",
+  "line": "#ecd9e0",
+  "acc": "#7a2e52",
+  "acc2": "#c9a25e",
+  "hero": "#4a1f38",
+  "heroInk": "#f9e8ef"
+ },
+ "font": [
+  "EB Garamond",
+  "Montserrat"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

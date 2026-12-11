@@ -1,0 +1,78 @@
+{
+ "slug": "taberna-el-neno-granada-6m90",
+ "name": "Taberna El Neno",
+ "city": "Granada",
+ "cat": "Taberna de cocina alpujarreña",
+ "opened": "22 oct 2026",
+ "addr": "C. Pintor Hermenegildo Lanz, 3, local 8, Zaidín, 18007 Granada",
+ "ig": "@tabernaelneno",
+ "tagline": "Sabor andaluz, raíces de nuestra tierra.",
+ "intro": "Taberna de cocina alpujarreña en el Zaidín, junto al estadio de Los Cármenes, inaugurada el 22 de octubre de 2026. La abre José Antonio García como homenaje a su abuelo Joaquín, 'el neno', de Cádiar. Migas, arroces, plato alpujarreño, embutidos, longaniza y morcilla alpujarreñas, lagarto y pluma.",
+ "logo": "taberna-el-neno-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "taberna-el-neno-granada/hero.webp",
+ "stars": [
+  [
+   "Carrillada al vino tinto",
+   "Carne que se deshace sola, con su salsa y patatas fritas.",
+   "taberna-el-neno-granada/hero.webp"
+  ],
+  [
+   "Pluma ibérica",
+   "Pluma a la plancha con patatas de la casa y sal negra.",
+   "taberna-el-neno-granada/pluma.webp"
+  ],
+  [
+   "Callos",
+   "Cocinados a fuego lento, con una salsa irresistible.",
+   "taberna-el-neno-granada/callos.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La taberna",
+   "Tradición, buena comida y el mejor ambiente."
+  ],
+  [
+   "La carta",
+   "Migas, arroces y plato alpujarreño, cerca de Los Cármenes."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a jueves",
+   "11:30 – 20:00"
+  ],
+  [
+   "Viernes",
+   "11:00 – 24:00"
+  ],
+  [
+   "Sábado",
+   "11:00 – 23:00"
+  ],
+  [
+   "Domingo",
+   "11:00 – 24:00"
+  ]
+ ],
+ "hours_note": "Horario según Google.",
+ "reserve": "Pásate por la taberna o escríbeles por Instagram (@tabernaelneno).",
+ "theme": {
+  "bg": "#f7f2e7",
+  "surf": "#ffffff",
+  "ink": "#2e2a1e",
+  "muted": "#6e675a",
+  "line": "#e4dac2",
+  "acc": "#2f4a2e",
+  "acc2": "#8a6d3b",
+  "hero": "#2f4a2e",
+  "heroInk": "#f7f2e7"
+ },
+ "font": [
+  "Playfair Display",
+  "Lora"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

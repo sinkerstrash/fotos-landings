@@ -1,0 +1,64 @@
+{
+ "slug": "aki-te-espero-sevilla-x2lv",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "name": "Akí Te Espero",
+ "city": "Sevilla",
+ "cat": "Bar de tapas y cocina casera",
+ "opened": "14 jun 2026",
+ "addr": "C. Cartaya, 4A, 41006 Sevilla",
+ "ig": "@akiteespero",
+ "tagline": "Reabierto con nuevos dueños en Palmete.",
+ "intro": "Bar de barrio en Palmete, Sevilla, reabierto el 14 de junio de 2026 con nuevos dueños. Cocina casera y tapas, con la misma oferta de siempre: desayunos, almuerzos y cenas.",
+ "stars": [
+  [
+   "La cocina casera",
+   "Tapas y platos de siempre, en Palmete."
+  ],
+  [
+   "El barrio",
+   "Un bar de barrio con nuevos dueños y ganas."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para tapear."
+  ],
+  [
+   "El comedor",
+   "Comidas y cenas en familia."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes, miércoles a domingo",
+   "12:00 – 16:00"
+  ],
+  [
+   "Cenas",
+   "20:00 – 00:00"
+  ],
+  [
+   "Martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google; el martes cierra.",
+ "reserve": "Reserva por WhatsApp al 619 33 12 42",
+ "theme": {
+  "bg": "#fdf6ee",
+  "surf": "#ffffff",
+  "ink": "#3a2318",
+  "muted": "#7a5c46",
+  "line": "#ecdcc8",
+  "acc": "#a63d2a",
+  "acc2": "#d9a441",
+  "hero": "#5c2e1e",
+  "heroInk": "#fdf6ee"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ]
+}

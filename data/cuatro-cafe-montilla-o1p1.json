@@ -1,0 +1,65 @@
+{
+ "slug": "cuatro-cafe-montilla-o1p1",
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "name": "Cuatro Café",
+ "city": "Montilla",
+ "cat": "Cafetería, restaurante y salón de celebraciones",
+ "opened": "14 feb 2026",
+ "addr": "C. Severo Ochoa, 10, P.I. Llanos de Jarata, Montilla, Córdoba",
+ "ig": "@4cafemontilla",
+ "tagline": "Cafetería y restaurante · Menú del día 14 €",
+ "intro": "Cafetería y restaurante en el polígono Llanos de Jarata de Montilla. Desayunos, menú del día a 14 €, caracoles y un salón de celebraciones y cumpleaños con parque infantil.",
+ "logo": "cuatro-cafe-montilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "cuatro-cafe-montilla/hero.webp",
+ "stars": [
+  [
+   "La terraza",
+   "Desayunos al sol, con mesas al aire libre.",
+   "cuatro-cafe-montilla/terraza.webp"
+  ],
+  [
+   "Tarjeta de fidelidad",
+   "Consigue tu desayuno gratis con su tarjeta.",
+   "cuatro-cafe-montilla/fidelidad.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El salón",
+   "Comedor para el menú del día."
+  ],
+  [
+   "Salas de celebraciones",
+   "Cumpleaños y celebraciones con parque infantil."
+  ],
+  [
+   "La terraza",
+   "Para desayunar al aire libre."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "7:00 – 17:00"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google; pendiente de confirmar en su Instagram.",
+ "reserve": "Reserva por teléfono 957 29 82 09",
+ "theme": {
+  "bg": "#faf5ec",
+  "surf": "#ffffff",
+  "ink": "#2e211a",
+  "muted": "#7a6a5c",
+  "line": "#e5d9c6",
+  "acc": "#5b3a29",
+  "acc2": "#2f6b4f",
+  "hero": "#3d2718",
+  "heroInk": "#faf5ec"
+ },
+ "font": [
+  "Bitter",
+  "Inter"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "ollies-sevilla-6yb3",
+ "name": "Ollie's Brunch",
+ "city": "Sevilla",
+ "cat": "Cafetería · Brunch · Cocina mediterránea",
+ "opened": "11 sep 2026",
+ "addr": "C. Alfonso XII, 33, 41001 Sevilla",
+ "ig": "@ollies_sevilla",
+ "tagline": "Caffetteria · Brunch · Cocina mediterránea.",
+ "intro": "Brunch todo el día en la calle Alfonso XII: café italiano de especialidad, matcha, croissants horneados en el local, bagel de burrata y pesto y tartar de salmón. El perro Ollie pone el nombre y el logo.",
+ "logo": "ollies-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "ollies-sevilla/hero.webp",
+ "stars": [
+  [
+   "Matcha",
+   "Matcha con leche, servido como toca, en la fiesta de inauguración.",
+   "ollies-sevilla/hero.webp"
+  ],
+  [
+   "Bagel de burrata y pesto",
+   "Bagel dorado con burrata cremosa, tomate fresco y pesto de albahaca.",
+   "ollies-sevilla/brunch.webp"
+  ],
+  [
+   "Tartar de salmón",
+   "Con aguacate, sésamo negro y pan de masa madre.",
+   "ollies-sevilla/ensalada.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Interior",
+   "Brunch, café y matcha en pleno Museo."
+  ],
+  [
+   "Ollie",
+   "Su border collie, que da nombre y logo a la casa."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "07:00 – 21:00"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google.",
+ "reserve": "Escríbeles por WhatsApp al 665 48 27 60 o por Instagram (@ollies_sevilla).",
+ "theme": {
+  "bg": "#f6f3ea",
+  "surf": "#ffffff",
+  "ink": "#2c3327",
+  "muted": "#66705e",
+  "line": "#e3ddcb",
+  "acc": "#55663f",
+  "acc2": "#b4552d",
+  "hero": "#4c5b3c",
+  "heroInk": "#f3efe2"
+ },
+ "font": [
+  "Poppins",
+  "DM Sans"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

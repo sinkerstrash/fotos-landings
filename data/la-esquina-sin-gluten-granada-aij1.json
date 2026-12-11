@@ -1,0 +1,66 @@
+{
+ "slug": "la-esquina-sin-gluten-granada-aij1",
+ "name": "La esquina sin gluten",
+ "city": "Granada",
+ "cat": "Tienda 100% sin gluten",
+ "opened": "1 jun 2026",
+ "addr": "Avda. Cádiz, 8, Zaidín, 18006 Granada",
+ "ig": "@laesquinasinglutengrx",
+ "tagline": "Un lugar de confianza para ti y tu familia.",
+ "intro": "Tienda 100% sin gluten en el Zaidín, abierta el 1 de junio de 2026. Productos sin gluten seleccionados desde la experiencia personal: pan, harinas, especias, untables, tartas de queso y dulces de Navidad. La impulsa Geno González, madre de una hija celíaca.",
+ "logo": "la-esquina-sin-gluten-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-esquina-sin-gluten-granada/hero.webp",
+ "stars": [
+  [
+   "Panettone de chocolate sin gluten",
+   "Del obrador La Pica, 100% sin gluten para estas Navidades.",
+   "la-esquina-sin-gluten-granada/hero.webp"
+  ],
+  [
+   "Untables sin gluten",
+   "Para untar en el aperitivo, la merienda o la cena: mango y curry, 4 pimientas...",
+   "la-esquina-sin-gluten-granada/untables.webp"
+  ],
+  [
+   "Especias sin riesgo de trazas",
+   "Especias 100% sin gluten de Céltigos, como el zumaque.",
+   "la-esquina-sin-gluten-granada/especias.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Tienda",
+   "Pan, harinas, especias, untables y dulces, todo 100% sin gluten."
+  ],
+  [
+   "Encargos",
+   "Tartas de queso, tortas de la Virgen y dulces de encargo."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario de invierno desde el 28 de septiembre; consúltalo en su Instagram.",
+ "reserve": "Escríbeles por WhatsApp (615 28 94 46) o únete a su comunidad de WhatsApp desde su Instagram.",
+ "theme": {
+  "bg": "#f6f1e7",
+  "surf": "#ffffff",
+  "ink": "#1e3a2e",
+  "muted": "#5f6f63",
+  "line": "#e0d8c4",
+  "acc": "#1e4d3b",
+  "acc2": "#c9a227",
+  "hero": "#1e4d3b",
+  "heroInk": "#f6f1e7"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Jost"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}

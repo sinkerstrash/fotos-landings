@@ -1,0 +1,76 @@
+{
+ "slug": "la-parroquia-sevilla-wia5",
+ "name": "La Parroquia Abacería",
+ "city": "Sevilla",
+ "cat": "Abacería",
+ "opened": "feb 2026",
+ "addr": "C. Zaragoza, 15, 41001 Sevilla",
+ "ig": "@laparroquiaabaceria",
+ "tagline": "Buen vino, mejores tapas y mucha verdad.",
+ "intro": "Abacería con sabor a tradición en la calle Zaragoza: buen vino, tapas de verdad y guisos de cuchara en un salón acogedor con lámparas de mimbre y cajas de vino en la pared.",
+ "logo": "la-parroquia-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-parroquia-sevilla/hero.webp",
+ "stars": [
+  [
+   "Buen vino",
+   "El vino se sirve como manda, en copa grande y sin prisa.",
+   "la-parroquia-sevilla/hero.webp"
+  ],
+  [
+   "El salón",
+   "Lámparas de mimbre, madera y cajas de vino: ambiente acogedor.",
+   "la-parroquia-sevilla/interior.webp"
+  ],
+  [
+   "Guiso de garbanzos con gambas",
+   "De cuchara, como los de siempre.",
+   "la-parroquia-sevilla/garbanzos.webp"
+  ],
+  [
+   "Carne guisada",
+   "A fuego lento, con patatas y una copa de blanco.",
+   "la-parroquia-sevilla/guiso.webp"
+  ],
+  [
+   "De la cazuela",
+   "Tomate casero y gambas al ajillo, en cazuela de barro.",
+   "la-parroquia-sevilla/cazuelas.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Vino, tapas y mucha verdad, de pie en la barra."
+  ],
+  [
+   "Mesas",
+   "Guisos de cuchara para sentarse sin prisa."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a domingo",
+   "12:30 – 23:50"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google.",
+ "reserve": "Sin reservas publicadas: pásate directamente o escríbeles por Instagram (@laparroquiaabaceria).",
+ "theme": {
+  "bg": "#faf4ec",
+  "surf": "#ffffff",
+  "ink": "#2e1a20",
+  "muted": "#6d5560",
+  "line": "#e8d9cf",
+  "acc": "#6e1e3a",
+  "acc2": "#c9a227",
+  "hero": "#6e1e3a",
+  "heroInk": "#f8ecec"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00"
+}
