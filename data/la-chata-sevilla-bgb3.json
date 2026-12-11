@@ -1,0 +1,70 @@
+{
+ "slug": "la-chata-sevilla-bgb3",
+ "name": "Cervecería La Chata",
+ "city": "Sevilla",
+ "cat": "Cervecería · Tapas",
+ "opened": "23 ene 2026",
+ "addr": "Ronda de Triana, 3, 41010 Sevilla",
+ "ig": "@lachatadetriana",
+ "tagline": "Una cervecería de las de siempre. Sin tonterías y con fútbol.",
+ "intro": "Desayunos con varios panes, frituras de pescado, aliños y guisos en Triana. El paté de ave de El Viejo Tito y el cachopo de La Extremeña, con Cruzcampo de tirador y todos los partidos.",
+ "logo": "la-chata-sevilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-chata-sevilla/hero.webp",
+ "stars": [
+  [
+   "Platos para compartir",
+   "Salsas para no dejar ni una gota y buenos vinos.",
+   "la-chata-sevilla/platos.webp"
+  ],
+  [
+   "Alcachofas y salmorejo",
+   "Un clásico que siempre apetece.",
+   "la-chata-sevilla/alcachofas.webp"
+  ],
+  [
+   "Tapeo de siempre",
+   "Frituras, aliños y guisos de los de antes.",
+   "la-chata-sevilla/tapeo.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "El mejor ambiente de Triana para disfrutar."
+  ],
+  [
+   "Barra",
+   "Cerveza bien fría y buen rato."
+  ]
+ ],
+ "hours": [
+  [
+   "Desayunos",
+   "Mañanas"
+  ],
+  [
+   "Tapeo",
+   "Mediodía y tarde"
+  ]
+ ],
+ "hours_note": "Horario exacto por confirmar con vosotros.",
+ "reserve": "Reservas y pedidos por WhatsApp: 645 45 47 14.",
+ "theme": {
+  "bg": "#fbf3e8",
+  "surf": "#ffffff",
+  "ink": "#2b1d16",
+  "muted": "#6b5a4c",
+  "line": "#ead9c2",
+  "acc": "#a83226",
+  "acc2": "#e8b64c",
+  "hero": "#7c241a",
+  "heroInk": "#fff3e0"
+ },
+ "font": [
+  "DM Serif Display",
+  "DM Sans"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

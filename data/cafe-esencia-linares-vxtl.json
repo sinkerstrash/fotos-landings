@@ -1,0 +1,66 @@
+{
+ "slug": "cafe-esencia-linares-vxtl",
+ "name": "Café Esencia",
+ "city": "Linares",
+ "cat": "Cafetería",
+ "opened": "16 sep 2026",
+ "addr": "C/ Isaac Peral, 36, 23700 Linares, Jaén",
+ "ig": "@cafeesencia_linares",
+ "tagline": "Café e infusiones naturales.",
+ "intro": "Café 100% natural arábico, desayunos, dulces y tartas caseras en Linares. Un lugar acogedor para compartir buenos momentos.",
+ "logo": "cafe-esencia-linares/logo.webp",
+ "logo_style": "",
+ "hero_img": "cafe-esencia-linares/hero.webp",
+ "stars": [
+  [
+   "Café 100% arábico",
+   "Para los amantes del café, natural y de calidad.",
+   "cafe-esencia-linares/cafe-arabico.webp"
+  ],
+  [
+   "Buen café, buenos momentos",
+   "Y un lugar para compartirlos.",
+   "cafe-esencia-linares/buen-cafe.webp"
+  ],
+  [
+   "La vida es mejor con un buen café",
+   "Croissant, café y buenos momentos.",
+   "cafe-esencia-linares/apertura.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Café e infusiones naturales."
+  ],
+  [
+   "Rincón",
+   "Para compartir buenos momentos."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a sábado",
+   "8:30 – 20:30"
+  ]
+ ],
+ "hours_note": "Horario según su ficha pública; lo confirmamos con vosotros.",
+ "reserve": "Escríbenos por WhatsApp: 690 99 89 50.",
+ "theme": {
+  "bg": "#f6f3ec",
+  "surf": "#ffffff",
+  "ink": "#2a211a",
+  "muted": "#6b5f52",
+  "line": "#e4dccb",
+  "acc": "#4a6b4f",
+  "acc2": "#c08a4e",
+  "hero": "#33513a",
+  "heroInk": "#f3ead9"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

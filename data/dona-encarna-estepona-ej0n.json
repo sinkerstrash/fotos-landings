@@ -1,0 +1,71 @@
+{
+ "slug": "dona-encarna-estepona-ej0n",
+ "name": "Doña Encarna",
+ "city": "Estepona",
+ "cat": "Taberna · Cocina andaluza",
+ "opened": "5 jun 2026",
+ "addr": "C. Castillo, 25, 29680 Estepona, Málaga",
+ "ig": "@dona_encarna_estepona",
+ "tagline": "Bodega andaluza en pleno casco histórico.",
+ "intro": "Cocina tradicional andaluza frente al castillo: boquerones malagueños, cazón en adobo, tortillita de camarones, atún rojo de almadraba, carrillera ibérica y rabo de toro.",
+ "logo": "dona-encarna-estepona/logo.webp",
+ "logo_style": "",
+ "hero_img": "dona-encarna-estepona/hero.webp",
+ "stars": [
+  [
+   "Rabo de toro",
+   "Dicen que hay platos capaces de levantar a un muerto…",
+   "dona-encarna-estepona/rabo-toro.webp"
+  ],
+  [
+   "Mesa andaluza",
+   "Jamoncito, queso y buena compañía.",
+   "dona-encarna-estepona/hero.webp"
+  ],
+  [
+   "Tapa de queso",
+   "Para empezar, para hacer una pausa, para seguir.",
+   "dona-encarna-estepona/queso.webp"
+  ],
+  [
+   "La pizarra",
+   "Cocina auténtica, anunciada con arte.",
+   "dona-encarna-estepona/pizarra.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "En el casco histórico, frente al castillo."
+  ],
+  [
+   "Interior",
+   "Bodega andaluza con encanto."
+  ]
+ ],
+ "hours": [
+  [
+   "Comidas y cenas",
+   "Según su Instagram"
+  ]
+ ],
+ "hours_note": "Horario exacto por confirmar con vosotros.",
+ "reserve": "Reservas por teléfono o WhatsApp: 650 09 00 95.",
+ "theme": {
+  "bg": "#faf3e6",
+  "surf": "#ffffff",
+  "ink": "#2e1a14",
+  "muted": "#6e564a",
+  "line": "#ead8bd",
+  "acc": "#7a1f2b",
+  "acc2": "#d9a441",
+  "hero": "#5e1620",
+  "heroInk": "#fbeed3"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

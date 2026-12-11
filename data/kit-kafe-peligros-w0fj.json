@@ -1,0 +1,66 @@
+{
+ "slug": "kit-kafe-peligros-w0fj",
+ "name": "Kit Kafé",
+ "city": "Peligros",
+ "cat": "Cafetería",
+ "opened": "sep 2026",
+ "addr": "C/ Asturias, 6, 18210 Peligros, Granada",
+ "ig": "@cafeteria_kitkafe",
+ "tagline": "Desayunos, brunch y buen café en Navegran.",
+ "intro": "Desayunos desde las 7:00: tostadas, molletes, brunch en pan brioche y tostadas premium. Al mediodía, bocadillos, hamburguesas y sándwiches, para tomar allí o llevar.",
+ "logo": "kit-kafe-peligros/logo.webp",
+ "logo_style": "",
+ "hero_img": "kit-kafe-peligros/hero.webp",
+ "stars": [
+  [
+   "Tostada de aguacate",
+   "Aguacate con topping de semillas y pavo.",
+   "kit-kafe-peligros/tostada-aguacate.webp"
+  ],
+  [
+   "Paella de los viernes",
+   "Esto está increíblemente bueno.",
+   "kit-kafe-peligros/paella.webp"
+  ],
+  [
+   "La golosa",
+   "Queso fresco, nueces y miel, una de las más deseadas.",
+   "kit-kafe-peligros/golosa.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Desayunos desde las 7:00."
+  ],
+  [
+   "Terraza",
+   "Para tomar allí o llevar."
+  ]
+ ],
+ "hours": [
+  [
+   "Desayunos",
+   "Desde las 7:00"
+  ]
+ ],
+ "hours_note": "Horario exacto por confirmar con vosotros.",
+ "reserve": "Escríbenos por WhatsApp: 689 34 36 84.",
+ "theme": {
+  "bg": "#fdf8ef",
+  "surf": "#ffffff",
+  "ink": "#26221c",
+  "muted": "#6b6152",
+  "line": "#ecdfc6",
+  "acc": "#d97b29",
+  "acc2": "#f2c14e",
+  "hero": "#b85c14",
+  "heroInk": "#fff3df"
+ },
+ "font": [
+  "Bricolage Grotesque",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

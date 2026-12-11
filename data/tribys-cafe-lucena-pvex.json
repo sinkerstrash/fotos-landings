@@ -1,0 +1,66 @@
+{
+ "slug": "tribys-cafe-lucena-pvex",
+ "name": "Tribys Café",
+ "city": "Lucena",
+ "cat": "Bar-cafetería",
+ "opened": "2 oct 2026",
+ "addr": "Parque Europa, Lucena, Córdoba",
+ "ig": "@tribyscafe",
+ "tagline": "Café, desayunos y meriendas en el Parque Europa.",
+ "intro": "Café, refrescos, montaditos y bocadillos en el parque familiar de Lucena. Lattes nuevos, matcha latte y migas caseras.",
+ "logo": "tribys-cafe-lucena/logo.webp",
+ "logo_style": "",
+ "hero_img": "tribys-cafe-lucena/hero.webp",
+ "stars": [
+  [
+   "Nuevos lattes",
+   "Para los amantes del café, con toque kinder y más.",
+   "tribys-cafe-lucena/hero.webp"
+  ],
+  [
+   "Matcha latte",
+   "Cremoso, fresquito y con ese sabor tan especial.",
+   "tribys-cafe-lucena/matcha.webp"
+  ],
+  [
+   "Apertura",
+   "El quiosco del Parque Europa, desde el 1 de octubre.",
+   "tribys-cafe-lucena/apertura.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "Cubierta para disfrutarla todo el año."
+  ],
+  [
+   "Parque Europa",
+   "En el parque familiar de Lucena."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a domingo",
+   "Desde las 8:00"
+  ]
+ ],
+ "hours_note": "Horario según el Ayuntamiento de Lucena.",
+ "reserve": "Reserva por Instagram: @tribyscafe o por teléfono 957 968 717.",
+ "theme": {
+  "bg": "#f4f7ee",
+  "surf": "#ffffff",
+  "ink": "#1f2a1e",
+  "muted": "#5b6b57",
+  "line": "#dde5cd",
+  "acc": "#4c7a45",
+  "acc2": "#d8c27a",
+  "hero": "#2f5230",
+  "heroInk": "#eef3df"
+ },
+ "font": [
+  "DM Serif Display",
+  "DM Sans"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

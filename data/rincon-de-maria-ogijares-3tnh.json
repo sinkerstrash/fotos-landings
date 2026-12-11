@@ -1,0 +1,56 @@
+{
+ "slug": "rincon-de-maria-ogijares-3tnh",
+ "name": "Rincón de María",
+ "city": "Ogíjares",
+ "cat": "Café-bar",
+ "opened": "jun 2026",
+ "addr": "C/ Zamora, 130, Polígono Tecnológico, 18151 Ogíjares, Granada",
+ "ig": "",
+ "tagline": "Tapas caseras por menos de 10 €.",
+ "intro": "Desayunos y tapas caseras baratas en el Polígono Tecnológico de Ogíjares, con el jamón asado como especialidad de la casa. También albóndigas, migas, callos y calamares en salsa americana.",
+ "stars": [
+  [
+   "Jamón asado",
+   "La especialidad de la casa."
+  ],
+  [
+   "Tapas caseras",
+   "Albóndigas, migas, callos y calamares en salsa americana."
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Desayunos y tapeo."
+  ],
+  [
+   "Salón",
+   "Para comer a buen precio."
+  ]
+ ],
+ "hours": [
+  [
+   "Desayunos y comidas",
+   "Según su ficha pública"
+  ]
+ ],
+ "hours_note": "Horario exacto por confirmar con vosotros. Fotos pendientes: el negocio no tiene Instagram localizado.",
+ "reserve": "Reservas por WhatsApp: 666 77 75 11.",
+ "theme": {
+  "bg": "#f8f4e9",
+  "surf": "#ffffff",
+  "ink": "#23201a",
+  "muted": "#5f5a48",
+  "line": "#e4dcc0",
+  "acc": "#8a6d1f",
+  "acc2": "#d9a441",
+  "hero": "#4a3f1c",
+  "heroInk": "#f5ecd2"
+ },
+ "font": [
+  "DM Serif Display",
+  "DM Sans"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

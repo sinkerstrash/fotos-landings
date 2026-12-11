@@ -1,0 +1,70 @@
+{
+ "slug": "rincon-montefrio-armilla-625l",
+ "name": "Rincón Montefrío",
+ "city": "Armilla",
+ "cat": "Bar · Cafetería-bar",
+ "opened": "abr 2026",
+ "addr": "Plaza Poniente, local 2, 18100 Armilla, Granada",
+ "ig": "@rinconmontefrio",
+ "tagline": "Desayunos con alma, tapas con tradición.",
+ "intro": "Cocina de bar con productos de Montefrío: quesos premiados y aceite de oliva «Chorreao». Desayunos, tapas y meriendas con terraza junto al parque infantil.",
+ "logo": "rincon-montefrio-armilla/logo.webp",
+ "logo_style": "",
+ "hero_img": "rincon-montefrio-armilla/hero.webp",
+ "stars": [
+  [
+   "Tabla para compartir",
+   "Quesos de Montefrío para compartir.",
+   "rincon-montefrio-armilla/tabla.webp"
+  ],
+  [
+   "Revuelto de setas de álamo",
+   "Hay platos que piden pan.",
+   "rincon-montefrio-armilla/revuelto-setas.webp"
+  ],
+  [
+   "Gilda",
+   "De anchoa o de boquerón, una de cada.",
+   "rincon-montefrio-armilla/gilda.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "En modo invierno, junto al parque infantil."
+  ],
+  [
+   "Barra y salón",
+   "Desayunos y tapeo casero."
+  ]
+ ],
+ "hours": [
+  [
+   "Desayunos",
+   "Desde primera hora"
+  ],
+  [
+   "Mediodía y tarde",
+   "Tapas y meriendas"
+  ]
+ ],
+ "hours_note": "Horario exacto por confirmar con vosotros.",
+ "reserve": "Reservas por WhatsApp: 722 86 69 69.",
+ "theme": {
+  "bg": "#f7f4e8",
+  "surf": "#ffffff",
+  "ink": "#20261a",
+  "muted": "#5f6b4e",
+  "line": "#e3ddc2",
+  "acc": "#5a6b2f",
+  "acc2": "#d9a441",
+  "hero": "#3d4a22",
+  "heroInk": "#f2ecd8"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Manrope"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "clemencia-tomares-c8ub",
+ "name": "Clemencia",
+ "city": "Tomares",
+ "cat": "Restaurante de brasas y arroces",
+ "opened": "15 may 2026",
+ "addr": "C. Virgen de los Dolores, 2, 41940 Tomares, Sevilla",
+ "ig": "@clemenciatomares",
+ "tagline": "Sin prisas pero con brasas.",
+ "intro": "Brasas en horno Josper, atún rojo de almadraba y arroces en Tomares. Presa ibérica, chuletón y T-bone con maduración de 35-45 días, y un patio interior con fuente.",
+ "logo": "clemencia-tomares/logo.webp",
+ "logo_style": "",
+ "hero_img": "clemencia-tomares/hero.webp",
+ "stars": [
+  [
+   "Chuletón Simmental",
+   "Maduración de 35-45 días, un punto jugoso y ese sabor que solo da la brasa.",
+   "clemencia-tomares/hero.webp"
+  ],
+  [
+   "Huevos rotos con atún rojo",
+   "Patatas trufadas, huevo y atún rojo de almadraba.",
+   "clemencia-tomares/huevos-rotos.webp"
+  ],
+  [
+   "Arroz de codillo",
+   "Arroz fuera de carta acompañado de setas.",
+   "clemencia-tomares/arroz-codillo.webp"
+  ],
+  [
+   "T-Bone Simmental",
+   "Maduración de 35-45 días y un punto que habla solo.",
+   "clemencia-tomares/t-bone.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Patio interior",
+   "Con fuente, cubierto y con estufas para el frío."
+  ],
+  [
+   "Barra y salón",
+   "Brasas a la vista y tapeo de autor."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a domingo",
+   "13:00 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Reserva tu mesa por teléfono (954 05 55 56) o desde el enlace de su Instagram.",
+ "theme": {
+  "bg": "#faf6ee",
+  "surf": "#ffffff",
+  "ink": "#14291f",
+  "muted": "#5c6b5f",
+  "line": "#e6dcc8",
+  "acc": "#1d4d33",
+  "acc2": "#c9a227",
+  "hero": "#14291f",
+  "heroInk": "#f5ead0"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

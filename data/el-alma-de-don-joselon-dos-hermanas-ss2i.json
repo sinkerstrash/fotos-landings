@@ -1,0 +1,70 @@
+{
+ "slug": "el-alma-de-don-joselon-dos-hermanas-ss2i",
+ "name": "El Alma de Don Joselón",
+ "city": "Dos Hermanas",
+ "cat": "Bar-cafetería",
+ "opened": "16 mar 2026",
+ "addr": "C/ Doctor Fleming, 30, 41701 Dos Hermanas, Sevilla",
+ "ig": "@elalmadedonjoselon",
+ "tagline": "Donde el sabor tiene historia.",
+ "intro": "Unas 60 tostadas para desayunar: pringá, carne mechada, tortilla propia con alioli casero, bagels y croasanes. Al mediodía y por la noche, tapeo tradicional.",
+ "logo": "el-alma-de-don-joselon-dos-hermanas/logo.webp",
+ "logo_style": "",
+ "hero_img": "el-alma-de-don-joselon-dos-hermanas/hero.webp",
+ "stars": [
+  [
+   "Tostada de cúrcuma",
+   "Pan de cúrcuma con pasas, queso fresco y aguacate.",
+   "el-alma-de-don-joselon-dos-hermanas/tostada-curcuma.webp"
+  ],
+  [
+   "Menú de Navidad",
+   "Platos para disfrutar alrededor de la mesa.",
+   "el-alma-de-don-joselon-dos-hermanas/menu-navidad.webp"
+  ],
+  [
+   "Nuestra carta",
+   "60 tostadas, panes y tapeo con precios.",
+   "el-alma-de-don-joselon-dos-hermanas/carta.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Desayunos y tapeo."
+  ],
+  [
+   "Salón",
+   "Para comer bien y a buen precio."
+  ]
+ ],
+ "hours": [
+  [
+   "Desayunos",
+   "Mañanas"
+  ],
+  [
+   "Mediodía y noche",
+   "Tapeo tradicional"
+  ]
+ ],
+ "hours_note": "Horario exacto por confirmar con vosotros.",
+ "reserve": "Reservas por WhatsApp: 645 50 28 09.",
+ "theme": {
+  "bg": "#faf5ea",
+  "surf": "#ffffff",
+  "ink": "#241a12",
+  "muted": "#6b5a48",
+  "line": "#e8dcc4",
+  "acc": "#8a4b23",
+  "acc2": "#d9a441",
+  "hero": "#5f3016",
+  "heroInk": "#fbeed3"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Manrope"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}

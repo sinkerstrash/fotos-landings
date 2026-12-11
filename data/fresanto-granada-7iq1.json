@@ -1,0 +1,66 @@
+{
+ "slug": "fresanto-granada-7iq1",
+ "name": "Fresanto",
+ "city": "Granada",
+ "cat": "Fresas con chocolate",
+ "opened": "1 oct 2026",
+ "addr": "C/ Mesones, 21, 18001 Granada",
+ "ig": "@fresanto_",
+ "tagline": "Las mejores fresas con chocolate.",
+ "intro": "Fresas frescas con chocolate (con leche, blanco, Nutella), crema de pistacho y toppings, en vaso para llevar. También plátano y yogur helado.",
+ "logo": "fresanto-granada/logo.webp",
+ "logo_style": "",
+ "hero_img": "fresanto-granada/hero.webp",
+ "stars": [
+  [
+   "Compartir es vivir",
+   "Un Fresanto se comparte.",
+   "fresanto-granada/compartir.webp"
+  ],
+  [
+   "La cara de elegir Fresanto",
+   "Fresas con chocolate y frutos secos.",
+   "fresanto-granada/cara.webp"
+  ],
+  [
+   "Pedir solo un Fresanto",
+   "Es de saber cosas.",
+   "fresanto-granada/solo-uno.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Tienda",
+   "En plena calle Mesones, en el centro."
+  ],
+  [
+   "Para llevar",
+   "En vaso, para disfrutar paseando."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "13:00 – 21:00"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Pídelo por Instagram: @fresanto_ o pásate por Mesones, 21.",
+ "theme": {
+  "bg": "#fdf3f2",
+  "surf": "#ffffff",
+  "ink": "#2b1518",
+  "muted": "#6e4a50",
+  "line": "#f0d4d2",
+  "acc": "#c22e4a",
+  "acc2": "#7a4a2b",
+  "hero": "#8f1d33",
+  "heroInk": "#ffe9ec"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ],
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-10T00:00:00+01:00"
+}
