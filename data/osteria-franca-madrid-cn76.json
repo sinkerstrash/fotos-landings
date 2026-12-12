@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "osteria-franca-madrid-cn76",
+ "name": "Osteria Franca",
+ "city": "Madrid",
+ "cat": "Casa de comidas italiana",
+ "opened": "oct 2026",
+ "addr": "C. de Juan de Austria, 25, 28010 Madrid",
+ "ig": "@osteria.franca",
+ "tagline": "A tavola. Il resto può aspettare.",
+ "intro": "Casa de comidas italiana en Chamberí, hermana de Olea, abierta en octubre de 2026. Pasta fresca hecha cada día, focaccia de fermentación larga y vinos italianos, a la luz de las velas.",
+ "logo": "osteria-franca-madrid/logo.webp",
+ "logo_style": "",
+ "hero_img": "osteria-franca-madrid/hero.webp",
+ "stars": [
+  [
+   "Pasta fresca",
+   "Mafaldine al ragù, spaghetti alle vongole y gnocchi cacio e pepe.",
+   "osteria-franca-madrid/plato.webp"
+  ],
+  [
+   "La barra",
+   "Barra de madera y lámparas blancas en Juan de Austria.",
+   "osteria-franca-madrid/hero.webp"
+  ],
+  [
+   "El tiramisú",
+   "El final italiano de la cena.",
+   "osteria-franca-madrid/tiramisu.webp"
+  ],
+  [
+   "La cocina",
+   "Pasta hecha en casa cada día.",
+   "osteria-franca-madrid/cocina.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para cenar frente a la cocina."
+  ],
+  [
+   "Las mesas",
+   "Cenas largas para compartir."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a sábado",
+   "cenas desde las 20:30"
+  ],
+  [
+   "Viernes y sábado",
+   "comidas desde las 13:30"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "WhatsApp 637 39 18 32 o reservas vía CoverManager.",
+ "theme": {
+  "bg": "#faf5ea",
+  "surf": "#ffffff",
+  "ink": "#2e2114",
+  "muted": "#7d6a52",
+  "line": "#e8dcc4",
+  "acc": "#8a5a1e",
+  "acc2": "#5c6b3c",
+  "hero": "#2b1d10",
+  "heroInk": "#f7ecd8"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Inter"
+ ]
+}

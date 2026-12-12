@@ -1,0 +1,64 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "nabi-coffee-roaster-la-tejita-j9c4",
+ "name": "NABI Coffee Roaster",
+ "city": "La Tejita, Tenerife",
+ "cat": "Café de especialidad tostado en el local",
+ "opened": "2026",
+ "addr": "Street Market La Tejita, Avenida Los Abrigos, 38618 La Tejita, Tenerife",
+ "ig": "",
+ "tagline": "El grano llega verde y se tuesta aquí, delante de ti.",
+ "intro": "Nueva cafetería de especialidad de 2026 en el Street Market La Tejita: tuestan su propio café en el local y lo acompañan de dulces caseros y focaccias artesanales. También venden café en grano recién tostado para casa.",
+ "stars": [
+  [
+   "Café recién tostado",
+   "De grano verde a tu taza, tostado en el propio local."
+  ],
+  [
+   "Dulces caseros",
+   "Tarta de naranja con cúrcuma, crumble de manzana y cupcake de zanahoria."
+  ],
+  [
+   "Focaccias artesanales",
+   "La opción salada, hecha en la casa."
+  ],
+  [
+   "Café en grano",
+   "Para llevarte la experiencia a casa."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para ver y oler el tueste mientras te preparan el café."
+  ],
+  [
+   "Street Market La Tejita",
+   "En la Avenida Los Abrigos, al sur de Tenerife."
+  ]
+ ],
+ "hours": [
+  [
+   "Consulta",
+   "Horario pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Las fuentes publican horarios distintos (miércoles a domingo 8:30–17:00 en prensa de julio; directorios posteriores difieren). Confirmar antes de publicar.",
+ "reserve": "Consulta por teléfono 616 77 97 58.",
+ "theme": {
+  "bg": "#efe6da",
+  "surf": "#fdf9f2",
+  "ink": "#31241a",
+  "muted": "#7d6a58",
+  "line": "#ddcdb6",
+  "acc": "#7a4a21",
+  "acc2": "#a3b18a",
+  "hero": "#261a11",
+  "heroInk": "#efe6da"
+ },
+ "font": [
+  "Space Grotesk",
+  "Inter"
+ ]
+}

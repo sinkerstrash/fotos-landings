@@ -1,0 +1,62 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "cafe-reservados-bar-ourense-xx0h",
+ "name": "Café Reservados Bar",
+ "city": "Ourense",
+ "cat": "Café cultural",
+ "opened": "oct 2026",
+ "addr": "Calle Samuel Eiján 3, Ourense",
+ "ig": "@cafereservadosbar",
+ "tagline": "La cafetería de los camareros que cantan.",
+ "intro": "Café cultural inaugurado el 27 de octubre de 2026 en el antiguo Café Isaac, impulsado por Nixon García y Mishell Moreno, vocalistas de Reservados Band. Desayunos, conciertos y escaparate para nuevos talentos.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "Desayunos",
+   "Gofres, tostadas, bagels y bowls."
+  ],
+  [
+   "Sé tú el artista",
+   "Crea tu combinación, ponle nombre y compártela en Instagram."
+  ],
+  [
+   "Café irlandés",
+   "Con un toque propio de la casa."
+  ],
+  [
+   "Domingos de vermú",
+   "El plan de domingo en Samuel Eiján."
+  ]
+ ],
+ "zones": [
+  [
+   "Café cultural",
+   "Escaparate abierto a todo el que tenga un talento."
+  ],
+  [
+   "Conciertos",
+   "Música en directo, con especial presencia desde los jueves."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario pendiente de confirmar en su Instagram.",
+ "reserve": "WhatsApp 614 584 949 o Instagram @cafereservadosbar.",
+ "theme": {
+  "bg": "#f5f0f7",
+  "surf": "#ffffff",
+  "ink": "#2c2233",
+  "muted": "#74657f",
+  "line": "#ddd2e6",
+  "acc": "#6e3a7a",
+  "acc2": "#c98a2d",
+  "hero": "#2c2233",
+  "heroInk": "#f5f0f7"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

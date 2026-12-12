@@ -1,0 +1,87 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "gula-logrono-ijpa",
+ "name": "GULA",
+ "city": "Logroño",
+ "cat": "Tartas de queso artesanales, fresas y helado",
+ "opened": "19 mar 2026",
+ "addr": "Calle Siervas de Jesús, 2, Logroño",
+ "ig": "@tienesgula",
+ "tagline": "Tartas de queso desde 1 €, fresas nacionales y helado todo el año.",
+ "intro": "Abierto el 19 de marzo de 2026 entre Gran Vía y Bretón de los Herreros. Tartas de queso artesanales personalizables con 18 toppings, fresas con Nutella o pistacho, helado italiano soft y açaí.",
+ "logo": "gula-logrono/logo.webp",
+ "logo_style": "",
+ "hero_img": "gula-logrono/hero.webp",
+ "stars": [
+  [
+   "Açaí bowls",
+   "Açaí auténtico de Brasil, con 5 toppings incluidos.",
+   "gula-logrono/hero.webp"
+  ],
+  [
+   "Panettones",
+   "Artesanales y muy rellenos, en su primer año.",
+   "gula-logrono/panettone.webp"
+  ],
+  [
+   "Fresas con topping",
+   "Fresas 100% nacionales con Nutella, pistacho o lo que quieras.",
+   "gula-logrono/fresas.webp"
+  ],
+  [
+   "Tarta de queso",
+   "Porciones desde 1 € y tartas enteras desde 19 €, a tu gusto.",
+   "gula-logrono/acai.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "En el local",
+   "En Siervas de Jesús 2, frente a Suite."
+  ],
+  [
+   "A domicilio",
+   "También en Glovo."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a miércoles",
+   "13:00 – 22:00"
+  ],
+  [
+   "Jueves",
+   "13:00 – 00:00"
+  ],
+  [
+   "Viernes",
+   "13:00 – 00:30"
+  ],
+  [
+   "Sábado",
+   "12:00 – 00:30"
+  ],
+  [
+   "Domingo",
+   "12:00 – 22:00"
+  ]
+ ],
+ "hours_note": "Horario publicado en su anuncio de apertura.",
+ "reserve": "Por Instagram @tienesgula.",
+ "theme": {
+  "bg": "#fff6d9",
+  "surf": "#ffffff",
+  "ink": "#241a00",
+  "muted": "#8a7a4a",
+  "line": "#f2e2a8",
+  "acc": "#e8a33d",
+  "acc2": "#c1272d",
+  "hero": "#f2b705",
+  "heroInk": "#241a00"
+ },
+ "font": [
+  "Archivo Black",
+  "Inter"
+ ]
+}

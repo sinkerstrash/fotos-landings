@@ -1,0 +1,61 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "nativo-a-coruna-rtsg",
+ "name": "Nativö",
+ "city": "A Coruña",
+ "cat": "Restaurante fusión gallega-caribeña · vinos y cócteles",
+ "opened": "6 mar 2026",
+ "addr": "Calle Capitán Troncoso, 18, 15001 A Coruña",
+ "ig": "@nativo.acoruna",
+ "tagline": "Galicia y el Caribe en la misma mesa, en plena Ciudad Vieja.",
+ "intro": "Restaurante abierto el 6 de marzo de 2026 junto a María Pita, en el antiguo A Yebolina. Fusión gallego-caribeña con vinos y cócteles: pulpo con plátano maduro, bacalao y ensalada templada entre sus platos fotografiados.",
+ "logo": "nativo-a-coruna/logo.webp",
+ "logo_style": "",
+ "hero_img": "nativo-a-coruna/hero.webp",
+ "stars": [
+  [
+   "Ensalada templada",
+   "Uno de los platos que enseñan en su Instagram.",
+   "nativo-a-coruna/ensalada.webp"
+  ],
+  [
+   "Bacalao",
+   "El bacalao de Nativö, directo de la cocina.",
+   "nativo-a-coruna/bacalao.webp"
+  ],
+  [
+   "Vinos y cócteles",
+   "Su bio lo resume: wines, cocktails & restaurante.",
+   "nativo-a-coruna/vinos.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La Ciudad Vieja",
+   "A un paso de María Pita, en Capitán Troncoso 18."
+  ],
+  [
+   "Sesiones de sábado",
+   "También programan sesiones con música en directo de DJ."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario no publicado en las fuentes consultadas; confirmar antes de enviar.",
+ "reserve": "Reserva por teléfono 617 952 420 o por Instagram @nativo.acoruna.",
+ "theme": {
+  "bg": "#f7f3ee",
+  "surf": "#ffffff",
+  "ink": "#141414",
+  "muted": "#6b6259",
+  "line": "#e3d9ce",
+  "acc": "#c1272d",
+  "acc2": "#e8a33d",
+  "hero": "#101010",
+  "heroInk": "#f7f3ee"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

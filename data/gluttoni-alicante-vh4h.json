@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "gluttoni-alicante-vh4h",
+ "name": "Gluttoni",
+ "city": "Alicante",
+ "cat": "Café de especialidad y pastelería",
+ "opened": "11 ene 2026",
+ "addr": "Carrer del Tucumán, 12, bajo derecha, Alicante",
+ "ig": "@gluttonicafe",
+ "tagline": "From human to human.",
+ "intro": "Cafetería de especialidad abierta el 11 de enero de 2026 cerca de Luceros, en el centro de Alicante, tras una etapa itinerante de coffee parties. Café, pastelería propia, tostadas generosas y eventos de barrio: run clubs, macarronadas y pop-ups.",
+ "logo": "gluttoni-alicante/logo.webp",
+ "logo_style": "",
+ "hero_img": "gluttoni-alicante/hero.webp",
+ "stars": [
+  [
+   "La tostada de la casa",
+   "Generosa, de las que da pena morder sin foto antes.",
+   "gluttoni-alicante/hero.webp"
+  ],
+  [
+   "Café y dulce",
+   "Café de especialidad con pastelería hecha en casa.",
+   "gluttoni-alicante/cafe.webp"
+  ],
+  [
+   "El local",
+   "En la calle Tucumán, a pocos minutos de Luceros.",
+   "gluttoni-alicante/fachada.webp"
+  ],
+  [
+   "El equipo",
+   "Álvaro, Alberto y la familia Gluttoni.",
+   "gluttoni-alicante/equipo.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Café, tortilla y gente bonita desde primera hora."
+  ],
+  [
+   "Eventos",
+   "Coffee parties, run clubs y pop-ups de fin de semana."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "8:00 – 19:00"
+  ],
+  [
+   "Sábado y domingo",
+   "9:00 – 19:00"
+  ]
+ ],
+ "hours_note": "Horario según su perfil de Instagram.",
+ "reserve": "Escríbenos por Instagram @gluttonicafe.",
+ "theme": {
+  "bg": "#faf7f0",
+  "surf": "#ffffff",
+  "ink": "#1e1c1a",
+  "muted": "#6e675e",
+  "line": "#e6ded0",
+  "acc": "#c1272d",
+  "acc2": "#e0a100",
+  "hero": "#1e1c1a",
+  "heroInk": "#faf7f0"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "el-mas-cubano-valdepenas-mfw5",
+ "name": "El Más Cubano",
+ "city": "Valdepeñas",
+ "cat": "Cafetería · gastronomía cubana y española",
+ "opened": "20 nov 2026",
+ "addr": "Av. Primero de Julio, 15, 13300 Valdepeñas",
+ "ig": "@elmascubanocafe",
+ "tagline": "Dos culturas en una: Cuba y España en la misma mesa.",
+ "intro": "Bar-cafetería inaugurado el 20 de noviembre de 2026 en la avenida Primero de Julio, creado por Mauricio Duany y Tamara López. Platos cubanos, desayunos y tardeos de sábado con música en directo.",
+ "logo": "el-mas-cubano-valdepenas/logo.webp",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "Ropa vieja y picadillo habanero",
+   "Clásicos cubanos en carta."
+  ],
+  [
+   "Bocadillo cubano",
+   "Con lechón recién asado, su especialidad."
+  ],
+  [
+   "Pizza cubana",
+   "También pizzas y tamal cubano."
+  ],
+  [
+   "Desayunos",
+   "Tostadas, tortillas y cafés para empezar el día."
+  ]
+ ],
+ "zones": [
+  [
+   "La cafetería",
+   "Desayunos, comidas y cenas."
+  ],
+  [
+   "El tardeo",
+   "Sábados con música en directo, sones cubanos y española."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario no confirmado en fuentes consultadas.",
+ "reserve": "Reserva por WhatsApp 641 99 56 50 o por Instagram @elmascubanocafe.",
+ "theme": {
+  "bg": "#fdf8ee",
+  "surf": "#ffffff",
+  "ink": "#241a10",
+  "muted": "#77644c",
+  "line": "#ecdfc6",
+  "acc": "#0e6b7a",
+  "acc2": "#c1272d",
+  "hero": "#10262b",
+  "heroInk": "#f6ecd8"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

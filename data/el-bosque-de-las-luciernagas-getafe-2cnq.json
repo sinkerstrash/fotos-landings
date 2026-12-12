@@ -1,0 +1,76 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "el-bosque-de-las-luciernagas-getafe-2cnq",
+ "name": "El Bosque de las Luciérnagas",
+ "city": "Getafe",
+ "cat": "Cafetería familiar 100% sin gluten",
+ "opened": "nov 2026",
+ "addr": "Avda. Buenos Aires, 1, 28907 Getafe",
+ "ig": "@el.bosque.de.las.luciernagas",
+ "tagline": "Donde cada momento se convierte en magia.",
+ "intro": "Cafetería familiar abierta en noviembre de 2026 en Getafe, 100% sin gluten y avalada por la Asociación de Celiacos. Juego, arte, sentidos y creatividad para peques y familias, con talleres y actividades.",
+ "logo": "el-bosque-de-las-luciernagas-getafe/logo.webp",
+ "logo_style": "",
+ "hero_img": "el-bosque-de-las-luciernagas-getafe/hero.webp",
+ "stars": [
+  [
+   "100% sin gluten",
+   "Aquí el gluten no es bienvenido; tú, sí.",
+   "el-bosque-de-las-luciernagas-getafe/hero.webp"
+  ],
+  [
+   "Zona de juegos",
+   "Casita de madera de dos pisos con tobogán, parque de bolas y pared de escalada."
+  ],
+  [
+   "Talleres y cumpleaños",
+   "Actividades, teatro sensorial y celebraciones en familia."
+  ]
+ ],
+ "zones": [
+  [
+   "La cafetería",
+   "Desayunos y meriendas sin gluten para toda la familia."
+  ],
+  [
+   "La zona de juegos",
+   "Juego libre mientras los mayores toman café."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a jueves",
+   "09:00 – 13:00 · 16:00 – 19:00"
+  ],
+  [
+   "Viernes",
+   "09:00 – 19:00"
+  ],
+  [
+   "Sábado",
+   "10:00 – 14:00 · 17:00 – 20:00"
+  ],
+  [
+   "Domingo",
+   "10:00 – 14:00 · 17:00 – 19:00"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar.",
+ "reserve": "WhatsApp 670 67 80 57.",
+ "theme": {
+  "bg": "#f4f8ee",
+  "surf": "#ffffff",
+  "ink": "#1e3320",
+  "muted": "#5f7a5e",
+  "line": "#d8e6cc",
+  "acc": "#2e6b34",
+  "acc2": "#d9a441",
+  "hero": "#17351f",
+  "heroInk": "#eef7e4"
+ },
+ "font": [
+  "Quicksand",
+  "Inter"
+ ]
+}

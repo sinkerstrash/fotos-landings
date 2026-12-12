@@ -1,0 +1,76 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "tasca-gallega-cartagena-q8d3",
+ "name": "Tasca Gallega",
+ "city": "Cartagena",
+ "cat": "Cocina gallega y tapeo",
+ "opened": "feb 2026",
+ "addr": "Plaza de San Francisco, 7, 30205 Cartagena",
+ "ig": "",
+ "tagline": "El auténtico sabor de Galicia en la plaza de San Francisco.",
+ "intro": "Abierta en febrero de 2026 en el antiguo local de Timber: cocina gallega de tapeo con el pulpo á feira como plato estrella, servido sobre madera, y caldo gallego para los días de frío.",
+ "stars": [
+  [
+   "Pulpo á feira",
+   "Con o sin cachelos, sobre base de madera: el plato estrella."
+  ],
+  [
+   "Caldo gallego",
+   "El clásico de invierno, de cuchara y sin prisas."
+  ],
+  [
+   "Tapeo gallego",
+   "Sabores de Galicia en una plaza peatonal del centro histórico."
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Bajo los árboles de la plaza de San Francisco."
+  ],
+  [
+   "El interior",
+   "Fresco y tranquilo, a un paso del Molinete."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles y jueves",
+   "11:30 – 23:00"
+  ],
+  [
+   "Viernes",
+   "11:30 – 00:00"
+  ],
+  [
+   "Sábado",
+   "12:00 – 00:30"
+  ],
+  [
+   "Domingo",
+   "12:00 – 18:00 · 19:30 – 23:30"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorio; otro directorio local no lo publica. Pendiente de confirmar.",
+ "reserve": "Consulta por teléfono 658 66 29 32.",
+ "theme": {
+  "bg": "#eef3f6",
+  "surf": "#ffffff",
+  "ink": "#173042",
+  "muted": "#5d7484",
+  "line": "#cfdde6",
+  "acc": "#1d5f8a",
+  "acc2": "#c0392b",
+  "hero": "#10283a",
+  "heroInk": "#eef3f6"
+ },
+ "font": [
+  "Lora",
+  "Inter"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "vantri-cafe-culleredo-n7xt",
+ "name": "Vantrí Café",
+ "city": "Culleredo",
+ "cat": "Cafetería de especialidad",
+ "opened": "nov 2026",
+ "addr": "Rúa Sanjurjo de Carricarte, 11, O Burgo, Culleredo",
+ "ig": "@vantricafe",
+ "tagline": "Buen café en O Burgo, con bollería artesana y productos Habaziro.",
+ "intro": "Cafetería de especialidad abierta en noviembre de 2026 en O Burgo (Culleredo), en la calle Sanjurjo de Carricarte. Café Veracruz, bollería artesana de Pablo El Morales y productos Habaziro, en un local acogedor de barrio.",
+ "logo": "vantri-cafe-culleredo/logo.webp",
+ "logo_style": "",
+ "hero_img": "vantri-cafe-culleredo/hero.webp",
+ "stars": [
+  [
+   "El café",
+   "Café de especialidad Veracruz, servido con arte latte.",
+   "vantri-cafe-culleredo/hero.webp"
+  ],
+  [
+   "Bollería artesana",
+   "Croissant relleno y dulces para acompañar el café.",
+   "vantri-cafe-culleredo/bolleria-artesana.webp"
+  ],
+  [
+   "Productos Habaziro",
+   "Dulces y productos Habaziro para llevar o regalar.",
+   "vantri-cafe-culleredo/productos-habaziro.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para el café de cada día en O Burgo."
+  ],
+  [
+   "El rincón dulce",
+   "Bollería y productos Habaziro para elegir sin prisa."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario regular pendiente de confirmar en su Instagram.",
+ "reserve": "Reserva por WhatsApp al 656 662 035 o por Instagram @vantricafe.",
+ "theme": {
+  "bg": "#faf5ea",
+  "surf": "#ffffff",
+  "ink": "#33241a",
+  "muted": "#7a6250",
+  "line": "#e9dcc6",
+  "acc": "#5c6b3c",
+  "acc2": "#a9713a",
+  "hero": "#2e2118",
+  "heroInk": "#faf0dd"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

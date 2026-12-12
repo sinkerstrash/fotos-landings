@@ -1,0 +1,60 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "heimatliebe-mallorca-palma-w3t8",
+ "name": "Heimatliebe Mallorca",
+ "city": "Palma de Mallorca",
+ "cat": "Restaurante alemán",
+ "opened": "10 sep 2026",
+ "addr": "Carrer del Llaüt, 9, 07610 Palma de Mallorca",
+ "ig": "",
+ "tagline": "Un pedacito de casa junto al mar, de desayuno a cena.",
+ "intro": "Abierto el 10 de septiembre de 2026 en Playa de Palma, cerca del Balneario 8: clásicos alemanes y platos nuevos, terraza al sol e interior climatizado, abierto todo el día desde las 8:00.",
+ "stars": [
+  [
+   "Desayunos",
+   "Café y clásicos de desayuno desde primera hora."
+  ],
+  [
+   "Clásicos y novedades",
+   "La carta mezcla lo familiar con ideas nuevas de la casa."
+  ],
+  [
+   "De día y de noche",
+   "Punto de encuentro para paseantes y para cenar sin prisas."
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Al sol, a pocos pasos de la playa."
+  ],
+  [
+   "El interior",
+   "Climatizado y luminoso para cualquier hora."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "8:00 – 23:00"
+  ]
+ ],
+ "hours_note": "Horario comunicado en su apertura.",
+ "reserve": "Consulta por teléfono 683 27 86 39.",
+ "theme": {
+  "bg": "#f3ead8",
+  "surf": "#fffaf0",
+  "ink": "#33302a",
+  "muted": "#7a7264",
+  "line": "#e0d3b8",
+  "acc": "#8a5a2b",
+  "acc2": "#31556e",
+  "hero": "#2c2620",
+  "heroInk": "#f3ead8"
+ },
+ "font": [
+  "Bitter",
+  "Inter"
+ ]
+}

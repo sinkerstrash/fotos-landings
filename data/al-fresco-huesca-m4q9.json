@@ -1,0 +1,74 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "al-fresco-huesca-m4q9",
+ "name": "Al Fresco",
+ "city": "Huesca",
+ "cat": "Cervecería artesana y espacio cultural",
+ "opened": "10 jul 2026",
+ "addr": "Plaza de San Pedro, 5, 22001 Huesca",
+ "ig": "@alfresco.bar",
+ "tagline": "Cerveza artesana, cultura y vida en la plaza.",
+ "intro": "Al Fresco inauguró el 10 de julio de 2026 en la plaza de San Pedro, tomando el relevo de L’Artesana de la mano de María y Edu. Un espacio sin barra tradicional, luminoso y abierto, para charlar, brindar y echar la tarde con cerveza artesana, música en directo, vinilos y monólogos.",
+ "logo": "al-fresco-huesca/logo.webp",
+ "logo_style": "",
+ "stars": [
+  [
+   "Cerveza artesana",
+   "Grifos rotando con referencias artesanas, también sin gluten y de temporada."
+  ],
+  [
+   "Espacio cultural",
+   "Conciertos, sesiones de vinilos, monólogos y presentaciones en el centro histórico."
+  ],
+  [
+   "Vida en la plaza",
+   "La tradición mediterránea de tomar el fresco, en la plaza de San Pedro."
+  ]
+ ],
+ "zones": [
+  [
+   "La plaza",
+   "Mesas para echar la tarde en uno de los rincones emblemáticos del casco histórico."
+  ],
+  [
+   "El local",
+   "Un espacio diáfano pensado para crear comunidad."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes, miércoles y jueves",
+   "18:00 – 24:00"
+  ],
+  [
+   "Viernes y sábado",
+   "18:00 – 01:00"
+  ],
+  [
+   "Domingo",
+   "18:00 – 24:00"
+  ],
+  [
+   "Martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google.",
+ "reserve": "Instagram @alfresco.bar y teléfono 622 74 90 60.",
+ "theme": {
+  "bg": "#fdf3e7",
+  "surf": "#ffffff",
+  "ink": "#2e1a12",
+  "muted": "#7a5a4a",
+  "line": "#f0ddc8",
+  "acc": "#d63a1f",
+  "acc2": "#e8a13a",
+  "hero": "#3a1408",
+  "heroInk": "#ffeedd"
+ },
+ "font": [
+  "Sora",
+  "Inter"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "misscouk-ogijares-twbn",
+ "name": "Misscouk",
+ "city": "Ogíjares",
+ "cat": "Moda infantil",
+ "opened": "25 sep 2026",
+ "addr": "Calle Real Alta, 1 · Local 8, 18151 Ogíjares",
+ "ig": "",
+ "tagline": "Ropa bonita, cómoda y de calidad para los peques.",
+ "intro": "Nuevo comercio de moda infantil en Ogíjares, abierto en septiembre de 2026. Ropa bonita, cómoda y de calidad para bebés y niños, en un espacio cuidado y con precios competitivos.",
+ "stars": [
+  [
+   "Moda para bebés",
+   "Prendas suaves y cómodas para los primeros meses."
+  ],
+  [
+   "Moda infantil",
+   "Ropa de calidad para niños y niñas."
+  ],
+  [
+   "Un espacio cuidado",
+   "Una tienda pensada para que las familias compren a gusto."
+  ]
+ ],
+ "zones": [
+  [
+   "La tienda",
+   "En la calle Real Alta, en pleno Ogíjares."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "10:00 – 14:00"
+  ],
+  [
+   "Martes a viernes",
+   "10:00 – 14:00 · 17:00 – 20:30"
+  ],
+  [
+   "Sábado",
+   "10:00 – 14:00"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorio comercial; confirmar en tienda.",
+ "reserve": "Consulta por teléfono en el 614 621 775.",
+ "theme": {
+  "bg": "#fdf7f0",
+  "surf": "#ffffff",
+  "ink": "#3a2b26",
+  "muted": "#92776a",
+  "line": "#f0e0d2",
+  "acc": "#d97b5f",
+  "acc2": "#7fb3a3",
+  "hero": "#402a24",
+  "heroInk": "#fdeedd"
+ },
+ "font": [
+  "Quicksand",
+  "Inter"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "xalar-barcelona-51rv",
+ "name": "Xalar Bar",
+ "city": "Barcelona",
+ "cat": "Cocina algueresa-catalana en Sant Gervasi",
+ "opened": "feb 2026",
+ "addr": "Carrer de Calvet, 47, 08021 Barcelona",
+ "ig": "@xalarbar",
+ "tagline": "Un bocí de l'Alguer a Barcelona: fusión algueresa-catalana.",
+ "intro": "Xalar abrió en febrero de 2026 en Sant Gervasi-Galvany con una propuesta única en Cataluña: la cocina de l'Alguer, la ciudad de Cerdeña donde aún se habla una variante del catalán. Menú nuevo cada semana, vino alguerés y espresso a 1 €.",
+ "logo": "xalar-barcelona/logo.webp",
+ "logo_style": "",
+ "hero_img": "xalar-barcelona/hero.webp",
+ "stars": [
+  [
+   "Musclos amb agliata",
+   "Mejillones con agliata de l'Alguer, expresión de la tradición sarda.",
+   "xalar-barcelona/musclos.webp"
+  ],
+  [
+   "Gnocchetti sards",
+   "A la campidanesa, con salchicha sarda, azafrán y pecorino.",
+   "xalar-barcelona/gnocchetti.webp"
+  ],
+  [
+   "Porquet a baixa temperatura",
+   "Cerdo sardo a baja temperatura con demi-glace y patata confitada.",
+   "xalar-barcelona/porquet.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El menú semanal",
+   "De lunes a viernes, platos que unen l'Alguer y Barcelona."
+  ],
+  [
+   "L'aperitiu",
+   "Apericena sardo con vinilos los jueves por la tarde."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes y martes",
+   "8:30 – 21:00"
+  ],
+  [
+   "Miércoles a viernes",
+   "8:30 – 23:00"
+  ],
+  [
+   "Sábado",
+   "9:00 – 17:00"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar.",
+ "reserve": "Contacto por WhatsApp 622 10 12 94 o por Instagram @xalarbar.",
+ "theme": {
+  "bg": "#f8efe6",
+  "surf": "#fffaf3",
+  "ink": "#332016",
+  "muted": "#8a6a55",
+  "line": "#e8d5c2",
+  "acc": "#a8542e",
+  "acc2": "#6b7f4e",
+  "hero": "#40261a",
+  "heroInk": "#f8ead9"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

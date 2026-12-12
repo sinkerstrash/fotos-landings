@@ -1,0 +1,74 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "entre-tazas-vitoria-e3s5",
+ "name": "Entre Tazas",
+ "city": "Vitoria-Gasteiz",
+ "cat": "Café de especialidad y repostería casera",
+ "opened": "primavera 2026",
+ "addr": "Av. Gasteiz, 89, Txagorritxu, 01009 Vitoria-Gasteiz",
+ "ig": "@entretazasgasteiz",
+ "tagline": "Café de especialidad, matcha y repostería casera en Txagorritxu.",
+ "intro": "Cafetería abierta en primavera de 2026 en la Avenida Gasteiz, en Txagorritxu. Café de especialidad —también en grano para llevar a casa—, matcha, kombucha y cold brew, con repostería casera y tostadas de masa madre, también sin gluten.",
+ "logo": "entre-tazas-vitoria/logo.webp",
+ "logo_style": "",
+ "hero_img": "entre-tazas-vitoria/hero.webp",
+ "stars": [
+  [
+   "Café de especialidad",
+   "Bien extraído y con mimo; si te ha gustado, te lo llevas en grano o molido a casa.",
+   "entre-tazas-vitoria/cartel.webp"
+  ],
+  [
+   "Cookie del mes",
+   "Cada mes una cookie nueva: la vuelta a la rutina es más amena con café y cookie.",
+   "entre-tazas-vitoria/cookie.webp"
+  ],
+  [
+   "Espresso al momento",
+   "Dos tazas a la vez en la máquina: así suena la mañana en Entre Tazas.",
+   "entre-tazas-vitoria/espresso.webp"
+  ],
+  [
+   "Repostería casera",
+   "Tarta de queso cremosa, red velvet, carrot cake y croissant de pistacho."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para el café rápido de cada mañana en el barrio."
+  ],
+  [
+   "La mesa",
+   "Matcha, kombucha o cold brew con algo dulce y sin prisa."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a viernes",
+   "9:00 – 19:45"
+  ],
+  [
+   "Sábado y domingo",
+   "9:30 – 13:45 · 16:30 – 19:45"
+  ]
+ ],
+ "hours_note": "Horario según sus publicaciones; lunes y martes no constan como días de apertura.",
+ "reserve": "Escríbeles por Instagram @entretazasgasteiz.",
+ "theme": {
+  "bg": "#f6f1e7",
+  "surf": "#fffdf7",
+  "ink": "#24301f",
+  "muted": "#6d725f",
+  "line": "#e2dbc4",
+  "acc": "#2f5d3a",
+  "acc2": "#b3543f",
+  "hero": "#22392a",
+  "heroInk": "#f1ecd9"
+ },
+ "font": [
+  "Libre Baskerville",
+  "Inter"
+ ]
+}

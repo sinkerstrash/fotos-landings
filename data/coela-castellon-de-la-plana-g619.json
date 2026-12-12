@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "coela-castellon-de-la-plana-g619",
+ "name": "Coela",
+ "city": "Castellón de la Plana",
+ "cat": "Brunch, café de especialidad y bakery",
+ "opened": "12 jun 2026",
+ "addr": "Carrer del Riu Tiétar, 4, Castelló de la Plana",
+ "ig": "@coela.coffee",
+ "tagline": "Donde pensar, recordar y conversar, con café de especialidad.",
+ "intro": "Abierto el 12 de junio de 2026 en la zona de Sensal. Café de especialidad, brunch y bakery con obrador propio: cinnamon rolls, focaccias, waffles y platos de mediodía caseros.",
+ "logo": "coela-castellon/logo.webp",
+ "logo_style": "",
+ "hero_img": "coela-castellon/hero.webp",
+ "stars": [
+  [
+   "Cinnamon roll",
+   "Un bestseller de su obrador, con glaseado casero.",
+   "coela-castellon/hero.webp"
+  ],
+  [
+   "Waffle americano",
+   "Gofre belga con cheddar, mermelada de bacon y huevos revueltos.",
+   "coela-castellon/waffle.webp"
+  ],
+  [
+   "Platos de mediodía",
+   "Bowls, wraps y tostas de temporada para comer a mediodía.",
+   "coela-castellon/bowl.webp"
+  ],
+  [
+   "Tosta de temporada",
+   "Crema de calabaza asada y crujiente, según la estación.",
+   "coela-castellon/tosta.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Brunch",
+   "Brunch y desayunos en Riu Tiétar 4."
+  ],
+  [
+   "Obrador propio",
+   "Todo casero, hecho en su propio obrador."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "8:30 – 20:00"
+  ]
+ ],
+ "hours_note": "Horario de su bio de Instagram; días exactos pendientes de confirmar.",
+ "reserve": "Por Instagram @coela.coffee.",
+ "theme": {
+  "bg": "#fdf3e7",
+  "surf": "#ffffff",
+  "ink": "#3a2410",
+  "muted": "#96755a",
+  "line": "#f0ddc4",
+  "acc": "#c65a1e",
+  "acc2": "#e8a33d",
+  "hero": "#7a3510",
+  "heroInk": "#fdf3e7"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

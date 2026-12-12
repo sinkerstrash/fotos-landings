@@ -1,0 +1,55 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "npc-napolitan-pizza-circus-vigo-qc47",
+ "name": "NPC Napolitan Pizza Circus",
+ "city": "Vigo",
+ "cat": "Pizzería napolitana",
+ "opened": "11 dic 2026",
+ "addr": "Rúa Martín Códax, 20, 36201 Vigo",
+ "ig": "@ciaofoca",
+ "tagline": "Pizza napolitana con toque de circo en Churruca.",
+ "intro": "Pizzería inaugurada el 11 de diciembre de 2026 en la calle Martín Códax, en pleno Churruca, de la mano de Cecilia y Manu, los de Ciao Foca. Pizza napolitana auténtica, entrantes como el pulled lacón a baja temperatura y un pequeño escenario para actuaciones y cenas temáticas.",
+ "stars": [
+  [
+   "Pizza napolitana",
+   "Recetas llamativas que irán cambiando con el tiempo."
+  ],
+  [
+   "Pulled lacón",
+   "Lacón cocinado a baja temperatura, guiño gallego en carta italiana."
+  ],
+  [
+   "El escenario",
+   "Actuaciones en directo y cenas temáticas."
+  ]
+ ],
+ "zones": [
+  [
+   "El comedor",
+   "Pizza napolitana en el corazón de Churruca."
+  ],
+  [
+   "El escenario",
+   "Espectáculo y cenas temáticas."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Inauguración el 11 de diciembre de 20:00 a 00:00; horario regular pendiente de confirmar.",
+ "reserve": "Información por Instagram @ciaofoca (sus dueños) o teléfono 886 64 06 48.",
+ "theme": {
+  "bg": "#fdf3e7",
+  "surf": "#ffffff",
+  "ink": "#3a1f16",
+  "muted": "#8a6350",
+  "line": "#f0dcc4",
+  "acc": "#c0392b",
+  "acc2": "#e6a817",
+  "hero": "#571f16",
+  "heroInk": "#fdeeda"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ]
+}

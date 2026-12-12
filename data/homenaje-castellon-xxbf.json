@@ -1,0 +1,88 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "homenaje-castellon-xxbf",
+ "name": "Homenaje",
+ "city": "Castellón de la Plana",
+ "cat": "Tasca contemporánea · gildas, vermut y vino",
+ "opened": "jun 2026",
+ "addr": "C/ Campoamor, 11, Castellón de la Plana",
+ "ig": "@homenaje.cs",
+ "tagline": "La tasca que Campoamor se merecía.",
+ "intro": "Tasca contemporánea abierta a principios de junio de 2026 en pleno centro de Castellón, con terraza en la calle Campoamor. Gildas, vermut, vino y tapas de aperitivo: ostras, zamburiñas, croquetas y huevos rotos.",
+ "logo": "homenaje-castellon/logo.webp",
+ "logo_style": "",
+ "hero_img": "homenaje-castellon/hero.webp",
+ "stars": [
+  [
+   "Las gildas",
+   "El palillo de la casa: aceituna, anchoa, guindilla y encurtidos para abrir el vermut.",
+   "homenaje-castellon/hero.webp"
+  ],
+  [
+   "Bandeja de gildas",
+   "Gildas y patatas para compartir en la barra o en la terraza.",
+   "homenaje-castellon/gildas.webp"
+  ],
+  [
+   "Huevos rotos",
+   "Con jamón, para romper, mojar y repetir.",
+   "homenaje-castellon/huevos-rotos.webp"
+  ],
+  [
+   "Croquetas",
+   "Crujientes por fuera, melosas por dentro.",
+   "homenaje-castellon/croquetas.webp"
+  ],
+  [
+   "Tabla de ibéricos y quesos",
+   "Jamón, quesos y fruta para acompañar el vino.",
+   "homenaje-castellon/tabla.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "En plena calle Campoamor, para el aperitivo al aire libre."
+  ],
+  [
+   "La barra",
+   "Gildas, vermut y vino en el centro de Castellón."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles y jueves",
+   "18:00 – 00:00"
+  ],
+  [
+   "Viernes y sábado",
+   "12:00 – 17:00 · 19:00 – 00:00"
+  ],
+  [
+   "Domingo",
+   "11:00 – 16:00"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorio de restaurantes, pendiente de confirmar.",
+ "reserve": "Reserva por teléfono o WhatsApp: 642 26 75 54 · 665 242 714. También en Instagram @homenaje.cs.",
+ "theme": {
+  "bg": "#f6f1e7",
+  "surf": "#ffffff",
+  "ink": "#1e2b22",
+  "muted": "#5f6f63",
+  "line": "#e2d9c6",
+  "acc": "#2e5b3e",
+  "acc2": "#c9a227",
+  "hero": "#17301f",
+  "heroInk": "#f6f1e7"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "mariacastana-talavera-i094",
+ "name": "Mariacastaña",
+ "city": "Talavera de la Reina",
+ "cat": "Cervecería, cafetería y restaurante de cocina casera",
+ "opened": "sep 2026",
+ "addr": "Av. Juan Carlos I, 11, 45600 Talavera de la Reina",
+ "ig": "@mariacastanatalavera",
+ "tagline": "Cocina con raíces, sabor y personalidad.",
+ "intro": "Abierto en septiembre de 2026 en la avenida Juan Carlos I, esquina con José Bárcenas. Desayunos con calma, vermuts que se alargan y cocina casera para compartir, con menú del día entre semana.",
+ "logo": "mariacastana-talavera/logo.webp",
+ "logo_style": "",
+ "hero_img": "mariacastana-talavera/hero.webp",
+ "stars": [
+  [
+   "Cocido de los miércoles",
+   "Cocido a los tres vuelcos, tradición de la casa."
+  ],
+  [
+   "Menú del día",
+   "Primeros y segundos que cambian cada día, 17,90 €."
+  ],
+  [
+   "Cocina para compartir",
+   "Platos caseros con producto de calidad."
+  ],
+  [
+   "Desayunos y vermut",
+   "Cafetería y cervecería en el mismo espacio."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Café, vermut y cervecería."
+  ],
+  [
+   "La sala",
+   "Comidas sin prisas y menú del día."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario no confirmado en fuentes consultadas.",
+ "reserve": "Reserva por teléfono 925 71 37 04 o por Instagram @mariacastanatalavera.",
+ "theme": {
+  "bg": "#f8f3e8",
+  "surf": "#ffffff",
+  "ink": "#2b2114",
+  "muted": "#75634a",
+  "line": "#e8dcc4",
+  "acc": "#6b4a1f",
+  "acc2": "#a63d1f",
+  "hero": "#241a0c",
+  "heroInk": "#f3e9d2"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

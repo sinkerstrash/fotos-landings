@@ -1,0 +1,73 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "papapiu-donostia-p9q3",
+ "name": "Papapiu",
+ "city": "Donostia",
+ "cat": "Restaurante coreano",
+ "opened": "3 jul 2026",
+ "addr": "Calle Trueba, 6, 20001 Donostia",
+ "ig": "@papapiu.donostia",
+ "tagline": "Corea está más cerca de lo que crees: en Gros.",
+ "intro": "Restaurante coreano abierto el 3 de julio de 2026 en la calle Trueba, en pleno Gros donostiarra. Bibimbap, tteokbokki, ramyun y corn dogs con queso, con menús del día para descubrir la cocina coreana sin salir del barrio.",
+ "logo": "papapiu-donostia/logo.webp",
+ "logo_style": "",
+ "hero_img": "papapiu-donostia/hero.webp",
+ "stars": [
+  [
+   "Costillas con queso",
+   "Costillas bañadas en queso fundido que se estira con los palillos. Explosión asegurada.",
+   "papapiu-donostia/hero.webp"
+  ],
+  [
+   "Corn dog con queso",
+   "Mitad queso, mitad salchicha, cubierto y crujiente: el bocado callejero coreano por excelencia.",
+   "papapiu-donostia/corndog.webp"
+  ],
+  [
+   "Bibimbap y ramyun",
+   "Los clásicos de cuchara: bibimbap, jjajangmyeon, naengmyeon, kimchi jjigae y galbitang."
+  ],
+  [
+   "Menú del día",
+   "Comida coreana en formato menú, con pollo frito, gimbap y mochi de postre."
+  ]
+ ],
+ "zones": [
+  [
+   "Para descubrir",
+   "Si es tu primera vez con la cocina coreana, empieza por el menú del día."
+  ],
+  [
+   "Para repetir",
+   "Corn dogs, costillas con queso y platos de cuchara que piden segunda visita."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes y miércoles a domingo",
+   "12:00 – 16:30 · 19:00 – 23:30"
+  ],
+  [
+   "Martes",
+   "19:00 – 23:30"
+  ]
+ ],
+ "hours_note": "Los martes descansa por la mañana; abre solo por la noche.",
+ "reserve": "Reserva por teléfono 943 22 53 97 o por Instagram @papapiu.donostia.",
+ "theme": {
+  "bg": "#fff2f5",
+  "surf": "#ffffff",
+  "ink": "#40222b",
+  "muted": "#8a5f6d",
+  "line": "#f3d7de",
+  "acc": "#e75480",
+  "acc2": "#f4a259",
+  "hero": "#5b2333",
+  "heroInk": "#fff0f3"
+ },
+ "font": [
+  "Baloo 2",
+  "Nunito"
+ ]
+}

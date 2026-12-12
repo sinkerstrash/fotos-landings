@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "umai-beach-la-manga-eozn",
+ "name": "UMAI Beach",
+ "city": "La Manga",
+ "cat": "Chiringuito · Mediterráneo y sushi",
+ "opened": "jun 2026",
+ "addr": "Gran Vía Isla del Ciervo, 30380 La Manga (Murcia)",
+ "ig": "@umai_beach",
+ "tagline": "Tapas de día, sushi al atardecer frente al Mar Menor.",
+ "intro": "Chiringuito en la Playa Isla del Ciervo inaugurado el 23 de junio de 2026. De día, cocina mediterránea informal y tapas; al caer el sol, restaurante japonés especializado en sushi y atún rojo.",
+ "logo": "umai-beach-la-manga/logo.webp",
+ "logo_style": "",
+ "hero_img": "umai-beach-la-manga/hero.webp",
+ "stars": [
+  [
+   "Atún rojo",
+   "Producto estrella de la casa, protagonista de sus noches de sushi.",
+   "umai-beach-la-manga/sashimi.webp"
+  ],
+  [
+   "Gyozas",
+   "Uno de los bocados japoneses de su carta nocturna.",
+   "umai-beach-la-manga/gyozas.webp"
+  ],
+  [
+   "Ceviche de leche",
+   "Frescura y equilibrio en un plato para compartir.",
+   "umai-beach-la-manga/ceviche.webp"
+  ],
+  [
+   "Sushi frente al mar",
+   "Nigiris, makis y sashimi con el Mar Menor de fondo.",
+   "umai-beach-la-manga/sushi.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "De día: chiringuito",
+   "Tapas, cócteles y hamacas frente al mar."
+  ],
+  [
+   "De noche: japonés",
+   "Sushi y atún rojo al atardecer."
+  ]
+ ],
+ "hours": [
+  [
+   "Temporada de verano",
+   "11:00 – 02:00"
+  ]
+ ],
+ "hours_note": "Horario de temporada según directorio. El chiringuito despidió la temporada de verano a finales de septiembre y en otoño-invierno continúa como Umai’s Corner en La Esquinica.",
+ "reserve": "WhatsApp 609 52 91 63 o Instagram @umai_beach.",
+ "theme": {
+  "bg": "#fdf3e7",
+  "surf": "#ffffff",
+  "ink": "#22303a",
+  "muted": "#6d7a80",
+  "line": "#ead9c4",
+  "acc": "#c73e54",
+  "acc2": "#1f7a8c",
+  "hero": "#17323f",
+  "heroInk": "#fdf3e7"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

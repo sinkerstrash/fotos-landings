@@ -1,0 +1,56 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "lara-coin-pdjh",
+ "name": "LARA",
+ "city": "Coín",
+ "cat": "Tienda de moda",
+ "opened": "26 nov 2026",
+ "addr": "Calle Buenavista, 7, Coín",
+ "ig": "@lara_online_modas",
+ "tagline": "Moda de hombre y mujer, complementos y beauty.",
+ "intro": "Nueva tienda física de LARA en Coín, inaugurada el 26 de noviembre de 2026 en la calle Buenavista. Moda para hombre y mujer, complementos y beauty, con novedades también en Instagram.",
+ "stars": [
+  [
+   "Moda mujer",
+   "Vestidos, vaqueros y prendas de temporada."
+  ],
+  [
+   "Moda hombre",
+   "Propuestas para él en la misma tienda."
+  ],
+  [
+   "Complementos y beauty",
+   "Bolsos, accesorios y productos de belleza."
+  ]
+ ],
+ "zones": [
+  [
+   "La tienda",
+   "En la calle Buenavista de Coín."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "",
+ "reserve": "Contacto: 656 432 374 o Instagram @lara_online_modas.",
+ "theme": {
+  "bg": "#fbf7f1",
+  "surf": "#ffffff",
+  "ink": "#2b2118",
+  "muted": "#8a7862",
+  "line": "#e9dcc8",
+  "acc": "#b08d3e",
+  "acc2": "#7a4a2b",
+  "hero": "#241a12",
+  "heroInk": "#f3e8d5"
+ },
+ "font": [
+  "Marcellus",
+  "Inter"
+ ]
+}

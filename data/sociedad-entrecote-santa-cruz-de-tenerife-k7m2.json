@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "sociedad-entrecote-santa-cruz-de-tenerife-k7m2",
+ "name": "Sociedad Entrecôte",
+ "city": "Santa Cruz de Tenerife",
+ "cat": "Restaurante de entrecot",
+ "opened": "7 nov 2026",
+ "addr": "Calle la Marina, 21, 38002 Santa Cruz de Tenerife",
+ "ig": "@sociedadentrecote",
+ "tagline": "Somos de carne y de juntarnos.",
+ "intro": "Abierto en noviembre de 2026 en la calle la Marina: entrecot fileteado con papas fritas caseras, salsas a elegir y la primera caña de la casa, en un local de luz roja pensado para compartir mesa.",
+ "logo": "sociedad-entrecote-santa-cruz-de-tenerife/logo.webp",
+ "logo_style": "",
+ "hero_img": "sociedad-entrecote-santa-cruz-de-tenerife/hero.webp",
+ "stars": [
+  [
+   "Entrecôte Sociedad",
+   "Entrecot fileteado con papas fritas caseras y salsa Café de París, cheddar o pimienta.",
+   "sociedad-entrecote-santa-cruz-de-tenerife/entrecote.webp"
+  ],
+  [
+   "Tacos de entrecot",
+   "La carne de la casa también en formato taco, para compartir.",
+   "sociedad-entrecote-santa-cruz-de-tenerife/tacos.webp"
+  ],
+  [
+   "Cheese Burger Sociedad",
+   "Hamburguesa de entrecot molido en la casa, con papas fritas.",
+   "sociedad-entrecote-santa-cruz-de-tenerife/burger.webp"
+  ],
+  [
+   "Para brindar",
+   "Vino, cañas y tarta de queso cremosa para cerrar la mesa.",
+   "sociedad-entrecote-santa-cruz-de-tenerife/brindis.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El salón",
+   "Mesas para juntarse alrededor de un buen entrecot."
+  ],
+  [
+   "La vitrina",
+   "La carne, a la vista, como parte del ritual de la casa."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a jueves",
+   "12:30 – 16:30 · 19:30 – 23:30"
+  ],
+  [
+   "Viernes a domingo",
+   "12:30 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario según directorio local; pendiente de confirmar con el restaurante.",
+ "reserve": "Reserva por Instagram @sociedadentrecote o por teléfono 922 27 88 63.",
+ "theme": {
+  "bg": "#17100e",
+  "surf": "#241815",
+  "ink": "#f3e7d7",
+  "muted": "#c4a995",
+  "line": "#4a332a",
+  "acc": "#c8102e",
+  "acc2": "#e8b04b",
+  "hero": "#120b09",
+  "heroInk": "#f7ead9"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

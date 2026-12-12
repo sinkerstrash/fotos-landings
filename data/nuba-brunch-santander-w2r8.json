@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "nuba-brunch-santander-w2r8",
+ "name": "NÜBA Brunch",
+ "city": "Santander",
+ "cat": "Brunch, açaí, matcha y café",
+ "opened": "ago-sep 2026",
+ "addr": "Plaza de Atarazanas, 2, 39002 Santander",
+ "ig": "@nubabrunch",
+ "tagline": "Good food, good mood junto a la Catedral.",
+ "intro": "NÜBA Brunch sumó en 2026 su dirección de Santander en la plaza de Atarazanas, junto a la Catedral, además de su local de Suances. Bowls de açaí, tostadas, café de especialidad y matchas de frutas, coco o ube para desayunar sin prisa.",
+ "logo": "nuba-brunch-santander/logo.webp",
+ "logo_style": "",
+ "hero_img": "nuba-brunch-santander/hero.webp",
+ "stars": [
+  [
+   "Açaí Nüba",
+   "Bowl de açaí con plátano, fresas, pepitas de chocolate y crema de cacahuete.",
+   "nuba-brunch-santander/hero.webp"
+  ],
+  [
+   "Tosta de salmón",
+   "Aguacate, salmón, huevo poché y salsa holandesa.",
+   "nuba-brunch-santander/tosta.webp"
+  ],
+  [
+   "Ube matcha",
+   "Matcha con ube, el tubérculo morado popular en Filipinas.",
+   "nuba-brunch-santander/ube.webp"
+  ],
+  [
+   "Team matcha",
+   "Matcha ceremonial preparado al momento, también en versión soft.",
+   "nuba-brunch-santander/matcha.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Planta baja",
+   "Nueva sala inaugurada en noviembre de 2026."
+  ],
+  [
+   "Junto a la Catedral",
+   "Desayunos y meriendas en pleno centro de Santander."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "9:30 – 14:00"
+  ],
+  [
+   "Sábado y domingo",
+   "10:00 – 14:00"
+  ]
+ ],
+ "hours_note": "Horario de mañanas según su ficha; puede ampliarse por las tardes.",
+ "reserve": "Teléfono 642 42 04 95 e Instagram @nubabrunch.",
+ "theme": {
+  "bg": "#f3f6ee",
+  "surf": "#ffffff",
+  "ink": "#1e2b1c",
+  "muted": "#5f705c",
+  "line": "#dce5d2",
+  "acc": "#2e5b34",
+  "acc2": "#d9b45b",
+  "hero": "#1c3520",
+  "heroInk": "#eef3e4"
+ },
+ "font": [
+  "Quicksand",
+  "Inter"
+ ]
+}

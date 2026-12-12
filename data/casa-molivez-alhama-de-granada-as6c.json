@@ -1,0 +1,66 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "casa-molivez-alhama-de-granada-as6c",
+ "name": "Casa Molívez",
+ "city": "Alhama de Granada",
+ "cat": "Alojamiento turístico",
+ "opened": "2 mar 2026",
+ "addr": "Calle Agua, 45, 18120 Alhama de Granada",
+ "ig": "@casamolivez",
+ "tagline": "Una casa rural andaluza, tres apartamentos con alma.",
+ "intro": "Casa rural andaluza rehabilitada por Carmen y Juan Gabriel Molina Gálvez, cerca del centro de Alhama de Granada y rodeada de naturaleza e historia. Tres apartamentos independientes para dos personas, con suelo radiante, cocina y baño equipados, dormitorio independiente y sala de estar.",
+ "logo": "casa-molivez-alhama/logo.webp",
+ "logo_style": "",
+ "hero_img": "casa-molivez-alhama/hero.webp",
+ "stars": [
+  [
+   "La fachada",
+   "Blanco andaluz y ventana con tejadillo en la calle Agua.",
+   "casa-molivez-alhama/hero.webp"
+  ],
+  [
+   "La entrada",
+   "Escalera y zaguán de la vivienda restaurada.",
+   "casa-molivez-alhama/entrada.webp"
+  ],
+  [
+   "Tres apartamentos",
+   "Tres alojamientos independientes, cada uno para dos personas.",
+   "casa-molivez-alhama/hero.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Apartamentos",
+   "Dormitorio independiente, sala de estar, cocina y baño equipados."
+  ],
+  [
+   "El entorno",
+   "A un paso del centro histórico de Alhama, entre naturaleza e historia."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Consulta disponibilidad y entrada por teléfono o Instagram.",
+ "reserve": "Reserva por teléfono: 651 58 97 70 (Juan Gabriel) o 661 75 66 18 (Carmen), o por Instagram @casamolivez.",
+ "theme": {
+  "bg": "#f7f3ea",
+  "surf": "#ffffff",
+  "ink": "#2e2a20",
+  "muted": "#7c7460",
+  "line": "#e6ddc8",
+  "acc": "#7a5c2e",
+  "acc2": "#a3b18a",
+  "hero": "#2f3324",
+  "heroInk": "#f3eedd"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

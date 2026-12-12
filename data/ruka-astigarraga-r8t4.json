@@ -1,0 +1,70 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "ruka-astigarraga-r8t4",
+ "name": "RUKA Café Boutique",
+ "city": "Astigarraga",
+ "cat": "Café boutique y brunch",
+ "opened": "2026",
+ "addr": "Tomás Alba kalea, 11, Astigarraga",
+ "ig": "@rukacafeboutique",
+ "tagline": "Ruka significa refugio: brunch y café de filtro en Astigarraga.",
+ "intro": "Café boutique abierto en 2026 en la calle Tomás Alba de Astigarraga. Brunch con calma, café de filtro V60, alfajores caseros y granola hecha en casa, en un refugio dog-friendly donde humanos y peludos son bienvenidos.",
+ "logo": "ruka-astigarraga/logo.webp",
+ "logo_style": "",
+ "hero_img": "ruka-astigarraga/hero.webp",
+ "stars": [
+  [
+   "Café de filtro V60",
+   "Un comienzo diferente: V60 elaborado al momento, taza a taza.",
+   "ruka-astigarraga/hero.webp"
+  ],
+  [
+   "Alfajores caseros",
+   "De pistacho, de maicena con coco o de chocolate: el bocado dulce de la casa.",
+   "ruka-astigarraga/alfajores.webp"
+  ],
+  [
+   "Tostada Raíz",
+   "Pan de yuca artesanal con pastrami, tomates confitados y rúcula."
+  ],
+  [
+   "Dog-friendly",
+   "Humanos y peludos, bienvenidos: disfrutan juntos del brunch.",
+   "ruka-astigarraga/dog-friendly.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El brunch",
+   "Desayunos con mimo y granola casera para empezar bien el día."
+  ],
+  [
+   "El refugio",
+   "Un rincón tranquilo en Astigarraga para café, tarta de limón y sin prisas."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a domingo",
+   "8:00 – 14:00"
+  ]
+ ],
+ "hours_note": "Horario según sus publicaciones; pendiente de confirmar días de descanso.",
+ "reserve": "Escríbeles por Instagram @rukacafeboutique.",
+ "theme": {
+  "bg": "#f4efe6",
+  "surf": "#fffdf8",
+  "ink": "#2e2620",
+  "muted": "#7a6a58",
+  "line": "#e3d7c3",
+  "acc": "#2a7f7f",
+  "acc2": "#8a5a3b",
+  "hero": "#27403d",
+  "heroInk": "#eef4ec"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Inter"
+ ]
+}

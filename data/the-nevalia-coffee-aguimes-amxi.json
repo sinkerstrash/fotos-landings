@@ -1,0 +1,62 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "the-nevalia-coffee-aguimes-amxi",
+ "name": "The Nevalia Coffee",
+ "city": "Agüimes",
+ "cat": "Cafetería · Desayunos y meriendas",
+ "opened": "sep 2026",
+ "addr": "Calle Progreso, Agüimes (Gran Canaria)",
+ "ig": "@thenevaliacoffee",
+ "tagline": "Donde cada café sabe a hogar.",
+ "intro": "Cafetería en el casco histórico de Agüimes, en la calle Progreso junto al callejón de Los Camellos, abierta en septiembre de 2026 por Cristina Hernández con ayuda de su familia. Desayunos y meriendas a precios asequibles.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "Crepes y gofres",
+   "Especialidades dulces de la casa."
+  ],
+  [
+   "Pancakes",
+   "Para desayunar o merendar sin prisa."
+  ],
+  [
+   "Helados, batidos y zumos",
+   "El toque fresco de la carta."
+  ],
+  [
+   "Café",
+   "Un muy buen café en un entorno de mucha tranquilidad."
+  ]
+ ],
+ "zones": [
+  [
+   "Casco histórico",
+   "En el entorno de la plaza del Rosario."
+  ],
+  [
+   "Desayunos y meriendas",
+   "El plan tranquilo de Agüimes."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario pendiente de confirmar en su Instagram.",
+ "reserve": "Instagram @thenevaliacoffee.",
+ "theme": {
+  "bg": "#faf3ec",
+  "surf": "#ffffff",
+  "ink": "#38271c",
+  "muted": "#7d675a",
+  "line": "#e8d8c6",
+  "acc": "#a9713f",
+  "acc2": "#5f7355",
+  "hero": "#38271c",
+  "heroInk": "#faf3ec"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Inter"
+ ]
+}

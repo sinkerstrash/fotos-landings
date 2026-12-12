@@ -1,0 +1,70 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "paninos-burger-bar-atarfe-ids7",
+ "name": "Panino's Burger Bar",
+ "city": "Atarfe",
+ "cat": "Bar de tapas y burgers",
+ "opened": "jul 2026",
+ "addr": "Avenida de la Estación, 41, Atarfe",
+ "ig": "@paninos.burger.bar",
+ "tagline": "Tapas, burgers y buen ambiente en Atarfe.",
+ "intro": "Bar de tapas y burgers en la avenida de la Estación de Atarfe, en marcha desde julio de 2026. Para tapear, cenar una burger o pedir para llevar, con el sello de Panino's Chef.",
+ "logo": "paninos-burger-bar-atarfe/logo.webp",
+ "logo_style": "",
+ "hero_img": "paninos-burger-bar-atarfe/hero.webp",
+ "stars": [
+  [
+   "El local",
+   "Fachada y terraza en la avenida de la Estación.",
+   "paninos-burger-bar-atarfe/hero.webp"
+  ],
+  [
+   "Burgers",
+   "La especialidad de la casa, con el sello Panino's Chef.",
+   "paninos-burger-bar-atarfe/hero.webp"
+  ],
+  [
+   "Tapas",
+   "Para compartir en barra o en terraza.",
+   "paninos-burger-bar-atarfe/hero.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Terraza",
+   "Para las noches de Atarfe."
+  ],
+  [
+   "Delivery y take away",
+   "También para llevar y a domicilio."
+  ]
+ ],
+ "hours": [
+  [
+   "Tardes y noches",
+   "18:00 – 00:00"
+  ],
+  [
+   "Viernes a domingo",
+   "12:00 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario publicado en su Instagram; días exactos de tarde pendientes de confirmar.",
+ "reserve": "Contacto: 613 401 313 o Instagram @paninos.burger.bar.",
+ "theme": {
+  "bg": "#17130f",
+  "surf": "#241c15",
+  "ink": "#f3e9dc",
+  "muted": "#b8a48e",
+  "line": "#3d3023",
+  "acc": "#e07a2f",
+  "acc2": "#c9a227",
+  "hero": "#120e0a",
+  "heroInk": "#f7ead9"
+ },
+ "font": [
+  "Archivo Black",
+  "Inter"
+ ]
+}

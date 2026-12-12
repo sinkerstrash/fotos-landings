@@ -1,0 +1,79 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "bar-san-jorge-mahon-d4s0",
+ "name": "Bar San Jorge",
+ "city": "Mahón, Menorca",
+ "cat": "Bar de vermú y pintxos",
+ "opened": "30 ene 2026",
+ "addr": "Carrer de Sant Jordi, 14, 07702 Mahón, Menorca",
+ "ig": "@bar.sanjorge",
+ "tagline": "Tertulias, vermú y alguna verdad a medias.",
+ "intro": "Un bar emblemático de Mahón que subió la persiana de nuevo el 30 de enero de 2026 con nuevo propietario: sin cocina y sin reservas, pero con vermú, pintxos, gildas y mucha historia entre sus mesas de cuadros.",
+ "logo": "bar-san-jorge-mahon/logo.webp",
+ "logo_style": "",
+ "hero_img": "bar-san-jorge-mahon/hero.webp",
+ "stars": [
+  [
+   "El vermú",
+   "Marianitos y vermú de barra, como manda la costumbre.",
+   "bar-san-jorge-mahon/vermu.webp"
+  ],
+  [
+   "Gildas y pintxos",
+   "El bocado de barra de toda la vida, sin cocina y sin prisa.",
+   "bar-san-jorge-mahon/gilda.webp"
+  ],
+  [
+   "La barra",
+   "Detrás de la barra del San Jorge, el punto de encuentro.",
+   "bar-san-jorge-mahon/barra.webp"
+  ],
+  [
+   "Las mesas de cuadros",
+   "Tertulia, cartas y alguna verdad a medias.",
+   "bar-san-jorge-mahon/mesas.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Vermú y pintxos de pie, a la mahonesa."
+  ],
+  [
+   "El rincón",
+   "Mesas con mantel de cuadros y fotos en la pared."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles y jueves",
+   "19:00 – 23:00"
+  ],
+  [
+   "Viernes a domingo",
+   "12:00 – 15:00 · 19:00 – 23:00"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su bio de Instagram. No hacen reservas.",
+ "reserve": "Sin reservas: acércate a la barra o escribe por Instagram @bar.sanjorge.",
+ "theme": {
+  "bg": "#f6efe3",
+  "surf": "#fffaf0",
+  "ink": "#3a2a20",
+  "muted": "#7d6a5a",
+  "line": "#e4d5bd",
+  "acc": "#a63d2a",
+  "acc2": "#31556e",
+  "hero": "#2e211a",
+  "heroInk": "#f6efe3"
+ },
+ "font": [
+  "Libre Baskerville",
+  "Inter"
+ ]
+}

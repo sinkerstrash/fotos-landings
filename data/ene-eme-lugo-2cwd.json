@@ -1,0 +1,83 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "ene-eme-lugo-2cwd",
+ "name": "Ene & Eme Coffee and Brunch",
+ "city": "Lugo",
+ "cat": "Cafetería y brunch",
+ "opened": "may 2026",
+ "addr": "Praza Maior, 15, 27001 Lugo",
+ "ig": "@eneyemelugo.13",
+ "tagline": "Buen café, mejores momentos, en plena Praza Maior.",
+ "intro": "Cafetería abierta en mayo de 2026 en la Praza Maior de Lugo, de estética pastel y muy instagrameable. Matcha de fresa, maracuyá o chocolate, pink latte, bowls de yogur ecológico y tostadas, y es pet friendly.",
+ "logo": "ene-eme-lugo/logo.webp",
+ "logo_style": "",
+ "hero_img": "ene-eme-lugo/hero.webp",
+ "stars": [
+  [
+   "Matcha y lattes de colores",
+   "Matcha, pink latte, chai latte y golden latte.",
+   "ene-eme-lugo/matcha-y-lattes-de-colores.webp"
+  ],
+  [
+   "Bowl de yogur",
+   "Yogur ecológico de Casa Grande Xanceda con fruta.",
+   "ene-eme-lugo/bowl-de-yogur.webp"
+  ],
+  [
+   "Tostada vegana",
+   "Con hummus, tomates cherry y albahaca.",
+   "ene-eme-lugo/hero.webp"
+  ],
+  [
+   "Tortilla",
+   "Ración de tortilla junto al ventanal de la Praza Maior.",
+   "ene-eme-lugo/tortilla.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El ventanal",
+   "Mesas rosas mirando a la Praza Maior."
+  ],
+  [
+   "La planta alta",
+   "Rincón tranquilo para desayunar o merendar."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a jueves",
+   "08:30 – 21:00"
+  ],
+  [
+   "Viernes",
+   "08:30 – 22:00"
+  ],
+  [
+   "Sábado",
+   "10:00 – 22:00"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario publicado en su Instagram.",
+ "reserve": "Reserva por WhatsApp al 649 17 86 54 o por Instagram @eneyemelugo.13.",
+ "theme": {
+  "bg": "#fdf3f1",
+  "surf": "#ffffff",
+  "ink": "#3a2430",
+  "muted": "#8a6472",
+  "line": "#f3d9dc",
+  "acc": "#a83e57",
+  "acc2": "#7ba7b5",
+  "hero": "#5b2a3a",
+  "heroInk": "#fdeef0"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

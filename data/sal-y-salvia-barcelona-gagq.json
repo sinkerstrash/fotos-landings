@@ -1,0 +1,74 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "sal-y-salvia-barcelona-gagq",
+ "name": "Sal y Salvia",
+ "city": "Barcelona",
+ "cat": "Café-bistró vegetariano contemporáneo en Les Corts",
+ "opened": "ene 2026",
+ "addr": "Carrer de Galileu, 282, 08028 Barcelona",
+ "ig": "@salysalviabarcelona",
+ "tagline": "Temporadas de sabores: café-bistró contemporáneo en Les Corts.",
+ "intro": "Sal y Salvia abrió en enero de 2026 en la calle de Galileu de Les Corts. Un café-bistró vegetariano contemporáneo de cocina de temporada: desayunos, brunch, gnocchi de los jueves y eventos privados en un local pequeño y luminoso.",
+ "logo": "sal-y-salvia-barcelona/logo.webp",
+ "logo_style": "",
+ "hero_img": "sal-y-salvia-barcelona/hero.webp",
+ "stars": [
+  [
+   "Tostada de alcachofas",
+   "Masa madre, crema de alubias blancas y tomate: un clásico de temporada.",
+   "sal-y-salvia-barcelona/hero.webp"
+  ],
+  [
+   "Jueves de gnocchi",
+   "Gnocchi caseros que cambian cada mes, del burro e salvia a los de Navidad.",
+   "sal-y-salvia-barcelona/gnocchi.webp"
+  ],
+  [
+   "Brunch de temporada",
+   "Tostada de aguacate y clásicos del brunch que nunca fallan.",
+   "sal-y-salvia-barcelona/tostada.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El bistró",
+   "Comidas vegetarianas de temporada de martes a sábado."
+  ],
+  [
+   "Eventos",
+   "Cumpleaños y cenas de equipo en un espacio acogedor de Les Corts."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "Cerrado"
+  ],
+  [
+   "Martes a sábado",
+   "9:00 – 16:30"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "",
+ "reserve": "Reserva por WhatsApp 627 07 60 36 o por Instagram @salysalviabarcelona.",
+ "theme": {
+  "bg": "#f2f6f0",
+  "surf": "#ffffff",
+  "ink": "#22301f",
+  "muted": "#6a7a62",
+  "line": "#d8e2d0",
+  "acc": "#4f7345",
+  "acc2": "#c2546a",
+  "hero": "#2c3d28",
+  "heroInk": "#eef5e6"
+ },
+ "font": [
+  "DM Serif Display",
+  "Inter"
+ ]
+}

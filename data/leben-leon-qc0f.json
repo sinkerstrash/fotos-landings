@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "leben-leon-qc0f",
+ "name": "Leben Healthy Café & Kids",
+ "city": "León",
+ "cat": "Cafetería saludable y zona kids",
+ "opened": "sep 2026",
+ "addr": "Avenida de Roma, 10, 24001 León",
+ "ig": "@lebenhealthycafe",
+ "tagline": "Feel good, eat better: café de especialidad, matcha y dulces saludables, con zona de juego para los peques.",
+ "intro": "Cafetería saludable abierta en septiembre de 2026 en la Avenida de Roma de León. Propuesta 0% azúcar y 0% edulcorantes: café de especialidad, matcha japonés, smoothies, platos y dulces saludables, con zonas de juego para bebés y niños y admisión de perros.",
+ "logo": "leben-leon/logo.webp",
+ "logo_style": "",
+ "hero_img": null,
+ "stars": [
+  [
+   "Café de especialidad",
+   "Y matcha, incluido Select Matcha Eco Japonés."
+  ],
+  [
+   "0% azúcar",
+   "Sin azúcar ni edulcorantes: dulces y repostería saludables."
+  ],
+  [
+   "Zona kids",
+   "Espacios de juego para bebés y niños mientras desayunas o meriendas."
+  ],
+  [
+   "Pet-friendly",
+   "Puedes venir con tu perro."
+  ]
+ ],
+ "zones": [
+  [
+   "Desayunos y meriendas",
+   "De miércoles a lunes, mañana y tarde."
+  ],
+  [
+   "Los peques",
+   "Juego para bebés y niños dentro de la cafetería."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a lunes",
+   "09:00 – 14:00 · 16:30 – 20:30"
+  ],
+  [
+   "Martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario publicado en su Instagram.",
+ "reserve": "Escríbeles por Instagram @lebenhealthycafe.",
+ "theme": {
+  "bg": "#f2f5ec",
+  "surf": "#ffffff",
+  "ink": "#22301f",
+  "muted": "#67755f",
+  "line": "#dde5d2",
+  "acc": "#5d7d3c",
+  "acc2": "#c9a24b",
+  "hero": "#26351f",
+  "heroInk": "#eef3e2"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

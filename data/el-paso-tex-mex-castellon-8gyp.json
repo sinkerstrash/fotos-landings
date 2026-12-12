@@ -1,0 +1,61 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "el-paso-tex-mex-castellon-8gyp",
+ "name": "El Paso Tex-Mex",
+ "city": "Castellón de la Plana",
+ "cat": "Tex-mex fast casual · burritos, tacos y nachos",
+ "opened": "23 abr 2026",
+ "addr": "Plaza Juez Borrull, 5, 12003 Castellón de la Plana",
+ "ig": "@elpasotexmexx",
+ "tagline": "Rápido, fresco y hecho delante de ti.",
+ "intro": "Restaurante tex-mex abierto el 23 de abril de 2026 en la plaza Borrull de Castellón. Burritos personalizables, tacos, nachos, quesadillas, bowls y carnes, con opciones sin gluten.",
+ "logo": "el-paso-tex-mex-castellon/logo.webp",
+ "logo_style": "",
+ "hero_img": "el-paso-tex-mex-castellon/hero.webp",
+ "stars": [
+  [
+   "Nachos tex-mex",
+   "Totopos crujientes con mozzarella, chili con carne, guacamole y pico de gallo.",
+   "el-paso-tex-mex-castellon/hero.webp"
+  ],
+  [
+   "Burritos a tu manera",
+   "Elige base, proteína, toppings y salsa: aquí no eliges un plato, lo creas.",
+   "el-paso-tex-mex-castellon/burritos.webp"
+  ],
+  [
+   "Tacos y bowls",
+   "Cocina tex-mex fresca, preparada delante de ti.",
+   "el-paso-tex-mex-castellon/mesa-tex-mex.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El mostrador",
+   "Pide, personaliza y recoge: formato fast casual."
+  ],
+  [
+   "Sin gluten",
+   "Establecimiento adherido a Moments Sense Gluten, con opciones para celíacos."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario pendiente de confirmar.",
+ "reserve": "Pide o reserva por WhatsApp al 635 87 68 09. También en Instagram @elpasotexmexx.",
+ "theme": {
+  "bg": "#fdf6ec",
+  "surf": "#ffffff",
+  "ink": "#2b1a12",
+  "muted": "#7a5c4a",
+  "line": "#ecd9c2",
+  "acc": "#b32e1e",
+  "acc2": "#2e6b34",
+  "hero": "#1e4630",
+  "heroInk": "#fdf6ec"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ]
+}

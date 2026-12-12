@@ -1,0 +1,66 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "dulce-bote-vitoria-d4x8",
+ "name": "Dulce & Bote",
+ "city": "Vitoria-Gasteiz",
+ "cat": "Cookies rellenas y postres en tarro",
+ "opened": "13 mar 2026",
+ "addr": "C/ Abendaño, 44, 01008 Vitoria-Gasteiz",
+ "ig": "@dulce_bote",
+ "tagline": "Cookies rellenas y postres en bote, hechos a mano.",
+ "intro": "Obrador dulce inaugurado el 13 de marzo de 2026 en la calle Abendaño de Vitoria-Gasteiz. Cookies rellenas de sabores imposibles y postres en tarro —goxua, tarta de queso, carrot cake— listos para llevar o regalar.",
+ "logo": "dulce-bote-vitoria/logo.webp",
+ "logo_style": "",
+ "hero_img": "dulce-bote-vitoria/hero.webp",
+ "stars": [
+  [
+   "Cookies rellenas",
+   "Ferrero, Oreo, tiramisú, Lotus, Kinder… cada semana un sabor nuevo que apetece probar.",
+   "dulce-bote-vitoria/hero.webp"
+  ],
+  [
+   "Cinnamon rolls",
+   "Rollos de canela glaseados, el capricho que siempre apetece.",
+   "dulce-bote-vitoria/cinnamon-rolls.webp"
+  ],
+  [
+   "Cookie de pistacho",
+   "Rellena y coronada de pistacho, para los muy de pistacho.",
+   "dulce-bote-vitoria/pistacho.webp"
+  ],
+  [
+   "Postres en bote",
+   "Tarta de queso, goxua o carrot cake en tarro: el postre, listo para disfrutar donde quieras.",
+   "dulce-bote-vitoria/tarro.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Para llevar",
+   "Cookies y botes para endulzar la tarde, el café o la sobremesa."
+  ],
+  [
+   "Para regalar",
+   "Tarros y cajas de cookies que entran por los ojos antes que por la boca."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario pendiente de confirmar con el local.",
+ "reserve": "Pedidos por WhatsApp 688 785 268 o por Instagram @dulce_bote.",
+ "theme": {
+  "bg": "#141110",
+  "surf": "#1f1a16",
+  "ink": "#f3e9dc",
+  "muted": "#b8a58f",
+  "line": "#3a2f26",
+  "acc": "#c9a227",
+  "acc2": "#e8d5b0",
+  "hero": "#000000",
+  "heroInk": "#f3e9dc"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

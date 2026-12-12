@@ -1,0 +1,78 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "villa-loa-torrejon-de-ardoz-3vid",
+ "name": "Villa Loa",
+ "city": "Torrejón de Ardoz",
+ "cat": "Restaurante cafetería",
+ "opened": "ene 2026",
+ "addr": "Av. Joan Miró, 9, locales 2 y 3, 28850 Torrejón de Ardoz",
+ "ig": "@villaloa_torrejon",
+ "tagline": "Cocina auténtica, brasas y más.",
+ "intro": "Restaurante cafetería abierto en enero de 2026 en el Soto del Henares. Cocina honesta y sabrosa desde el desayuno hasta la madrugada, con brasas y terraza.",
+ "logo": "villa-loa-torrejon-de-ardoz/logo.webp",
+ "logo_style": "",
+ "hero_img": "villa-loa-torrejon-de-ardoz/hero.webp",
+ "stars": [
+  [
+   "Las brasas",
+   "Cocina a la brasa, seña de la casa.",
+   "villa-loa-torrejon-de-ardoz/hero.webp"
+  ],
+  [
+   "La terraza",
+   "Aperitivo y cañas en Joan Miró.",
+   "villa-loa-torrejon-de-ardoz/terraza.webp"
+  ],
+  [
+   "El equipo",
+   "Trato cercano de barrio.",
+   "villa-loa-torrejon-de-ardoz/equipo.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Para el aperitivo y el tardeo."
+  ],
+  [
+   "El comedor",
+   "Desayunos, comidas y cenas."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a jueves",
+   "08:00 – 02:00"
+  ],
+  [
+   "Viernes",
+   "08:00 – 02:30"
+  ],
+  [
+   "Sábado",
+   "11:00 – 02:30"
+  ],
+  [
+   "Domingo",
+   "09:00 – 17:00"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar.",
+ "reserve": "WhatsApp 611 55 22 34.",
+ "theme": {
+  "bg": "#f8f5ee",
+  "surf": "#ffffff",
+  "ink": "#26301e",
+  "muted": "#6d7a5e",
+  "line": "#e2ddc8",
+  "acc": "#5c6b2e",
+  "acc2": "#b38a2e",
+  "hero": "#232d18",
+  "heroInk": "#f2f0e0"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

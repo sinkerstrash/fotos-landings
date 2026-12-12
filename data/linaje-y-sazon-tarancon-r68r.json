@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "linaje-y-sazon-tarancon-r68r",
+ "name": "Linaje & Sazón",
+ "city": "Tarancón",
+ "cat": "Cocina peruana auténtica",
+ "opened": "2026",
+ "addr": "C. Caridad, 8, 16400 Tarancón (Cuenca)",
+ "ig": "@linaje_y_sazon",
+ "tagline": "Tradición peruana en cada plato, en Tarancón.",
+ "intro": "Restaurante peruano abierto en 2026 en la calle Caridad de Tarancón, impulsado por Pilar Fanny Gonzales. Ceviches, lomo saltado, anticuchos y menús peruanos para recoger.",
+ "logo": "linaje-y-sazon-tarancon/logo.webp",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "Lomo saltado",
+   "Carne, cebolla, tomate y patatas: el favorito de muchos."
+  ],
+  [
+   "Ceviche",
+   "Con maíz, boniato y cancha, al estilo peruano."
+  ],
+  [
+   "Anticuchos",
+   "Brochetas a la brasa, especialidad de la casa."
+  ],
+  [
+   "Alitas acevichadas",
+   "Los miércoles, alitas a precio especial."
+  ]
+ ],
+ "zones": [
+  [
+   "La sala",
+   "Cocina peruana para cenar en Tarancón."
+  ],
+  [
+   "Para recoger",
+   "Menús peruanos diarios para llevar."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes y miércoles a viernes",
+   "19:00 – 23:30"
+  ],
+  [
+   "Sábado y domingo",
+   "14:00 – 23:30"
+  ]
+ ],
+ "hours_note": "Horario según ficha de directorio; martes no consta. Confirmar.",
+ "reserve": "Reserva por teléfono 633 44 59 57 o por Instagram @linaje_y_sazon.",
+ "theme": {
+  "bg": "#fdf4ec",
+  "surf": "#ffffff",
+  "ink": "#2b120c",
+  "muted": "#7a5546",
+  "line": "#eed9c8",
+  "acc": "#b3202c",
+  "acc2": "#e0a100",
+  "hero": "#200a06",
+  "heroInk": "#fbe9d6"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

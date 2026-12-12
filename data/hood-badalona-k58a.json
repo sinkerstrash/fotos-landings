@@ -1,0 +1,66 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "hood-badalona-k58a",
+ "name": "HOOD Real Food",
+ "city": "Badalona",
+ "cat": "Açaí, café de especialidad y smoothies",
+ "opened": "1 may 2026",
+ "addr": "Carrer de Mar, 125, 08911 Badalona",
+ "ig": "@hood.realfood",
+ "tagline": "Açaí, specialty coffee y smoothies funcionales. Vinyls & beach energy.",
+ "intro": "HOOD abrió el 1 de mayo de 2026 en la calle del Mar de Badalona, a dos pasos de la playa. Bowls de açaí, café de especialidad, smoothies funcionales, matcha y grilled cheese, con sesiones de vinilo los fines de semana.",
+ "logo": "hood-badalona/logo.webp",
+ "logo_style": "",
+ "hero_img": "hood-badalona/hero.webp",
+ "stars": [
+  [
+   "Bowls de açaí",
+   "Mini, Original y Power, con fruta fresca y toppings de la casa.",
+   "hood-badalona/hero.webp"
+  ],
+  [
+   "Grilled cheese",
+   "Sándwiches de queso fundido, del clásico al de trufa con tres quesos.",
+   "hood-badalona/grilled-cheese.webp"
+  ],
+  [
+   "Matcha y smoothies",
+   "Ice matcha y smoothies funcionales: Pink Skin Glaze, Green Reset, Blue Wave…",
+   "hood-badalona/matcha.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Café de especialidad y matcha para llevar camino de la playa."
+  ],
+  [
+   "El local",
+   "Bowls y sándwiches con vinilos de fondo en la calle del Mar."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a domingo",
+   "9:30 – 13:30 · 16:00 – 20:30"
+  ]
+ ],
+ "hours_note": "Horario según directorio; el sábado puede variar. Pendiente de confirmar.",
+ "reserve": "Contacto por WhatsApp 614 66 49 23 o por Instagram @hood.realfood. También a domicilio por Glovo.",
+ "theme": {
+  "bg": "#fdf0f4",
+  "surf": "#ffffff",
+  "ink": "#1c1216",
+  "muted": "#8a5a6d",
+  "line": "#f3d3de",
+  "acc": "#d6336c",
+  "acc2": "#e0a800",
+  "hero": "#2a0f1c",
+  "heroInk": "#ffeef5"
+ },
+ "font": [
+  "Space Grotesk",
+  "Inter"
+ ]
+}

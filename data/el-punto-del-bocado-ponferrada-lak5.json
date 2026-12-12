@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "el-punto-del-bocado-ponferrada-lak5",
+ "name": "El Punto del Bocado",
+ "city": "Ponferrada (León)",
+ "cat": "Taberna moderna de pinchos y vinos",
+ "opened": "31 jul 2026",
+ "addr": "C/ Antolín López Peláez, 9, 24400 Ponferrada (León)",
+ "ig": "",
+ "tagline": "Cafés, vinos, cañas y pequeños bocados en el barrio de San Pedro.",
+ "intro": "Taberna moderna inaugurada el 31 de julio de 2026 en el antiguo local San Francisco de Ponferrada. Pinchos, desayunos, menús diarios «Business», tostas especiales y una carta de vinos cuidada, con el concepto Pepe Pimienta para el tapeo rápido.",
+ "logo": null,
+ "logo_style": "",
+ "hero_img": null,
+ "stars": [
+  [
+   "Pinchos y tostas",
+   "Tostas especiales y pequeños bocados para tapear."
+  ],
+  [
+   "Menú Business",
+   "Menús diarios entre semana."
+  ],
+  [
+   "Vinos y cañas",
+   "Carta enológica para acompañar el bocado."
+  ],
+  [
+   "Desayunos",
+   "Para empezar el día en San Pedro."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Tapeo rápido al estilo Pepe Pimienta."
+  ],
+  [
+   "El comedor",
+   "Menús diarios y carta tranquila."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "09:00 – 16:30 · 20:00 – 00:00"
+  ],
+  [
+   "Sábado",
+   "09:30 – 17:00"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario de directorio.",
+ "reserve": "Reserva por teléfono 648 28 20 78.",
+ "theme": {
+  "bg": "#f6efe8",
+  "surf": "#fffdf9",
+  "ink": "#2c1d16",
+  "muted": "#7c6656",
+  "line": "#e7d8c8",
+  "acc": "#9c3d2e",
+  "acc2": "#c98a2d",
+  "hero": "#241611",
+  "heroInk": "#f6e9da"
+ },
+ "font": [
+  "Libre Baskerville",
+  "Inter"
+ ]
+}

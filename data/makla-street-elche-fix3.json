@@ -1,0 +1,61 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "makla-street-elche-fix3",
+ "name": "Makla Street",
+ "city": "Elche",
+ "cat": "Smash burgers halal, tacos franceses y croustys",
+ "opened": "12 ago 2026",
+ "addr": "C/ Fernanda Santamaría, 71, Elche",
+ "ig": "@maklastreet",
+ "tagline": "Smash burgers halal y tacos franceses por menos de 10 €.",
+ "intro": "Abierto el 12 de agosto de 2026 en Elche. Smash burgers halal, tacos franceses, croustys y tenders, con burgers por menos de 10 € y una GOAT que no necesita presentación.",
+ "logo": "makla-street-elche/logo.webp",
+ "logo_style": "",
+ "hero_img": "makla-street-elche/hero.webp",
+ "stars": [
+  [
+   "Burger Goat",
+   "Su burger insignia, a 9,90 € según sus publicaciones.",
+   "makla-street-elche/goat.webp"
+  ],
+  [
+   "Americana con patatas",
+   "Smash burger con patatas fritas, todo halal.",
+   "makla-street-elche/americana.webp"
+  ],
+  [
+   "Taco francés",
+   "Tacos franceses desde 8,90 € y tenders a 5,90 €.",
+   "makla-street-elche/hero.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "En el local",
+   "En Fernanda Santamaría 71, para comer allí."
+  ],
+  [
+   "A domicilio",
+   "También en Uber Eats."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario no publicado en las fuentes consultadas; confirmar antes de enviar.",
+ "reserve": "Pedidos por Instagram @maklastreet o teléfono 865 55 49 57.",
+ "theme": {
+  "bg": "#171212",
+  "surf": "#241b1b",
+  "ink": "#f5ecec",
+  "muted": "#b8a3a3",
+  "line": "#3d2b2b",
+  "acc": "#e01e26",
+  "acc2": "#f2b705",
+  "hero": "#0d0909",
+  "heroInk": "#ffffff"
+ },
+ "font": [
+  "Archivo Black",
+  "Inter"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "blanco-specialty-coffee-a-coruna-feo5",
+ "name": "Blanco Specialty Coffee",
+ "city": "A Coruña",
+ "cat": "Café de especialidad y artisan bakes",
+ "opened": "abr 2026",
+ "addr": "Rúa Pintor Joaquín Vaamonde 6, 15005 A Coruña",
+ "ig": "@blanco.specialtycoffee",
+ "tagline": "Specialty coffee, artisan bakes.",
+ "intro": "Café de especialidad en Matogrande inaugurado el 4 de abril de 2026, con café del tostador coruñés Waco y leche de granja de O Rosal. En septiembre de 2026 abrieron un segundo local en Enrique Mariñas Romero 28.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "blanco-specialty-coffee-a-coruna/hero.webp",
+ "stars": [
+  [
+   "Espresso",
+   "Café de especialidad de Waco, tostador de A Coruña.",
+   "blanco-specialty-coffee-a-coruna/espresso.webp"
+  ],
+  [
+   "Desayunos",
+   "Tostadas y bowls para empezar el día.",
+   "blanco-specialty-coffee-a-coruna/desayuno.webp"
+  ],
+  [
+   "Artisan bakes",
+   "Repostería artesana para acompañar el café.",
+   "blanco-specialty-coffee-a-coruna/cafe.webp"
+  ],
+  [
+   "Para llevar",
+   "Su vaso blanco, reconocible por toda la ciudad.",
+   "blanco-specialty-coffee-a-coruna/vaso.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Matogrande",
+   "Pintor Joaquín Vaamonde 6, su primer local."
+  ],
+  [
+   "Enrique Mariñas Romero 28",
+   "Su segundo local, abierto en septiembre de 2026."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "8:00 – 20:00"
+  ],
+  [
+   "Sábado y domingo",
+   "9:00 – 20:00"
+  ]
+ ],
+ "hours_note": "Horario de directorio del local de Vaamonde 6; pendiente de confirmar.",
+ "reserve": "Instagram @blanco.specialtycoffee.",
+ "theme": {
+  "bg": "#faf8f4",
+  "surf": "#ffffff",
+  "ink": "#26221d",
+  "muted": "#7a7264",
+  "line": "#e6dfd2",
+  "acc": "#8a6b48",
+  "acc2": "#3e4a3d",
+  "hero": "#26221d",
+  "heroInk": "#faf8f4"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

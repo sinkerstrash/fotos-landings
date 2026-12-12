@@ -1,0 +1,68 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "bar-kimu-donostia-k9d4",
+ "name": "Bar Kimu",
+ "city": "Donostia",
+ "cat": "Bar de pintxos calientes y raciones",
+ "opened": "20 jun 2026",
+ "addr": "Enbeltran Kalea, 4, 20003 Donostia",
+ "ig": "",
+ "tagline": "Pintxos calientes y raciones en la Parte Vieja.",
+ "intro": "Bar abierto el 20 de junio de 2026 en la calle Enbeltran, en la Parte Vieja donostiarra. Pintxos calientes y raciones de cocina —carrillera, pulpo, taco de oreja— en una de las calles con más ambiente de pintxos de la ciudad.",
+ "stars": [
+  [
+   "Carrillera",
+   "Beef cheeks melosas, de las que se deshacen: uno de sus pintxos calientes más comentados."
+  ],
+  [
+   "Pulpo",
+   "Ración de pulpo en plena Parte Vieja, para compartir en la barra."
+  ],
+  [
+   "Taco de oreja",
+   "Oreja de cerdo en formato taco: el punto atrevido de la carta."
+  ],
+  [
+   "Tomates de temporada",
+   "Producto sencillo y bien tratado, como manda la Parte Vieja."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Pintxos calientes saliendo de cocina en la calle Enbeltran."
+  ],
+  [
+   "La ronda",
+   "Parada obligada en la ruta de pintxos por la Parte Vieja."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "12:00 – 16:00 · 19:00 – 23:00"
+  ],
+  [
+   "Sábado y domingo",
+   "12:30 – 23:00"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar con el local.",
+ "reserve": "Llama al 943 13 36 46.",
+ "theme": {
+  "bg": "#f7f1ea",
+  "surf": "#ffffff",
+  "ink": "#2e2320",
+  "muted": "#7d6a5e",
+  "line": "#e8d9c8",
+  "acc": "#a63d2f",
+  "acc2": "#31556b",
+  "hero": "#40231c",
+  "heroInk": "#f6e8d8"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

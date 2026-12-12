@@ -1,0 +1,61 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "queixo-cake-vigo-k58a",
+ "name": "Queixo Cake",
+ "city": "Vigo",
+ "cat": "Obrador de tarta de queso y café de especialidad",
+ "opened": "5 dic 2026",
+ "addr": "Rúa Lepanto, 19, Vigo",
+ "ig": "@queixocake",
+ "tagline": "Tarta de queso de kilómetro cero y café de especialidad para llevar.",
+ "intro": "Obrador inaugurado el 5 de diciembre de 2026 en la calle Lepanto por Enma y Sergio, hermanos de Moaña. Tartas de queso artesanales, también por encargo, y café de especialidad de Astro, microtostador de A Coruña.",
+ "logo": "queixo-cake-vigo/logo.webp",
+ "logo_style": "",
+ "hero_img": "queixo-cake-vigo/hero.webp",
+ "stars": [
+  [
+   "Tarta de queso",
+   "La protagonista del obrador, en porciones y entera por encargo.",
+   "queixo-cake-vigo/tarta.webp"
+  ],
+  [
+   "El obrador",
+   "Recién inaugurado en Lepanto 19, con su letrero luminoso.",
+   "queixo-cake-vigo/hero.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Para llevar",
+   "Formato obrador: tarta y café para llevar o encargar."
+  ],
+  [
+   "Encargos",
+   "Tartas por encargo por mensaje directo o llamada."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "9:30 – 14:30 · 17:30 – 21:30"
+  ]
+ ],
+ "hours_note": "Horario inicial publicado en prensa local; días exactos pendientes de confirmar.",
+ "reserve": "Encargos por Instagram @queixocake.",
+ "theme": {
+  "bg": "#f3ead8",
+  "surf": "#fffaf0",
+  "ink": "#3d2415",
+  "muted": "#8a6f57",
+  "line": "#e0d0b4",
+  "acc": "#8a5a2b",
+  "acc2": "#d9b36c",
+  "hero": "#3d2415",
+  "heroInk": "#f3ead8"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

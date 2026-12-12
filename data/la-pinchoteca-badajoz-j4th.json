@@ -1,0 +1,74 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-pinchoteca-badajoz-j4th",
+ "name": "La Pinchoteca",
+ "city": "Badajoz",
+ "cat": "Pinchos y carnes a la brasa",
+ "opened": "10 jul 2026",
+ "addr": "C. Manuel Fernández Mejías, 5, 06002 Badajoz",
+ "ig": "@lapinchotecabadajoz",
+ "tagline": "Brasa, carne y espectáculo en el centro de Badajoz.",
+ "intro": "Abierto el 10 de julio de 2026 junto a La Abacería del Producto, de los hermanos Manuel y Rubén. Más de 15 pinchos, carnes premium al carbón, pescados frescos y una bodega con predominio extremeño.",
+ "logo": "la-pinchoteca-badajoz/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-pinchoteca-badajoz/hero.webp",
+ "stars": [
+  [
+   "Pinchos de barra",
+   "Más de 15 propuestas, de 3,50 a 6,50 €, más sugerencias.",
+   "la-pinchoteca-badajoz/marisco.webp"
+  ],
+  [
+   "Carnes al carbón",
+   "Cortes premium a la brasa, su seña de identidad.",
+   "la-pinchoteca-badajoz/carne.webp"
+  ],
+  [
+   "Patatas bravas",
+   "Las auténticas, entre los pinchos de autor de la barra.",
+   "la-pinchoteca-badajoz/bravas.webp"
+  ],
+  [
+   "Bodega",
+   "Más de 30 vinos, con predominio de referencias extremeñas."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Vitrina de pinchos y barra larga para picar."
+  ],
+  [
+   "El salón",
+   "Para carnes a la brasa y vinos con calma."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a sábado",
+   "13:30 – 16:00 · 20:30 – 00:00"
+  ],
+  [
+   "Domingo a martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según ficha de directorio; otra fuente da domingo mediodía abierto. Confirmar.",
+ "reserve": "Reserva por teléfono 643 10 34 58 o por Instagram @lapinchotecabadajoz.",
+ "theme": {
+  "bg": "#f7f2ea",
+  "surf": "#ffffff",
+  "ink": "#201612",
+  "muted": "#6f5b4d",
+  "line": "#e6d9c8",
+  "acc": "#8c1d18",
+  "acc2": "#5a6b3a",
+  "hero": "#180c0a",
+  "heroInk": "#f3e6d4"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "flat-hifi-madrid-jlud",
+ "name": "Flat Hi-Fi",
+ "city": "Madrid",
+ "cat": "Hi-fi listening bar",
+ "opened": "sep 2026",
+ "addr": "C. del Cardenal Cisneros, 10, 28010 Madrid",
+ "ig": "@flat.hifi",
+ "tagline": "Hi-Fi Bar & Bites en Chamberí.",
+ "intro": "Bar de escucha hi-fi en Chamberí, abierto en septiembre de 2026 e inspirado en los jazz kissa japoneses. El sistema de sonido manda: copas, bites y sesiones de DJs en dos plantas.",
+ "logo": "flat-hifi-madrid/logo.webp",
+ "logo_style": "",
+ "hero_img": "flat-hifi-madrid/hero.webp",
+ "stars": [
+  [
+   "El sonido",
+   "Sistema hi-fi como centro de la casa.",
+   "flat-hifi-madrid/vinilo.webp"
+  ],
+  [
+   "Las sesiones",
+   "DJs y house underground cada semana.",
+   "flat-hifi-madrid/dj.webp"
+  ],
+  [
+   "La sala",
+   "Copas y bites escuchando vinilos.",
+   "flat-hifi-madrid/sala.webp"
+  ],
+  [
+   "El sótano",
+   "Segunda planta, más íntima.",
+   "flat-hifi-madrid/interior.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Planta principal",
+   "Barra, copas y la cabina."
+  ],
+  [
+   "Sótano",
+   "Escucha íntima, luz baja."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a domingo",
+   "desde las 17:00"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram; cierre pendiente de confirmar.",
+ "reserve": "Instagram @flat.hifi.",
+ "theme": {
+  "bg": "#141210",
+  "surf": "#211d19",
+  "ink": "#f2ead9",
+  "muted": "#b3a68d",
+  "line": "#3a342b",
+  "acc": "#d9a441",
+  "acc2": "#b35c2e",
+  "hero": "#0c0a08",
+  "heroInk": "#f2ead9"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

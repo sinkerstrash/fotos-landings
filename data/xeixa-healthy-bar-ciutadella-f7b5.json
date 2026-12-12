@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "xeixa-healthy-bar-ciutadella-f7b5",
+ "name": "Xeixa Healthy Bar",
+ "city": "Ciutadella de Menorca",
+ "cat": "Healthy bar y brunch",
+ "opened": "mar 2026",
+ "addr": "Centre Comercial Sa Caleta, Carrer del Signe Àries, 07769 Caleta Santandria, Ciutadella de Menorca",
+ "ig": "@xeixa_healthy_bar_menorca",
+ "tagline": "Eat real, eat fresh, eat Xeixa.",
+ "intro": "Abierto en marzo de 2026 en Sa Caleta por la gente de Micromenorca, productores de microbrotes: desayunos saludables, brunch, poke bowls y burritos con microbrotes, con opciones veganas y sin gluten.",
+ "logo": "xeixa-healthy-bar-ciutadella/logo.webp",
+ "logo_style": "",
+ "hero_img": "xeixa-healthy-bar-ciutadella/hero.webp",
+ "stars": [
+  [
+   "Super bowls",
+   "De açai o yogur, con mucha fruta fresca y microbrotes.",
+   "xeixa-healthy-bar-ciutadella/bowls.webp"
+  ],
+  [
+   "Açai bowl",
+   "El favorito para refrescarse después de la cala.",
+   "xeixa-healthy-bar-ciutadella/acai.webp"
+  ],
+  [
+   "Brunch saludable",
+   "Tostadas, ensaladas y platos frescos con microbrotes de la casa.",
+   "xeixa-healthy-bar-ciutadella/brunch.webp"
+  ],
+  [
+   "Poke bowls",
+   "Para encargar y llevar, también por WhatsApp.",
+   "xeixa-healthy-bar-ciutadella/poke.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Mesas azules al aire libre en Sa Caleta."
+  ],
+  [
+   "Take away",
+   "Bowls para llevar a la cala o a casa."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a domingo",
+   "10:00 – 16:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su bio de Instagram.",
+ "reserve": "Encarga por WhatsApp 618 49 53 86 o por Instagram @xeixa_healthy_bar_menorca.",
+ "theme": {
+  "bg": "#f2f6ec",
+  "surf": "#ffffff",
+  "ink": "#24351f",
+  "muted": "#66755c",
+  "line": "#dbe5cf",
+  "acc": "#4d7c3a",
+  "acc2": "#1d7a8c",
+  "hero": "#1e3319",
+  "heroInk": "#f2f6ec"
+ },
+ "font": [
+  "Quicksand",
+  "Inter"
+ ]
+}

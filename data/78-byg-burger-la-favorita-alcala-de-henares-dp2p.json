@@ -1,0 +1,55 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "78-byg-burger-la-favorita-alcala-de-henares-dp2p",
+ "name": "78 ByG Burger La Favorita",
+ "city": "Alcalá de Henares",
+ "cat": "Hamburguesería",
+ "opened": "15 feb 2026",
+ "addr": "Glorieta Vicente Aleixandre, 2, Alcalá de Henares",
+ "ig": "",
+ "tagline": "Burger & grill en el Ensanche.",
+ "intro": "Hamburguesería inaugurada el 15 de febrero de 2026 en el barrio del Ensanche de Alcalá de Henares, junto a la calle Dámaso Alonso.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "La Favorita",
+   "Su hamburguesa insignia, de carne jugosa."
+  ],
+  [
+   "Burger & grill",
+   "Hamburguesas y parrilla en el Ensanche."
+  ]
+ ],
+ "zones": [
+  [
+   "El local",
+   "En la Glorieta Vicente Aleixandre."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "13:00 – 23:30"
+  ]
+ ],
+ "hours_note": "Horario según directorio; puede variar, pendiente de confirmar.",
+ "reserve": "WhatsApp 672 54 62 15.",
+ "theme": {
+  "bg": "#fbf4e8",
+  "surf": "#ffffff",
+  "ink": "#2b1a08",
+  "muted": "#7a5c38",
+  "line": "#e8d9bc",
+  "acc": "#a63d12",
+  "acc2": "#d9a441",
+  "hero": "#2e1a08",
+  "heroInk": "#fbeed8"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

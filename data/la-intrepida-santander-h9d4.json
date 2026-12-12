@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-intrepida-santander-h9d4",
+ "name": "La Intrépida",
+ "city": "Santander",
+ "cat": "Restaurante de picoteo en Tetuán",
+ "opened": "jul 2026",
+ "addr": "C. Tetuán, 23, 39004 Santander",
+ "ig": "@laintrepidasdr",
+ "tagline": "Cocina cántabra y propuestas internacionales para compartir.",
+ "intro": "La Intrépida es un nuevo restaurante de dos plantas en la calle Tetuán, con ambiente informal y acogedor. Rabas, croquetas de carrillera, steak tartar de Wagyu, tataki de atún rojo y tarta de queso en una carta pensada para picar y compartir.",
+ "logo": "la-intrepida-santander/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-intrepida-santander/hero.webp",
+ "stars": [
+  [
+   "La barra",
+   "Una barra que les encanta, en pleno barrio de Tetuán.",
+   "la-intrepida-santander/hero.webp"
+  ],
+  [
+   "El salón",
+   "Dos plantas para comer o cenar sin formalidades.",
+   "la-intrepida-santander/salon.webp"
+  ],
+  [
+   "Steak tartar",
+   "De Wagyu Finca Santa Rosalía, con salsa de receta tradicional.",
+   "la-intrepida-santander/tartar.webp"
+  ],
+  [
+   "Croquetas de carrillera",
+   "Crujientes por fuera y cremosas por dentro.",
+   "la-intrepida-santander/croquetas.webp"
+  ],
+  [
+   "Tarta de queso",
+   "Cremosa e intensa, el final perfecto.",
+   "la-intrepida-santander/tarta.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Barra",
+   "Tapeo informal junto a Puertochico."
+  ],
+  [
+   "Salón",
+   "Para compartir raciones en dos plantas."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Cerrado domingo tarde y lunes según guía local; horario completo pendiente de confirmar.",
+ "reserve": "Reservas en el 711 23 15 02 e Instagram @laintrepidasdr.",
+ "theme": {
+  "bg": "#faf1e8",
+  "surf": "#ffffff",
+  "ink": "#33201a",
+  "muted": "#7d6258",
+  "line": "#ecdccf",
+  "acc": "#b3543f",
+  "acc2": "#d9a441",
+  "hero": "#3a2018",
+  "heroInk": "#f7e8d8"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

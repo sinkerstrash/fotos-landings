@@ -1,0 +1,68 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "usual-cafe-vigo-6jjm",
+ "name": "Usual Café",
+ "city": "Vigo",
+ "cat": "Café de especialidad",
+ "opened": "oct 2026",
+ "addr": "Rúa da República Arxentina, 10, 36201 Vigo",
+ "ig": "@usual.cafe",
+ "tagline": "Café de especialidad en el centro de Vigo, sin complicarse.",
+ "intro": "Cafetería de especialidad abierta en octubre de 2026 en la rúa República Arxentina, en pleno centro de Vigo. Granos de finca como protagonistas, con cookies caseras y banana bread, en una sala de más de veinte plazas.",
+ "logo": "usual-cafe-vigo/logo.webp",
+ "logo_style": "",
+ "hero_img": "usual-cafe-vigo/hero.webp",
+ "stars": [
+  [
+   "La barra",
+   "La máquina y la barra de hormigón, corazón del local.",
+   "usual-cafe-vigo/hero.webp"
+  ],
+  [
+   "Café de finca",
+   "Espresso, filtro, iced y americano con granos de finca."
+  ],
+  [
+   "Dulce casero",
+   "Cookies caseras y banana bread para acompañar."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para el café rápido de cada mañana."
+  ],
+  [
+   "La sala",
+   "Más de veinte plazas para quedarse un rato."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a miércoles",
+   "09:30 – 13:30 · 16:30 – 19:30"
+  ],
+  [
+   "Jueves a sábado",
+   "09:30 – 13:30"
+  ]
+ ],
+ "hours_note": "Horario de su bio de Instagram; domingo pendiente de confirmar.",
+ "reserve": "Información por Instagram @usual.cafe.",
+ "theme": {
+  "bg": "#faf4ee",
+  "surf": "#ffffff",
+  "ink": "#35251f",
+  "muted": "#857064",
+  "line": "#eadfd2",
+  "acc": "#a44a3f",
+  "acc2": "#c98a5a",
+  "hero": "#402a24",
+  "heroInk": "#faeee4"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-antigua-cosechera-lugo-4tng",
+ "name": "La Antigua Cosechera",
+ "city": "Lugo",
+ "cat": "Cervecería, vinoteca y tapería",
+ "opened": "1 sep 2026",
+ "addr": "Rúa Irmáns Vilar Ponte, 1, 27002 Lugo",
+ "ig": "",
+ "tagline": "Jamón de bellota, tablas de quesos y piadinas en pleno centro de Lugo.",
+ "intro": "Local inaugurado el 1 de septiembre de 2026 en la rúa Irmáns Vilar Ponte, con cortador profesional de jamón en su estreno. Desayunos, tapas, raciones, tablas de quesos gallegos y piadinas italianas, hasta la primera copa.",
+ "stars": [
+  [
+   "Jamón de bellota",
+   "Cortado al momento, protagonista de la casa."
+  ],
+  [
+   "Tablas de quesos",
+   "Quesos gallegos y de denominación de origen."
+  ],
+  [
+   "Piadinas",
+   "Piadinas italianas con varios rellenos."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Desayunos, tapas y raciones todo el día."
+  ],
+  [
+   "La vinoteca",
+   "Vinos y cervezas para alargar hasta la primera copa."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a domingo",
+   "08:00 – 00:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario publicado con motivo de su inauguración.",
+ "reserve": "Reserva por teléfono al 982 06 40 00.",
+ "theme": {
+  "bg": "#f8f2e7",
+  "surf": "#ffffff",
+  "ink": "#31231a",
+  "muted": "#7d6650",
+  "line": "#e8d9c2",
+  "acc": "#7c2d2d",
+  "acc2": "#b98a2f",
+  "hero": "#2b1a12",
+  "heroInk": "#f8ecd8"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

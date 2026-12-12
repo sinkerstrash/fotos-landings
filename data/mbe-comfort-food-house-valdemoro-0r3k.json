@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "mbe-comfort-food-house-valdemoro-0r3k",
+ "name": "MBE Comfort Food House",
+ "city": "Valdemoro",
+ "cat": "Milanesas, burgers y empanadas",
+ "opened": "oct 2026",
+ "addr": "Calle Narváez, 6, local 7, Valdemoro",
+ "ig": "",
+ "tagline": "Milanesa, Burger & Empanadas.",
+ "intro": "Nuevo proyecto de Pablo Maquieira Casero en Valdemoro, en marcha desde octubre de 2026. Comfort food para llevar y a domicilio: milanesas, hamburguesas y empanadas.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "Milanesas",
+   "La M de MBE: milanesas como plato principal."
+  ],
+  [
+   "Burgers",
+   "Hamburguesas de la casa."
+  ],
+  [
+   "Empanadas",
+   "Empanadas para compartir o llevar."
+  ]
+ ],
+ "zones": [
+  [
+   "Para llevar",
+   "Take away y delivery en Valdemoro."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes, martes y jueves",
+   "12:00 – 16:00 · 20:00 – 23:00"
+  ],
+  [
+   "Miércoles",
+   "Cerrado"
+  ],
+  [
+   "Viernes",
+   "12:00 – 16:00 · 20:00 – 23:30"
+  ],
+  [
+   "Sábado",
+   "12:30 – 16:00 · 20:00 – 23:30"
+  ],
+  [
+   "Domingo",
+   "12:30 – 16:00 · 19:30 – 22:30"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar.",
+ "reserve": "WhatsApp 614 81 98 51.",
+ "theme": {
+  "bg": "#fdf6ec",
+  "surf": "#ffffff",
+  "ink": "#33200f",
+  "muted": "#7d6248",
+  "line": "#ecdcc2",
+  "acc": "#c05a1e",
+  "acc2": "#7a9a3d",
+  "hero": "#3d2410",
+  "heroInk": "#fdf0dd"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ]
+}

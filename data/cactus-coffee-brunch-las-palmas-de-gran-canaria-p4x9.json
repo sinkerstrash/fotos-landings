@@ -1,0 +1,68 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "cactus-coffee-brunch-las-palmas-de-gran-canaria-p4x9",
+ "name": "Cactus Coffee & Brunch",
+ "city": "Las Palmas de Gran Canaria",
+ "cat": "Café de especialidad y brunch",
+ "opened": "nov 2026",
+ "addr": "Mercado de Vegueta, calle Pelota, locales 10 y 11, 35001 Las Palmas de Gran Canaria",
+ "ig": "",
+ "tagline": "Café de especialidad y brunch casero en pleno Mercado de Vegueta.",
+ "intro": "Nueva propuesta de noviembre de 2026 en el casco histórico: café de especialidad y brunch casero con tostadas, huevos, bowls de fruta fresca y opciones dulces y saladas para empezar el día.",
+ "stars": [
+  [
+   "Tostadas y huevos",
+   "Elaboraciones de brunch casero, dulces y saladas."
+  ],
+  [
+   "Bowls de fruta fresca",
+   "Con granola y frutos secos, para una pausa ligera."
+  ],
+  [
+   "Café de especialidad",
+   "Cafés y bebidas de desayuno en el corazón de Vegueta."
+  ]
+ ],
+ "zones": [
+  [
+   "En el mercado",
+   "Locales 10 y 11 del Mercado de Vegueta, en la calle Pelota."
+  ],
+  [
+   "La pausa",
+   "Un alto para desayunar paseando por el casco histórico."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a viernes",
+   "8:00 – 15:00"
+  ],
+  [
+   "Sábado y domingo",
+   "8:30 – 14:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario publicado en prensa local y directorios.",
+ "reserve": "Consulta por teléfono 928 20 80 30.",
+ "theme": {
+  "bg": "#f4f1e4",
+  "surf": "#fffdf4",
+  "ink": "#24351f",
+  "muted": "#6b7a5e",
+  "line": "#ddd8bd",
+  "acc": "#4d7c3a",
+  "acc2": "#d97742",
+  "hero": "#24351f",
+  "heroInk": "#f4f1e4"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

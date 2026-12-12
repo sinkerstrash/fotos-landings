@@ -1,0 +1,84 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "ica-gandia-qgw9",
+ "name": "IÇA",
+ "city": "Gandia",
+ "cat": "Açaí bowls, café de especialidad y matcha",
+ "opened": "primavera 2026",
+ "addr": "Carrer del Clot de la Mota, 6, 46730 Gandia (playa)",
+ "ig": "@ica.acai",
+ "tagline": "Açaí, coffee & more, junto a la playa de Gandia.",
+ "intro": "Cafetería abierta en la primavera de 2026 en la playa de Gandia, nacida tras un viaje a Indonesia. Bowls de açaí 100% natural, café de especialidad, matcha, tostadas de masa madre y una comunidad que crece con talleres y eventos.",
+ "logo": "ica-gandia/logo.webp",
+ "logo_style": "",
+ "hero_img": "ica-gandia/hero.webp",
+ "stars": [
+  [
+   "El bowl de açaí",
+   "Base fría de açaí con fruta fresca, granola y tus cremas favoritas.",
+   "ica-gandia/hero.webp"
+  ],
+  [
+   "IÇA bowl",
+   "Con plátano, fresa, arándanos y crema de cacahuete.",
+   "ica-gandia/bowl.webp"
+  ],
+  [
+   "Para llevar",
+   "Bowls y cafés para la playa, a dos minutos del paseo marítimo.",
+   "ica-gandia/bowls-llevar.webp"
+  ],
+  [
+   "Cinnamon latte",
+   "Bebidas de temporada, como el latte de canela casero.",
+   "ica-gandia/cinnamon-latte.webp"
+  ],
+  [
+   "La terraza",
+   "Pet friendly, para el brunch sin prisas.",
+   "ica-gandia/terraza.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El local",
+   "Azulejo rosa y luz de playa en el Clot de la Mota."
+  ],
+  [
+   "Comunidad",
+   "Talleres de matcha, pilates y brunch frente al mar."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes, miércoles a viernes",
+   "9:00 – 12:30 · 16:00 – 20:00"
+  ],
+  [
+   "Sábado y domingo",
+   "9:00 – 13:00 · 16:00 – 20:30"
+  ],
+  [
+   "Martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su perfil de Instagram.",
+ "reserve": "Escríbenos por WhatsApp al 650 56 76 68 o por Instagram @ica.acai.",
+ "theme": {
+  "bg": "#fdf1f2",
+  "surf": "#ffffff",
+  "ink": "#3d1622",
+  "muted": "#8a5a68",
+  "line": "#f2d7dc",
+  "acc": "#a4133c",
+  "acc2": "#e56b8c",
+  "hero": "#5c1228",
+  "heroInk": "#fdf1f2"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

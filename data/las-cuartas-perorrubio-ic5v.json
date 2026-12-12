@@ -1,0 +1,91 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "las-cuartas-perorrubio-ic5v",
+ "name": "Las Cuartas",
+ "city": "Perorrubio (Segovia)",
+ "cat": "Bar-restaurante de carretera",
+ "opened": "1 mar 2026",
+ "addr": "Camino de Castroserna, s/n, parcela 44, 40310 Perorrubio (Segovia), junto a la SG-205 km 10",
+ "ig": "",
+ "tagline": "Desayunos, menú diario y pizzas caseras en plena carretera de Segovia.",
+ "intro": "Bar-restaurante abierto el 1 de marzo de 2026 en Perorrubio, junto a la carretera SG-205 y con amplio aparcamiento. Leidy está en la barra y su tía en la cocina: desayunos desde café con tostadas, menú diario de lunes a viernes, raciones, hamburguesas y pizzas caseras.",
+ "logo": null,
+ "logo_style": "",
+ "hero_img": null,
+ "stars": [
+  [
+   "Menú diario",
+   "De lunes a viernes por 13,50 € (precio publicado en marzo de 2026)."
+  ],
+  [
+   "Pizzas caseras",
+   "Entre ellas la «Especial de la Casa», cuyos ingredientes prefieren no desvelar."
+  ],
+  [
+   "Desayunos",
+   "Café con tostadas para vecinos y para quien pasa por la carretera a primera hora."
+  ],
+  [
+   "Raciones y hamburguesas",
+   "Carta amplia pensada para el día a día."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "El punto de encuentro del pueblo y de la carretera."
+  ],
+  [
+   "El aparcamiento",
+   "Espacio amplio para parar todo tipo de vehículos."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "08:00 – 23:00"
+  ],
+  [
+   "Martes",
+   "08:00 – 23:00"
+  ],
+  [
+   "Miércoles",
+   "08:00 – 23:00"
+  ],
+  [
+   "Jueves",
+   "Cerrado"
+  ],
+  [
+   "Viernes",
+   "08:00 – 23:00"
+  ],
+  [
+   "Sábado",
+   "08:00 – 00:00"
+  ],
+  [
+   "Domingo",
+   "10:00 – 17:00"
+  ]
+ ],
+ "hours_note": "Horario de directorio certificado el 27 de septiembre de 2026; la prensa de apertura anunciaba 07:30–23:00 todos los días.",
+ "reserve": "Reserva por WhatsApp o teléfono 694 25 31 79.",
+ "theme": {
+  "bg": "#f7f1e5",
+  "surf": "#fffdf8",
+  "ink": "#33241a",
+  "muted": "#7d6a58",
+  "line": "#e6d9c4",
+  "acc": "#b3541e",
+  "acc2": "#5f7a3a",
+  "hero": "#2e1c11",
+  "heroInk": "#f7ead9"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

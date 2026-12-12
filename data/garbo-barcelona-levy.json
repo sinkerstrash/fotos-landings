@@ -1,0 +1,70 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "garbo-barcelona-levy",
+ "name": "Garbo",
+ "city": "Barcelona",
+ "cat": "Bar de producto local en el Eixample",
+ "opened": "nov 2026",
+ "addr": "Carrer d'Enric Granados, 57-59, Barcelona",
+ "ig": "",
+ "tagline": "Barra, producto local y artesanos de aquí en Enric Granados.",
+ "intro": "Garbo abrió en noviembre de 2026 en la calle de Enric Granados, de la mano de Omar Díaz y Sergi Ruiz. Una barra para doce y una mesa de dieciséis, con producto local y de artesanos: pan con tomate, anchoas, quesos catalanes y guisos de siempre.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "Gilda reinterpretada",
+   "Con atún fresco, en lugar de la anchoa de siempre.",
+   ""
+  ],
+  [
+   "Erizos y carabinero",
+   "Erizos al natural y carabinero a la plancha, producto sin disfraz.",
+   ""
+  ],
+  [
+   "Albóndigas con gambas",
+   "El guiso de la casa para cerrar la comida.",
+   ""
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Doce taburetes para picar y beber en Enric Granados."
+  ],
+  [
+   "La mesa",
+   "Una mesa larga de dieciséis para comidas de grupo."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a sábado",
+   "13:00 – 23:00"
+  ],
+  [
+   "Domingo",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario según la ficha municipal; domingo pendiente de confirmar.",
+ "reserve": "Contacto por WhatsApp 675 49 56 16.",
+ "theme": {
+  "bg": "#f4f1ea",
+  "surf": "#ffffff",
+  "ink": "#22201c",
+  "muted": "#6f6a5e",
+  "line": "#ddd6c8",
+  "acc": "#315c4d",
+  "acc2": "#a37c2e",
+  "hero": "#1e332b",
+  "heroInk": "#f2ead8"
+ },
+ "font": [
+  "Libre Baskerville",
+  "Inter"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "sanfran-coffee-oviedo-q1y9",
+ "name": "Sanfran Coffee",
+ "city": "Oviedo",
+ "cat": "Café de especialidad en el Campo San Francisco",
+ "opened": "8 ago 2026",
+ "addr": "Kiosco La Chucha, Campo San Francisco, 33007 Oviedo",
+ "ig": "@sanfran.coffee",
+ "tagline": "Café de especialidad en el corazón del Campo.",
+ "intro": "Sanfran Coffee abrió el 8 de agosto de 2026 recuperando el emblemático Kiosco de La Chucha, en el Campo San Francisco. Café de especialidad, matcha ceremonial, cookies y buns para acompañar los paseos por el pulmón verde ovetense, con su propio run club los domingos.",
+ "logo": "sanfran-coffee-oviedo/logo.webp",
+ "logo_style": "",
+ "hero_img": "sanfran-coffee-oviedo/hero.webp",
+ "stars": [
+  [
+   "El kiosco",
+   "La Chucha, recuperada como café de especialidad en pleno parque.",
+   "sanfran-coffee-oviedo/hero.webp"
+  ],
+  [
+   "Cookies y buns",
+   "Cookies de matcha y chocolate blanco, y cinnamon & cardamom buns."
+  ],
+  [
+   "Matcha y lattes",
+   "Iced pistacho, iced caramel y matcha ceremonial."
+  ]
+ ],
+ "zones": [
+  [
+   "El Campo",
+   "Para tomar el café paseando entre árboles."
+  ],
+  [
+   "Run club",
+   "Quedadas de running los domingos por Oviedo."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "10:30 – 14:00 · 16:30 – 20:00"
+  ],
+  [
+   "Sábado y domingo",
+   "10:00 – 14:00 · 16:30 – 20:00"
+  ]
+ ],
+ "hours_note": "Horario publicado en su Instagram.",
+ "reserve": "Instagram @sanfran.coffee.",
+ "theme": {
+  "bg": "#f7f3e8",
+  "surf": "#ffffff",
+  "ink": "#2e2418",
+  "muted": "#77694f",
+  "line": "#e8ddc6",
+  "acc": "#c1442e",
+  "acc2": "#7a8b4f",
+  "hero": "#33241a",
+  "heroInk": "#f3ead2"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

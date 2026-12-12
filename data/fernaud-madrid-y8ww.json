@@ -1,0 +1,87 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "fernaud-madrid-y8ww",
+ "name": "Fernaud",
+ "city": "Madrid",
+ "cat": "Taberna atlántica",
+ "opened": "oct 2026",
+ "addr": "Calle Colón, 14, 28004 Madrid",
+ "ig": "@fernaud.bar",
+ "tagline": "El Atlántico en la copa y en el plato.",
+ "intro": "Taberna atlántica de Eduardo Fernaud en Malasaña, abierta en octubre de 2026. Raíces en Bajamar, Tenerife: cocina canaria y vinos volcánicos y salinos para compartir.",
+ "logo": "fernaud-madrid/logo.webp",
+ "logo_style": "",
+ "hero_img": "fernaud-madrid/hero.webp",
+ "stars": [
+  [
+   "Garbanzas de guachinche",
+   "El clásico canario que no entiende de calendarios.",
+   "fernaud-madrid/mesa.webp"
+  ],
+  [
+   "Queso ahumado asado",
+   "Con mojos y miel de palma.",
+   "fernaud-madrid/queso.webp"
+  ],
+  [
+   "Mini arepas de atún rojo",
+   "Entraron pisando fuerte en la carta.",
+   "fernaud-madrid/arepas.webp"
+  ],
+  [
+   "La barra",
+   "Barra roja central, vinos atlánticos por copas.",
+   "fernaud-madrid/barra.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para acodarse y pedir por copas."
+  ],
+  [
+   "Las mesas",
+   "Cocina para compartir al centro."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a miércoles",
+   "08:30 – 00:00"
+  ],
+  [
+   "Jueves",
+   "08:30 – 00:30"
+  ],
+  [
+   "Viernes",
+   "08:30 – 01:00"
+  ],
+  [
+   "Sábado",
+   "10:00 – 01:00"
+  ],
+  [
+   "Domingo",
+   "10:00 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar en el local.",
+ "reserve": "Teléfono 912 05 58 24 o Instagram @fernaud.bar.",
+ "theme": {
+  "bg": "#fbf3ec",
+  "surf": "#ffffff",
+  "ink": "#2e1410",
+  "muted": "#7a554b",
+  "line": "#ecd8c8",
+  "acc": "#b32318",
+  "acc2": "#e07840",
+  "hero": "#4a0f0a",
+  "heroInk": "#fdeee6"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

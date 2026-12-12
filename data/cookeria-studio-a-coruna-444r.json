@@ -1,0 +1,66 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "cookeria-studio-a-coruna-444r",
+ "name": "Cookería Studio",
+ "city": "A Coruña",
+ "cat": "Obrador de cookies y café",
+ "opened": "12 nov 2026",
+ "addr": "Rúa San Andrés, 49, A Coruña",
+ "ig": "@cookeriastudio",
+ "tagline": "Cookies frescas horneadas a la vista, con café de especialidad.",
+ "intro": "Obrador abierto el 12 de noviembre de 2026 en la calle San Andrés de A Coruña. Siete variedades de cookies artesanas horneadas en el local, con café de especialidad para acompañarlas.",
+ "logo": "cookeria-studio-a-coruna/logo.webp",
+ "logo_style": "",
+ "hero_img": "cookeria-studio-a-coruna/hero.webp",
+ "stars": [
+  [
+   "Cookie de Nutella",
+   "La más vendida de la casa, según cuentan ellos mismos.",
+   "cookeria-studio-a-coruna/cookie-de-nutella.webp"
+  ],
+  [
+   "La vitrina",
+   "Siete variedades de cookies frescas cada día.",
+   "cookeria-studio-a-coruna/hero.webp"
+  ],
+  [
+   "Red velvet",
+   "Cookie red velvet con relleno cremoso, recién partida.",
+   "cookeria-studio-a-coruna/red-velvet.webp"
+  ],
+  [
+   "Para llevar",
+   "Cookies empaquetadas para regalar o compartir.",
+   "cookeria-studio-a-coruna/para-llevar.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El obrador",
+   "Cookies horneadas a la vista en San Andrés."
+  ],
+  [
+   "Para llevar",
+   "Cajas de cookies para casa o para regalar."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Abrió a las 8:30 el día de la inauguración; horario regular pendiente de confirmar.",
+ "reserve": "Pedidos e información por Instagram @cookeriastudio.",
+ "theme": {
+  "bg": "#fdf6ec",
+  "surf": "#ffffff",
+  "ink": "#3d1a12",
+  "muted": "#8a5f52",
+  "line": "#f0ddc9",
+  "acc": "#c22e1f",
+  "acc2": "#e07b39",
+  "hero": "#7a1a10",
+  "heroInk": "#fdf0e2"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

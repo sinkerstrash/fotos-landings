@@ -1,0 +1,78 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-joyita-barcelona-ijpa",
+ "name": "La Joyita",
+ "city": "Barcelona",
+ "cat": "Marisquería y cantina mexicana en Gràcia",
+ "opened": "30 jul 2026",
+ "addr": "Carrer del Torrent de l'Olla, 143, 08012 Barcelona",
+ "ig": "@lajoyita_bcn",
+ "tagline": "Mariscos cantineros: en el mar, la vida es más sabrosa.",
+ "intro": "La Joyita abrió el 30 de julio de 2026 en Torrent de l'Olla, en Gràcia, con la fachada pintada de colores. Cantina y marisquería mexicana del Pacífico: ceviches, cóctel de camarón, aguachiles, tacos y micheladas.",
+ "logo": "la-joyita-barcelona/logo.webp",
+ "logo_style": "",
+ "hero_img": "la-joyita-barcelona/hero.webp",
+ "stars": [
+  [
+   "Guacamole con chicharrón de pescado",
+   "El plato con club de fans propio en Gràcia.",
+   "la-joyita-barcelona/hero.webp"
+  ],
+  [
+   "Tostadas de marisco",
+   "Bien servidas y para compartir, como manda la cantina.",
+   "la-joyita-barcelona/tostada.webp"
+  ],
+  [
+   "Camarones a la diabla",
+   "Picantes y sabrosos: su lenguaje del amor pica tantito.",
+   "la-joyita-barcelona/camarones.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La cantina",
+   "Mariscos, margaritas y cerveza mexicana en Torrent de l'Olla."
+  ],
+  [
+   "El menú de mediodía",
+   "De miércoles a viernes, primero, segundo y bebida."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ],
+  [
+   "Miércoles",
+   "19:00 – 23:00"
+  ],
+  [
+   "Jueves a sábado",
+   "13:00 – 16:00 · 19:00 – 23:00"
+  ],
+  [
+   "Domingo",
+   "13:00 – 16:00"
+  ]
+ ],
+ "hours_note": "Horario publicado por el propio local en septiembre de 2026; pendiente de confirmar cambios.",
+ "reserve": "Reserva por WhatsApp 696 91 51 43 o por Instagram @lajoyita_bcn.",
+ "theme": {
+  "bg": "#fff7e8",
+  "surf": "#ffffff",
+  "ink": "#2a1a10",
+  "muted": "#8a6a4d",
+  "line": "#f0dfc2",
+  "acc": "#d94f10",
+  "acc2": "#0e7c8c",
+  "hero": "#0b4a54",
+  "heroInk": "#fff3da"
+ },
+ "font": [
+  "Bricolage Grotesque",
+  "Inter"
+ ]
+}

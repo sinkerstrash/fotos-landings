@@ -1,0 +1,62 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-divina-tomelloso-uewt",
+ "name": "La Divina",
+ "city": "Tomelloso",
+ "cat": "Pizzería napolitana",
+ "opened": "abr 2026",
+ "addr": "Av. Don Antonio Huertas, 39, 13700 Tomelloso",
+ "ig": "",
+ "tagline": "Pizza de estilo napolitano, hecha con esmero.",
+ "intro": "Pizzería abierta en abril de 2026 en la avenida Don Antonio Huertas, proyecto de Nacho, Enrique y Victoria. Masa napolitana, ingredientes frescos y pedidos para llevar.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "Pizza napolitana",
+   "Masa de estilo napolitano e ingredientes frescos."
+  ],
+  [
+   "Pizza de nduja",
+   "Entre las opciones que destacan sus clientes."
+  ],
+  [
+   "Postres de Nutella",
+   "El final dulce de la carta."
+  ],
+  [
+   "Para llevar",
+   "Pedidos para recoger en el local."
+  ]
+ ],
+ "zones": [
+  [
+   "El local",
+   "Pizza recién hecha en Tomelloso."
+  ],
+  [
+   "Para llevar",
+   "Encarga y recoge tu pizza."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario de directorio poco fiable; no se publica en la ficha.",
+ "reserve": "Pedidos por teléfono 641 29 14 38.",
+ "theme": {
+  "bg": "#fbf5ec",
+  "surf": "#ffffff",
+  "ink": "#2a1a12",
+  "muted": "#7a6250",
+  "line": "#ecdcc8",
+  "acc": "#a63d1f",
+  "acc2": "#3f6b4f",
+  "hero": "#221109",
+  "heroInk": "#f7ead9"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

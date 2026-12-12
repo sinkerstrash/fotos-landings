@@ -1,0 +1,76 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "bira-durango-b6h9",
+ "name": "Bira Jatetxea",
+ "city": "Durango",
+ "cat": "Restaurante de cocina casera y horno",
+ "opened": "13 ago 2026",
+ "addr": "Zeharmendieta kalea, 1, Durango",
+ "ig": "@birajatetxea",
+ "tagline": "Etxekoa: cocina de casa, horno y txuleta en Durango.",
+ "intro": "Restaurante abierto el 13 de agosto de 2026 en la calle Zeharmendieta de Durango. Cocina casera —etxekoa— con horno, txuleta a la brasa, burgers premiadas en la Janburger y desayunos desde primera hora, todos los días.",
+ "logo": "bira-durango/logo.webp",
+ "logo_style": "",
+ "hero_img": "bira-durango/hero.webp",
+ "stars": [
+  [
+   "Txuleta",
+   "Una buena txuleta siempre es un buen plan: a la brasa y para compartir.",
+   "bira-durango/hero.webp"
+  ],
+  [
+   "Burger Bira",
+   "Su hamburguesa, reconocida en la Janburger 2026, con patatas y buena compañía.",
+   "bira-durango/burger.webp"
+  ],
+  [
+   "Desayunos",
+   "Huevos, bacon y opciones dulces y saladas desde las 7:00.",
+   "bira-durango/huevos.webp"
+  ],
+  [
+   "El dulce final",
+   "Postres caseros para cerrar la comida como se merece.",
+   "bira-durango/dulce.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El comedor",
+   "Un espacio amplio y luminoso para comidas de familia y de cuadrilla.",
+   "bira-durango/interior.webp"
+  ],
+  [
+   "La barra",
+   "Desayunos, pintxos y el partido con la cocina abierta."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "7:00 – 00:00"
+  ],
+  [
+   "Sábado, domingo y festivos",
+   "7:30 – 00:00"
+  ]
+ ],
+ "hours_note": "Cocina abierta de 13:00 a 16:00 y cenas de 20:00 a 23:00, según sus publicaciones.",
+ "reserve": "Reserva por WhatsApp 617 904 146 o por Instagram @birajatetxea.",
+ "theme": {
+  "bg": "#faf5ef",
+  "surf": "#ffffff",
+  "ink": "#2b1215",
+  "muted": "#7d5f5a",
+  "line": "#ecdcc9",
+  "acc": "#8e1f2f",
+  "acc2": "#c9a227",
+  "hero": "#3d0f16",
+  "heroInk": "#f7ead9"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

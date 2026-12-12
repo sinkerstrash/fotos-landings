@@ -1,0 +1,74 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "feten-cheesecake-oviedo-b8s5",
+ "name": "Fetén CheeseCake",
+ "city": "Oviedo",
+ "cat": "Obrador artesano de tartas de queso",
+ "opened": "15 may 2026",
+ "addr": "C. León y Escosura, 6, 33013 Oviedo",
+ "ig": "@fetencheesecake",
+ "tagline": "Cada porción, su receta, su textura y su personalidad.",
+ "intro": "Fetén CheeseCake abrió el 15 de mayo de 2026 en León y Escosura. Un obrador artesano de tartas de queso con más de diez sabores en rotación —pistacho, Lotus, chocolate con sal, arroz con leche—, además de cookies, brownies y encargos con 48 horas. Pet friendly.",
+ "logo": "feten-cheesecake-oviedo/logo.webp",
+ "logo_style": "",
+ "hero_img": "feten-cheesecake-oviedo/hero.webp",
+ "stars": [
+  [
+   "Tarta de pistacho",
+   "Base crujiente de galleta e interior firme y cremoso de queso y pistacho.",
+   "feten-cheesecake-oviedo/hero.webp"
+  ],
+  [
+   "La clásica Fetén",
+   "La clásica de siempre, pero a la manera Fetén.",
+   "feten-cheesecake-oviedo/clasica.webp"
+  ],
+  [
+   "Vasitos para compartir",
+   "Tartas frías en vasito, para probar varios sabores.",
+   "feten-cheesecake-oviedo/vasitos.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El obrador",
+   "Tartas horneadas cada día en la Argañosa."
+  ],
+  [
+   "Encargos",
+   "Tartas de cumpleaños y eventos con 48 horas de antelación."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a viernes",
+   "11:00 – 20:30"
+  ],
+  [
+   "Sábado y domingo",
+   "11:00 – 15:00"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario publicado en su Instagram.",
+ "reserve": "Encargos por WhatsApp 675 91 02 55 e Instagram @fetencheesecake.",
+ "theme": {
+  "bg": "#fdf2f0",
+  "surf": "#ffffff",
+  "ink": "#3a2226",
+  "muted": "#85676c",
+  "line": "#f3dcd8",
+  "acc": "#d98a9e",
+  "acc2": "#a8b87a",
+  "hero": "#40262b",
+  "heroInk": "#fbe9e4"
+ },
+ "font": [
+  "DM Serif Display",
+  "Inter"
+ ]
+}

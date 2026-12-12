@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-taberna-de-halma-las-palmas-4jbx",
+ "name": "La Taberna de Halma",
+ "city": "Las Palmas de Gran Canaria",
+ "cat": "Taberna gastronómica",
+ "opened": "sep 2026",
+ "addr": "Calle Joaquín Costa 25, Las Palmas de Gran Canaria",
+ "ig": "@latabernadehalma",
+ "tagline": "La taberna de José Luis Espino y María González.",
+ "intro": "Taberna del chef José Luis Espino y María González en la calle Joaquín Costa, que recupera el espíritu de su primer local, Halma. Una docena de platos para compartir, sugerencias del día y bodega breve por copas.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "la-taberna-de-halma-las-palmas/hero.webp",
+ "stars": [
+  [
+   "Platos para compartir",
+   "Una carta breve de una docena de platos salados.",
+   "la-taberna-de-halma-las-palmas/plato.webp"
+  ],
+  [
+   "Sugerencias del día",
+   "Lo que marque el mercado, cada jornada.",
+   "la-taberna-de-halma-las-palmas/tosta.webp"
+  ],
+  [
+   "Cocina de taberna",
+   "Guisos y platos de cuchara con oficio.",
+   "la-taberna-de-halma-las-palmas/guiso.webp"
+  ],
+  [
+   "Bodega breve",
+   "Vinos por botella y por copas para acompañar.",
+   ""
+  ]
+ ],
+ "zones": [
+  [
+   "Barra gastronómica",
+   "Comer en la barra, viendo la cocina."
+  ],
+  [
+   "Sala, terraza y reservado",
+   "Espacios para cada plan, en Joaquín Costa 25."
+  ]
+ ],
+ "hours": [
+  [
+   "Almuerzo",
+   "13:30 – 17:00"
+  ]
+ ],
+ "hours_note": "Horario parcial según guía local; horario completo pendiente de confirmar.",
+ "reserve": "WhatsApp 650 189 570 o Instagram @latabernadehalma.",
+ "theme": {
+  "bg": "#f7f3ec",
+  "surf": "#ffffff",
+  "ink": "#23272b",
+  "muted": "#6e747a",
+  "line": "#e0d9cc",
+  "acc": "#31556e",
+  "acc2": "#a9602f",
+  "hero": "#1d2b36",
+  "heroInk": "#f7f3ec"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Inter"
+ ]
+}

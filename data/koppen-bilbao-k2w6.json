@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "koppen-bilbao-k2w6",
+ "name": "Köppen",
+ "city": "Bilbao",
+ "cat": "Café de especialidad y creps",
+ "opened": "ago 2026",
+ "addr": "Barrenkale Barrena, 1, 48005 Bilbao",
+ "ig": "@koppenbilbao",
+ "tagline": "Café, creps y color para los días grises de Bilbao.",
+ "intro": "Cafetería abierta en agosto de 2026 en Barrenkale Barrena, en el Casco Viejo de Bilbao. Café de especialidad, creps dulces y salados, smoothies de colores y el Köppil, su bollo de mantequilla planchado que da una vuelta al clásico.",
+ "logo": "koppen-bilbao/logo.webp",
+ "logo_style": "",
+ "hero_img": "koppen-bilbao/hero.webp",
+ "stars": [
+  [
+   "Köppil",
+   "El bollo de mantequilla de siempre, planchado: crujiente por fuera, tierno por dentro.",
+   "koppen-bilbao/koppil.webp"
+  ],
+  [
+   "Creps dulces y salados",
+   "¿Dulce o salado? En Köppen no hace falta elegir.",
+   "koppen-bilbao/creps.webp"
+  ],
+  [
+   "Café de especialidad",
+   "Espresso bien tirado en vaso de la casa, para llevar o para quedarse.",
+   "koppen-bilbao/cafe.webp"
+  ],
+  [
+   "Smoothies y batidos",
+   "Color en vaso para los días grises de Bilbao, frente a su fachada del Casco Viejo.",
+   "koppen-bilbao/hero.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Para llevar",
+   "El Eramatekö Gosaria: café y bollo para empezar el día en marcha."
+  ],
+  [
+   "Para quedarse",
+   "Una mesa junto a la ventana, la monstera y un crep sin prisa."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a domingo",
+   "10:30 – 14:30 · 16:30 – 20:30"
+  ]
+ ],
+ "hours_note": "Horario según sus publicaciones; otra fuente indica un horario algo distinto, pendiente de confirmar.",
+ "reserve": "Escríbeles por Instagram @koppenbilbao.",
+ "theme": {
+  "bg": "#fffdf5",
+  "surf": "#ffffff",
+  "ink": "#1a1a1a",
+  "muted": "#6e6a5e",
+  "line": "#eee6cc",
+  "acc": "#d9a400",
+  "acc2": "#2a7f7f",
+  "hero": "#1a1a1a",
+  "heroInk": "#fff6d8"
+ },
+ "font": [
+  "Space Grotesk",
+  "Inter"
+ ]
+}

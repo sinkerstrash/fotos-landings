@@ -1,0 +1,79 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "vega11-santander-t5n6",
+ "name": "Vega 11",
+ "city": "Santander",
+ "cat": "Colmado, vermutería y coctelería",
+ "opened": "2026",
+ "addr": "C. Lope de Vega, 11, 39003 Santander",
+ "ig": "@vega11.colmado",
+ "tagline": "Banderillas, conservas y una copa en Lope de Vega.",
+ "intro": "Vega 11 es un pequeño colmado recién llegado a la calle Lope de Vega, bautizado con el mismo nombre de la vía. Banderillas, laterío, anchoas del Cantábrico, vermut propio y coctelería para el aperitivo sin prisa.",
+ "logo": "vega11-santander/logo.webp",
+ "logo_style": "",
+ "hero_img": "vega11-santander/hero.webp",
+ "stars": [
+  [
+   "Aperitivo Vega 11",
+   "Su forma de entender el aperitivo en un plato: banderillas, conservas y encurtidos.",
+   "vega11-santander/hero.webp"
+  ],
+  [
+   "La gilda",
+   "Pequeña, pero con mucho carácter: aceituna, piparra y anchoa.",
+   "vega11-santander/gilda.webp"
+  ],
+  [
+   "Pudín de cabracho",
+   "Pudín de cabracho casero, porque no todo son conservas.",
+   "vega11-santander/pudin.webp"
+  ],
+  [
+   "Gildas para todos",
+   "Clásicas, con boquerón, con nabo takuan o con queso.",
+   "vega11-santander/gildas.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para picar poco a poco con un vermut o un cóctel."
+  ],
+  [
+   "El colmado",
+   "Conservas y laterío bien elegido en pleno centro."
+  ]
+ ],
+ "hours": [
+  [
+   "Jueves",
+   "19:00 – 23:00"
+  ],
+  [
+   "Viernes y sábado",
+   "13:00 – 16:30 · 20:00 – 24:00"
+  ],
+  [
+   "Domingo",
+   "13:00 – 17:00"
+  ]
+ ],
+ "hours_note": "Horario publicado en su Instagram.",
+ "reserve": "Teléfono 686 74 06 86 e Instagram @vega11.colmado.",
+ "theme": {
+  "bg": "#f2f0e9",
+  "surf": "#ffffff",
+  "ink": "#141a33",
+  "muted": "#5d6378",
+  "line": "#d8d5c8",
+  "acc": "#1d2a6b",
+  "acc2": "#c9a227",
+  "hero": "#101736",
+  "heroInk": "#ece9db"
+ },
+ "font": [
+  "Libre Baskerville",
+  "Inter"
+ ]
+}

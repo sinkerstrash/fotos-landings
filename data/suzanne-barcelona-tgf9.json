@@ -1,0 +1,70 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "suzanne-barcelona-tgf9",
+ "name": "Suzanne",
+ "city": "Barcelona",
+ "cat": "Cantina de cocina francesa de abuela en Poblenou",
+ "opened": "mar 2026",
+ "addr": "Carrer de Bilbao, 98, local 3, 08005 Barcelona",
+ "ig": "@suzanne_barcelona",
+ "tagline": "Cocina francesa de la abuela y café de especialidad en Poblenou.",
+ "intro": "Suzanne abrió en marzo de 2026 en la calle de Bilbao de Poblenou: una cantina pequeña de cocina francesa de abuela, con menú que cambia cada semana y café de especialidad de Slow Mov, entre muebles vintage y vajilla de flores.",
+ "logo": "suzanne-barcelona/logo.webp",
+ "logo_style": "",
+ "hero_img": "suzanne-barcelona/hero.webp",
+ "stars": [
+  [
+   "Sopa de cebolla gratinada",
+   "Un clásico francés, con gougères al queso azul.",
+   "suzanne-barcelona/hero.webp"
+  ],
+  [
+   "Platos de la semana",
+   "Babaganoush, berenjena al miso y polenta frita: la carta se reinventa.",
+   "suzanne-barcelona/babaganoush.webp"
+  ],
+  [
+   "Bizcocho de chocolate y coco",
+   "Uno de los postres favoritos de la casa.",
+   "suzanne-barcelona/bizcocho.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La cantina",
+   "Comidas de lunes a viernes como en casa de la abuela."
+  ],
+  [
+   "El café",
+   "Café de especialidad y dulces caseros en Poblenou."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "8:00 – 17:00"
+  ],
+  [
+   "Sábado y domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "",
+ "reserve": "Contacto por Instagram @suzanne_barcelona.",
+ "theme": {
+  "bg": "#f6f3ea",
+  "surf": "#fffdf7",
+  "ink": "#2e2a22",
+  "muted": "#7d7462",
+  "line": "#e2dbc8",
+  "acc": "#67784a",
+  "acc2": "#b56a7a",
+  "hero": "#33392a",
+  "heroInk": "#f3eedd"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

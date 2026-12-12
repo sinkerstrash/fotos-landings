@@ -1,0 +1,92 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "portenya-cafe-castellon-8ylf",
+ "name": "Portenya Café",
+ "city": "Castellón de la Plana",
+ "cat": "Cafetería y brunch · sabores mediterráneos con alma porteña",
+ "opened": "may 2026",
+ "addr": "C. de la Trinitat, 32, 12002 Castellón de la Plana",
+ "ig": "@portenyacoffee",
+ "tagline": "Tu pausa en cualquier momento del día.",
+ "intro": "Cafetería abierta en mayo de 2026 en la calle Trinidad, en el centro de Castellón. Cafés y tés de especialidad, matcha, tostadas, bagels, alfajores y tartas, con brunch especial los sábados.",
+ "logo": "portenya-cafe-castellon/logo.webp",
+ "logo_style": "",
+ "hero_img": "portenya-cafe-castellon/hero.webp",
+ "stars": [
+  [
+   "El local",
+   "Un rincón tranquilo en Trinidad 32 para desayunar o merendar sin prisas.",
+   "portenya-cafe-castellon/hero.webp"
+  ],
+  [
+   "Café y bizcocho",
+   "Café de especialidad con bizcocho casero, el clásico de la casa.",
+   "portenya-cafe-castellon/cafe-bizcocho.webp"
+  ],
+  [
+   "Croissant relleno",
+   "Dulce y salado, recién hecho para el desayuno.",
+   "portenya-cafe-castellon/croissant.webp"
+  ],
+  [
+   "Alfajores de maicena",
+   "El guiño porteño: alfajores para acompañar el café.",
+   "portenya-cafe-castellon/alfajores.webp"
+  ],
+  [
+   "Capuchino",
+   "Espuma cremosa y café de especialidad.",
+   "portenya-cafe-castellon/capuchino.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El salón",
+   "Mesas junto a la ventana para tu pausa del día."
+  ],
+  [
+   "Brunch de sábado",
+   "Servicio especial de brunch los sábados."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes y jueves",
+   "8:30 – 13:30 · 16:30 – 20:30"
+  ],
+  [
+   "Miércoles",
+   "16:30 – 20:00"
+  ],
+  [
+   "Viernes",
+   "8:30 – 20:30"
+  ],
+  [
+   "Sábado",
+   "8:00 – 14:30"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorio de restaurantes, pendiente de confirmar. Martes pendiente de confirmar.",
+ "reserve": "Escríbenos por Instagram @portenyacoffee.",
+ "theme": {
+  "bg": "#faf3ea",
+  "surf": "#ffffff",
+  "ink": "#33241a",
+  "muted": "#7d6552",
+  "line": "#e8d8c4",
+  "acc": "#8a5a2b",
+  "acc2": "#c08552",
+  "hero": "#3d281a",
+  "heroInk": "#faf3ea"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

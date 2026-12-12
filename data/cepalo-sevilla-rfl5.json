@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "cepalo-sevilla-rfl5",
+ "name": "Cépalo",
+ "city": "Sevilla",
+ "cat": "Tienda de vinos y floristería",
+ "opened": "nov 2026",
+ "addr": "Calle San Luis 85, Sevilla",
+ "ig": "",
+ "tagline": "Cepa + pétalo: vinos y flores en San Luis.",
+ "intro": "Tienda de vinos y floristería en la calle San Luis, esquina con Relator, abierta en noviembre de 2026 en un antiguo taller de costura. Yedra Vargas, florista, y Amalia del Pino, enóloga, unen vino y flor en un mismo espacio.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "cepalo-sevilla/hero.webp",
+ "stars": [
+  [
+   "Más de 50 vinos",
+   "Referencias tranquilas, generosas y ecológicas, con protagonismo andaluz.",
+   "cepalo-sevilla/vinos.webp"
+  ],
+  [
+   "Flores silvestres",
+   "Ramos personalizados según el vino que elijas.",
+   "cepalo-sevilla/hero.webp"
+  ],
+  [
+   "Talleres y catas",
+   "Talleres de flores y vinos y catas maridadas en grupos reducidos.",
+   ""
+  ],
+  [
+   "Descorche",
+   "Puedes descorchar tu botella en la tienda.",
+   "cepalo-sevilla/fachada.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La tienda",
+   "Vinos, vermut y flores en San Luis 85."
+  ],
+  [
+   "Talleres",
+   "Catas y talleres con reserva, en grupos reducidos."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a jueves",
+   "Mañana y tarde"
+  ],
+  [
+   "Viernes y sábado",
+   "Horario continuo"
+  ]
+ ],
+ "hours_note": "Horario según ficha de prensa local; horas exactas pendientes de confirmar.",
+ "reserve": "WhatsApp 678 821 824.",
+ "theme": {
+  "bg": "#faf5ee",
+  "surf": "#ffffff",
+  "ink": "#33241f",
+  "muted": "#7d675c",
+  "line": "#e8d9c8",
+  "acc": "#7c2d3e",
+  "acc2": "#5f7355",
+  "hero": "#33241f",
+  "heroInk": "#faf5ee"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

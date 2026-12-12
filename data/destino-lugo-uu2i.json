@@ -1,0 +1,80 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "destino-lugo-uu2i",
+ "name": "Destino",
+ "city": "Lugo",
+ "cat": "Restaurante y cafetería",
+ "opened": "2026",
+ "addr": "Ronda das Fontiñas, 97, bajo, 27002 Lugo",
+ "ig": "",
+ "tagline": "Cocina honesta y trato cercano, como en casa.",
+ "intro": "Restaurante y cafetería abierto en 2026 en la Ronda das Fontiñas de Lugo, de la mano de Laura Dinu y Lorenzo Drumbrava, con Antonio Carballude en los fogones. Menú del día entre semana, tapas, pinchos y comedor acogedor.",
+ "stars": [
+  [
+   "Menú del día",
+   "Menú de lunes a viernes y menú especial el fin de semana."
+  ],
+  [
+   "Tapas y pinchos",
+   "Para picar algo rico a cualquier hora."
+  ],
+  [
+   "El comedor",
+   "Un espacio tranquilo para comer en familia o con amigos."
+  ]
+ ],
+ "zones": [
+  [
+   "La cafetería",
+   "Cafés, tapas y pinchos durante todo el día."
+  ],
+  [
+   "El comedor",
+   "Cocina de producto, honesta y sin pretensiones."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "10:00 – 00:30"
+  ],
+  [
+   "Martes y miércoles",
+   "09:00 – 00:00"
+  ],
+  [
+   "Jueves",
+   "09:00 – 01:30"
+  ],
+  [
+   "Viernes",
+   "09:00 – 02:00"
+  ],
+  [
+   "Sábado",
+   "10:00 – 02:00"
+  ],
+  [
+   "Domingo",
+   "09:00 – 01:00"
+  ]
+ ],
+ "hours_note": "Horario según directorio de restaurantes; conviene confirmarlo por teléfono.",
+ "reserve": "Reserva por WhatsApp al 642 78 75 03.",
+ "theme": {
+  "bg": "#f6f1e8",
+  "surf": "#ffffff",
+  "ink": "#2c2118",
+  "muted": "#77644f",
+  "line": "#e6d9c6",
+  "acc": "#9a4a1f",
+  "acc2": "#5d7350",
+  "hero": "#33241a",
+  "heroInk": "#f7ecdc"
+ },
+ "font": [
+  "Lora",
+  "Inter"
+ ]
+}

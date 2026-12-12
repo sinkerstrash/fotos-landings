@@ -1,0 +1,82 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "dogla-barcelona-o5ys",
+ "name": "Dogla Rum and Snack Bar",
+ "city": "Barcelona",
+ "cat": "Rum bar caribeño en Sant Antoni",
+ "opened": "feb 2026",
+ "addr": "Carrer de Vilamarí, 2, tienda 2, 08015 Barcelona",
+ "ig": "@doglarumbar",
+ "tagline": "Cocina rebelde, alma caribeña. Ron, snacks y buena vibra.",
+ "intro": "Dogla abrió en febrero de 2026 en Sant Antoni: un tiny bar de ron y cocina caribeña del chef Kaedi George-Newman, de Trinidad y Tobago. Cócteles de ron, bocados con alma caribeña y noches de jueves a lunes.",
+ "logo": "dogla-barcelona/logo.webp",
+ "logo_style": "",
+ "hero_img": "dogla-barcelona/hero.webp",
+ "stars": [
+  [
+   "Trini Rum Punch",
+   "El ponche de ron de Trinidad, la copa insignia de la casa.",
+   "dogla-barcelona/hero.webp"
+  ],
+  [
+   "Ostras aliñadas",
+   "Con tom kha khai caribeño: cremosas y vibrantes.",
+   "dogla-barcelona/ostras.webp"
+  ],
+  [
+   "Sorrel",
+   "El toque caribeño de flor de Jamaica para aguantar el calor.",
+   "dogla-barcelona/sorrel.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Ron, daiquiris y negronis caribeños en una barra diminuta."
+  ],
+  [
+   "El snack",
+   "Ceviches, tortilla jerk, escovitch y el Trini Cubano para acompañar."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "19:00 – 01:00"
+  ],
+  [
+   "Martes y miércoles",
+   "Cerrado"
+  ],
+  [
+   "Jueves",
+   "19:00 – 01:00"
+  ],
+  [
+   "Viernes y sábado",
+   "19:00 – 03:00"
+  ],
+  [
+   "Domingo",
+   "19:00 – 01:00"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar en el local.",
+ "reserve": "Contacto por WhatsApp 635 97 20 98 o por Instagram @doglarumbar. Reservas también en TheFork.",
+ "theme": {
+  "bg": "#fff4e8",
+  "surf": "#ffffff",
+  "ink": "#241408",
+  "muted": "#8a6544",
+  "line": "#f0dcc4",
+  "acc": "#d95d08",
+  "acc2": "#7a2e1d",
+  "hero": "#1d0f04",
+  "heroInk": "#ffe9d2"
+ },
+ "font": [
+  "Sora",
+  "Inter"
+ ]
+}

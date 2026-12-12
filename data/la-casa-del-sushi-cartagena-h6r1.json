@@ -1,0 +1,64 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-casa-del-sushi-cartagena-h6r1",
+ "name": "La Casa del Sushi",
+ "city": "Cartagena",
+ "cat": "Buffet y carta asiática",
+ "opened": "may 2026",
+ "addr": "Calle San Agustín, 6, 30201 Cartagena",
+ "ig": "",
+ "tagline": "Sushi, cocina china y especialidades japonesas, en buffet y a la carta.",
+ "intro": "Abierto en mayo de 2026 en el antiguo local de The Fitzgerald, junto a la plaza del Rey: un restaurante híbrido que combina buffet y servicio a la carta para adaptarse a todo tipo de comensales.",
+ "stars": [
+  [
+   "Sushi",
+   "Amplia variedad de sushi y especialidades de inspiración japonesa."
+  ],
+  [
+   "Cocina china",
+   "Clásicos como el pollo al limón, en buffet y a la carta."
+  ],
+  [
+   "Buffet y carta",
+   "Dos formas de comer en el mismo local, según el apetito."
+  ]
+ ],
+ "zones": [
+  [
+   "El salón",
+   "En plena calle San Agustín, en el casco histórico."
+  ],
+  [
+   "Buffet o carta",
+   "Tú eliges cómo quieres comer hoy."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "12:30 – 16:30 · 20:30 – 23:30"
+  ],
+  [
+   "Sábado y domingo",
+   "12:30 – 16:30 · 20:15 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar.",
+ "reserve": "Consulta por teléfono 641 11 47 78.",
+ "theme": {
+  "bg": "#f7f2ea",
+  "surf": "#fffdf8",
+  "ink": "#2e2420",
+  "muted": "#7d6a5f",
+  "line": "#e6d9c8",
+  "acc": "#b03a2e",
+  "acc2": "#2f5d50",
+  "hero": "#241a16",
+  "heroInk": "#f7f2ea"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Inter"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "paruva-donostia-p7v2",
+ "name": "Paruva",
+ "city": "Donostia",
+ "cat": "Bar y café",
+ "opened": "jun 2026",
+ "addr": "Zabaleta Kalea, 17, 20002 Donostia",
+ "ig": "",
+ "tagline": "Bar y café en Gros, con jueves de Tosta-pote.",
+ "intro": "Bar y café abierto en junio de 2026 en la calle Zabaleta, en el barrio de Gros de Donostia. Un local de barrio para el café de la mañana y el poteo de la tarde, con su jueves de Tosta-pote como cita semanal.",
+ "stars": [
+  [
+   "Jueves de Tosta-pote",
+   "La cita de la semana en Gros: tosta y pote para ir abriendo boca al fin de semana."
+  ],
+  [
+   "Café de barrio",
+   "El café de cada día, en la calle Zabaleta, sin salir de Gros."
+  ],
+  [
+   "Poteo tranquilo",
+   "Un bar de barrio para el pote de después del trabajo o del paseo por la Zurriola."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Café por la mañana y pote por la tarde, a pie de calle en Gros."
+  ],
+  [
+   "La mesa",
+   "Para sentarse sin prisa en un bar de barrio de los de siempre."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario pendiente de confirmar: los directorios no coinciden.",
+ "reserve": "Llama al 747 458 597.",
+ "theme": {
+  "bg": "#f5f2ea",
+  "surf": "#ffffff",
+  "ink": "#2c2c24",
+  "muted": "#73705f",
+  "line": "#e0dcc8",
+  "acc": "#6b7c4f",
+  "acc2": "#b07d3c",
+  "hero": "#33391f",
+  "heroInk": "#f0efdf"
+ },
+ "font": [
+  "Sora",
+  "Inter"
+ ]
+}

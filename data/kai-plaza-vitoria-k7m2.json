@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "kai-plaza-vitoria-k7m2",
+ "name": "Kai Plaza",
+ "city": "Vitoria-Gasteiz",
+ "cat": "Bar-restaurante de pintxos y brasas",
+ "opened": "2 abr 2026",
+ "addr": "Plaza de España, 8A, 01001 Vitoria-Gasteiz",
+ "ig": "@kaiplazavitoria",
+ "tagline": "Pintxos, brasas y arroces en plena Plaza de España.",
+ "intro": "Bar-restaurante abierto el 2 de abril de 2026 en la Plaza de España de Vitoria-Gasteiz. Pintxos, platos de brasa y arroces para compartir, con una carta que viaja del morro frito al ceviche de corvina.",
+ "logo": "kai-plaza-vitoria/logo.webp",
+ "logo_style": "",
+ "hero_img": "kai-plaza-vitoria/hero.webp",
+ "stars": [
+  [
+   "Arroces para compartir",
+   "Su seña de identidad: arroces de los que se juzgan en la mesa, cucharada a cucharada.",
+   "kai-plaza-vitoria/hero.webp"
+  ],
+  [
+   "Burger KAI",
+   "Pan brioche tostado y carne de res, la hamburguesa de la casa.",
+   "kai-plaza-vitoria/burger-kai.webp"
+  ],
+  [
+   "Bacalao caribeño",
+   "Un viaje al Caribe sin salir de Vitoria, en plato hondo y con su salsa.",
+   "kai-plaza-vitoria/bacalao.webp"
+  ],
+  [
+   "Morros fritos",
+   "El clásico de barra, crujiente y para acompañar con una caña bien tirada.",
+   "kai-plaza-vitoria/morros.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Pintxos y clásicos de barra en la Plaza de España, para el vermut o la caña de después."
+  ],
+  [
+   "La mesa",
+   "Arroces, brasas y platos para compartir con calma en el comedor."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "8:00 – 23:59"
+  ],
+  [
+   "Sábado y domingo",
+   "10:00 – 23:00"
+  ]
+ ],
+ "hours_note": "Horario según directorio; pendiente de confirmar con el local.",
+ "reserve": "Reserva por teléfono 945 893 629 o por Instagram @kaiplazavitoria.",
+ "theme": {
+  "bg": "#f7f3ec",
+  "surf": "#ffffff",
+  "ink": "#1c1a17",
+  "muted": "#6f6257",
+  "line": "#e5d9c8",
+  "acc": "#8a5a2b",
+  "acc2": "#b3202c",
+  "hero": "#171310",
+  "heroInk": "#f5ecdd"
+ },
+ "font": [
+  "Marcellus",
+  "Jost"
+ ]
+}

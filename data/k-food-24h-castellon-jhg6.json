@@ -1,0 +1,64 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "k-food-24h-castellon-jhg6",
+ "name": "K-Food 24h",
+ "city": "Castellón de la Plana",
+ "cat": "Tienda de productos coreanos · ramen 24 horas",
+ "opened": "28 sep 2026",
+ "addr": "C. de la Trinitat, 8, Castellón de la Plana",
+ "ig": "",
+ "tagline": "La primera tienda coreana de Castellón, con ramen las 24 horas.",
+ "intro": "Tienda de productos coreanos abierta el 28 de septiembre de 2026 en la calle Trinidad. Tienda de 11:00 a 21:00 y zona de autoservicio de ramen, bebidas y snacks abierta las 24 horas, con decoración coreana.",
+ "stars": [
+  [
+   "Ramen 24 horas",
+   "Zona de autoservicio para prepararte tu ramen a cualquier hora."
+  ],
+  [
+   "Productos coreanos",
+   "Snacks, bebidas y productos importados de Corea."
+  ],
+  [
+   "La tienda",
+   "Primera tienda de productos coreanos de Castellón."
+  ]
+ ],
+ "zones": [
+  [
+   "Autoservicio 24h",
+   "Ramen, bebidas y snacks, día y noche."
+  ],
+  [
+   "La tienda",
+   "Productos coreanos en la calle Trinidad."
+  ]
+ ],
+ "hours": [
+  [
+   "Tienda",
+   "11:00 – 21:00"
+  ],
+  [
+   "Zona autoservicio",
+   "24 horas"
+  ]
+ ],
+ "hours_note": "Horario publicado en prensa local; días de apertura de la tienda pendientes de confirmar.",
+ "reserve": "Escríbenos por WhatsApp al 643 74 77 21.",
+ "theme": {
+  "bg": "#fdf5f0",
+  "surf": "#ffffff",
+  "ink": "#241a1a",
+  "muted": "#7a5f5a",
+  "line": "#eed9d2",
+  "acc": "#c1272d",
+  "acc2": "#1f3a5f",
+  "hero": "#1a1a22",
+  "heroInk": "#fdf5f0"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "lava-madrid-jkd5",
+ "name": "Lava",
+ "city": "Madrid",
+ "cat": "Taberna contemporánea",
+ "opened": "jun 2026",
+ "addr": "Calle de los Mancebos, 6, 28005 Madrid",
+ "ig": "@lavamadrid",
+ "tagline": "Comida, vinos y terraza en La Latina.",
+ "intro": "Taberna contemporánea de Alice Reydet en La Latina, abierta en junio de 2026. Comida para compartir, vinos y terraza, sin reserva y por orden de llegada.",
+ "logo": "lava-madrid/logo.webp",
+ "logo_style": "",
+ "hero_img": "lava-madrid/hero.webp",
+ "stars": [
+  [
+   "La terraza",
+   "Terraza en La Latina para alargar la tarde entre vinos.",
+   "lava-madrid/hero.webp"
+  ],
+  [
+   "Gilda de sardina marinada",
+   "Uno de sus bocados fotografiados en Instagram.",
+   "lava-madrid/gilda.webp"
+  ],
+  [
+   "Cookie y vaso de leche",
+   "El final dulce de la casa, sin más.",
+   "lava-madrid/cookie.webp"
+  ],
+  [
+   "La mesa",
+   "Comida y vinos para compartir.",
+   "lava-madrid/mesa.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Al aire libre, en plena Latina."
+  ],
+  [
+   "La barra",
+   "Para llegar, pedir y quedarse."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "desde las 18:30 hasta tarde"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram; cierre exacto pendiente de confirmar.",
+ "reserve": "Sin reserva: por orden de llegada. Instagram @lavamadrid.",
+ "theme": {
+  "bg": "#faf6ef",
+  "surf": "#ffffff",
+  "ink": "#33131c",
+  "muted": "#7d5a63",
+  "line": "#ecd9d5",
+  "acc": "#7a1f2b",
+  "acc2": "#d96c7b",
+  "hero": "#3d0f1e",
+  "heroInk": "#fbeef0"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

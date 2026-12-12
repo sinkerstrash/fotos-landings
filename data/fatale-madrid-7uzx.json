@@ -1,0 +1,68 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "fatale-madrid-7uzx",
+ "name": "Fatale",
+ "city": "Madrid",
+ "cat": "Korean bar",
+ "opened": "otoño 2026",
+ "addr": "Calle Ruda, 2, 28005 Madrid",
+ "ig": "@fatale.madrid",
+ "tagline": "Korean bar nocturno en el Rastro.",
+ "intro": "Bar coreano de Lis Ra, hermana pequeña de Na Num, abierto en otoño de 2026 junto a Cascorro. Solo noches: fermentos, salsas, encurtidos y cócteles con guiños a otras cocinas.",
+ "logo": "fatale-madrid/logo.webp",
+ "logo_style": "",
+ "hero_img": "fatale-madrid/hero.webp",
+ "stars": [
+  [
+   "La barra",
+   "Cócteles de autor en barra coreana.",
+   "fatale-madrid/hero.webp"
+  ],
+  [
+   "Fermentos y encurtidos",
+   "Cocina coreana de salsas y fermentos."
+  ],
+  [
+   "Platos para compartir",
+   "Boniato frito con tikka masala, mapo tofu con huevo al vapor, ñoquis de arroz con cheddar y bacon."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Solo noches, en la calle Ruda."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a jueves",
+   "20:30 – 23:30"
+  ],
+  [
+   "Viernes y sábado",
+   "20:30 – 00:00"
+  ],
+  [
+   "Domingo y lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "Reservas vía TheFork o Instagram @fatale.madrid.",
+ "theme": {
+  "bg": "#101014",
+  "surf": "#1b1b22",
+  "ink": "#f4f1ea",
+  "muted": "#a9a49a",
+  "line": "#33333d",
+  "acc": "#e0483c",
+  "acc2": "#d9a441",
+  "hero": "#08080b",
+  "heroInk": "#f4f1ea"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

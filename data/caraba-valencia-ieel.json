@@ -1,0 +1,68 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "caraba-valencia-ieel",
+ "name": "Caraba",
+ "city": "Valencia",
+ "cat": "Café-bar de barrio · café, vinos y platos para compartir",
+ "opened": "oct 2026",
+ "addr": "C/ del Túria, 56, 46008 Valencia",
+ "ig": "",
+ "tagline": "El nuevo punto de encuentro de Extramurs.",
+ "intro": "Café-bar de barrio abierto en octubre de 2026 en la calle Túria, en Extramurs. Café de especialidad FOC, tostadas, bowls y brioches con guiños de Oriente Medio, cervezas artesanas, vinos valencianos y platos para compartir, en un salón con vajilla de anticuario.",
+ "stars": [
+  [
+   "Feta börek",
+   "Con salsa georgiana, uno de los platos de la casa."
+  ],
+  [
+   "Pimiento brûlée",
+   "La versión picantona del clásico."
+  ],
+  [
+   "Café FOC",
+   "Café de especialidad tostado en Valencia, con tostadas y brioches."
+  ],
+  [
+   "Tardes de vino y vermut",
+   "Vinos de Celler de Roure, cervezas Zetas y limonadas caseras."
+  ]
+ ],
+ "zones": [
+  [
+   "El salón",
+   "Diez mesas junto a las ventanas, como en el salón de casa."
+  ],
+  [
+   "Familias",
+   "Rincón infantil y juegos de mesa."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a sábado",
+   "9:00 – 14:00 · 17:00 – 23:00"
+  ],
+  [
+   "Lunes y domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario publicado en prensa gastronómica local.",
+ "reserve": "Llámanos o escríbenos al 685 57 82 48.",
+ "theme": {
+  "bg": "#faf1e6",
+  "surf": "#ffffff",
+  "ink": "#33231a",
+  "muted": "#7d6050",
+  "line": "#ead9c6",
+  "acc": "#9c4a26",
+  "acc2": "#7a8450",
+  "hero": "#402a1c",
+  "heroInk": "#faf1e6"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "fika-by-lima-ourense-0wxi",
+ "name": "Fika by Lima",
+ "city": "Ourense",
+ "cat": "Café de especialidad y brunch",
+ "opened": "ago 2026",
+ "addr": "Rúa Manuel Murguía, 11, 32005 Ourense",
+ "ig": "@fika.bylima",
+ "tagline": "Specialty coffee & xente: desayunos y brunch sin prisa.",
+ "intro": "Cafetería de especialidad abierta en agosto de 2026 en la rúa Manuel Murguía de Ourense, de los mismos dueños que Lima Café. Espresso, filtro y cold brew de tostadores como Hola y Dak, matcha, tostadas y banana bread, en un espacio compartido con quedadas para correr y pilates con brunch. Admite perros.",
+ "logo": "fika-by-lima-ourense/logo.webp",
+ "logo_style": "",
+ "hero_img": "fika-by-lima-ourense/hero.webp",
+ "stars": [
+  [
+   "La terraza",
+   "El patio de ladrillo para el café de la mañana.",
+   "fika-by-lima-ourense/hero.webp"
+  ],
+  [
+   "Tostadas",
+   "Tostadas de brunch con producto de temporada.",
+   "fika-by-lima-ourense/tostadas.webp"
+  ],
+  [
+   "Bowl de yogur",
+   "Yogur con fruta, frutos secos y crema de cacahuete.",
+   "fika-by-lima-ourense/bowl-de-yogur.webp"
+  ],
+  [
+   "Cookies caseras",
+   "Bollería horneada en el propio local.",
+   "fika-by-lima-ourense/cookies-caseras.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Mesas al aire libre en el patio."
+  ],
+  [
+   "El espacio compartido",
+   "Quedadas para correr y pilates con brunch."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a viernes",
+   "08:30 – 15:00"
+  ],
+  [
+   "Sábado y domingo",
+   "09:30 – 14:30"
+  ],
+  [
+   "Lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorio de cafeterías de especialidad.",
+ "reserve": "Información por WhatsApp al 600 68 80 37 o por Instagram @fika.bylima.",
+ "theme": {
+  "bg": "#f7f2ea",
+  "surf": "#ffffff",
+  "ink": "#33261c",
+  "muted": "#7c6855",
+  "line": "#e7dbc8",
+  "acc": "#8a4b2a",
+  "acc2": "#c98f3d",
+  "hero": "#3a2a1e",
+  "heroInk": "#f8eedd"
+ },
+ "font": [
+  "Lora",
+  "Inter"
+ ]
+}

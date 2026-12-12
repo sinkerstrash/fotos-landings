@@ -1,0 +1,78 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "soul-bar-girona-rtsg",
+ "name": "Soul Bar",
+ "city": "Girona",
+ "cat": "Café-bar lounge con música en directo",
+ "opened": "feb 2026",
+ "addr": "Carrer de les Hortes, 24, 17001 Girona",
+ "ig": "@soul.of.girona",
+ "tagline": "Café de día, copas y música de noche. Girona con mucho soul.",
+ "intro": "Soul Bar abrió en febrero de 2026 en la antigua Fonda Coll, en pleno centro de Girona. De día es cafetería y bar de barrio; de noche, lounge con cócteles, sliders, DJ, jams y poesía en directo.",
+ "logo": "soul-bar-girona/logo.webp",
+ "logo_style": "",
+ "hero_img": "soul-bar-girona/hero.webp",
+ "stars": [
+  [
+   "Cócteles de autor",
+   "Copas clásicas y de la casa, del Dry Martini a los combinados de la noche de Girona.",
+   "soul-bar-girona/copas.webp"
+  ],
+  [
+   "Música en directo",
+   "Jams de world music, DJ en vinilo, blues y Soul Poetry Jam cada semana.",
+   "soul-bar-girona/directo.webp"
+  ],
+  [
+   "El Dry Martini",
+   "Un clásico con historia, servido como mandan los cánones.",
+   "soul-bar-girona/martini.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El café",
+   "Café y cocina sencilla para empezar el día en el centro de Girona."
+  ],
+  [
+   "El lounge",
+   "Barra, copas y escenario pequeño para la noche: música, poesía y buen rollo."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "13:00 – 00:00"
+  ],
+  [
+   "Martes a viernes",
+   "9:00 – 00:00"
+  ],
+  [
+   "Sábado",
+   "10:00 – 00:00"
+  ],
+  [
+   "Domingo",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Horario orientativo: las fuentes publicadas no coinciden del todo; pendiente de confirmar en el local.",
+ "reserve": "Reserva y contacto por WhatsApp 620 68 26 82 o por Instagram @soul.of.girona.",
+ "theme": {
+  "bg": "#16130f",
+  "surf": "#221d16",
+  "ink": "#f5ead6",
+  "muted": "#c9b896",
+  "line": "#3a3226",
+  "acc": "#e8b400",
+  "acc2": "#d63a2a",
+  "hero": "#0d0b09",
+  "heroInk": "#f7ead9"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

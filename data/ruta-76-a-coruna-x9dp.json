@@ -1,0 +1,67 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "ruta-76-a-coruna-x9dp",
+ "name": "Ruta 76",
+ "city": "A Coruña",
+ "cat": "Bagel bar estilo diner americano",
+ "opened": "jul 2026",
+ "addr": "Av. Rubine 20, A Coruña",
+ "ig": "@ruta76_riazor",
+ "tagline": "Bagel bar a dos pasos de Riazor.",
+ "intro": "Primer bagel bar de A Coruña, abierto el 1 de julio de 2026 frente a Riazor con inspiración de diner americano. Bagels, hot dogs, burgers y shakes, también para llevar a la playa.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "Bagel New York",
+   "Pollo a la plancha, curry y mango."
+  ],
+  [
+   "Lady Lux",
+   "Queso crema, salmón, rúcula, tomate y alcaparras."
+  ],
+  [
+   "Hot dogs y burgers",
+   "Clásicos americanos frente a Riazor."
+  ],
+  [
+   "Shakes",
+   "Batidos para cerrar el plan."
+  ]
+ ],
+ "zones": [
+  [
+   "Interior diner",
+   "Ambiente americano años 70/80 en Rubine."
+  ],
+  [
+   "Take away y terraza",
+   "Para llevar al paseo o a la playa."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "10:00 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario según prensa y directorio; en verano, viernes y sábado hasta las 02:00.",
+ "reserve": "Instagram @ruta76_riazor.",
+ "theme": {
+  "bg": "#fdf6ec",
+  "surf": "#ffffff",
+  "ink": "#2b1d16",
+  "muted": "#7d6248",
+  "line": "#ecdcc2",
+  "acc": "#b3372c",
+  "acc2": "#1f5c6e",
+  "hero": "#2b1d16",
+  "heroInk": "#fdf6ec"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ]
+}

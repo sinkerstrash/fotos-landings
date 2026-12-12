@@ -1,0 +1,82 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "bar-dijous-barcelona-g619",
+ "name": "Bar Dijous",
+ "city": "Barcelona",
+ "cat": "Bar cooperativo de cocina catalana",
+ "opened": "18 feb 2026",
+ "addr": "Carrer del Consell de Cent, 93, 08015 Barcelona",
+ "ig": "@bardijous",
+ "tagline": "Esmorzars de forquilla, dinars i sopars. Cada día sabe a jueves.",
+ "intro": "Bar Dijous abrió el 18 de febrero de 2026 en la Nova Esquerra de l'Eixample. Un proyecto cooperativo de cocina catalana tradicional y casolana: esmorzars de forquilla, comidas y cenas, y una terraza que ya es del barrio.",
+ "logo": "bar-dijous-barcelona/logo.webp",
+ "logo_style": "",
+ "hero_img": "bar-dijous-barcelona/hero.webp",
+ "stars": [
+  [
+   "Escabetx de bonítol",
+   "Uno de los platos de temporada de su carta catalana.",
+   "bar-dijous-barcelona/escabetx.webp"
+  ],
+  [
+   "Magret d'ànec",
+   "Magret de pato con escaluñas, de los que roban el protagonismo a la mesa.",
+   "bar-dijous-barcelona/magret.webp"
+  ],
+  [
+   "Xuixo a la brasa",
+   "Xuixo de crema a la brasa con helado de vainilla para cerrar.",
+   "bar-dijous-barcelona/xuixo.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Vermut y platos de siempre en Consell de Cent."
+  ],
+  [
+   "El bar",
+   "Esmorzars de forquilla y cocina de fonda, de martes a domingo."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes",
+   "Cerrado"
+  ],
+  [
+   "Martes",
+   "9:30 – 17:00"
+  ],
+  [
+   "Miércoles a viernes",
+   "9:30 – 00:00"
+  ],
+  [
+   "Sábado",
+   "11:00 – 00:00"
+  ],
+  [
+   "Domingo",
+   "9:30 – 23:00"
+  ]
+ ],
+ "hours_note": "Horario según la ficha municipal; pendiente de confirmar.",
+ "reserve": "Reserva por WhatsApp 633 07 10 20, por Instagram @bardijous o en CoverManager.",
+ "theme": {
+  "bg": "#fdf6ec",
+  "surf": "#ffffff",
+  "ink": "#2e1c0e",
+  "muted": "#8a6a4d",
+  "line": "#ecdcc4",
+  "acc": "#d96f12",
+  "acc2": "#b5541c",
+  "hero": "#3a2110",
+  "heroInk": "#fdf0dd"
+ },
+ "font": [
+  "Bitter",
+  "Inter"
+ ]
+}

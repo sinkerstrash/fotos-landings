@@ -1,0 +1,61 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "terralfar-cafe-solana-de-cabanas-bwle",
+ "name": "Terralfar Café",
+ "city": "Solana de Cabañas",
+ "cat": "Café cerámico",
+ "opened": "dic 2026",
+ "addr": "Solana de Cabañas (Cáceres)",
+ "ig": "@terralfarcafe",
+ "tagline": "Donde la cerámica y el café se encuentran.",
+ "intro": "Café cerámico en Solana de Cabañas, abierto el 4 de diciembre de 2026. Gastronomía y cerámica en un mismo espacio: desayunos con tostadas servidos en piezas de barro.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "terralfar-cafe-solana-de-cabanas/hero.webp",
+ "stars": [
+  [
+   "Desayunos",
+   "Tostadas para empezar el día en el pueblo.",
+   "terralfar-cafe-solana-de-cabanas/hero.webp"
+  ],
+  [
+   "Cerámica",
+   "Piezas de barro hechas para brindar y para usar.",
+   "terralfar-cafe-solana-de-cabanas/ceramica.webp"
+  ],
+  [
+   "Café con calma",
+   "Un espacio nuevo para encontrarse en Solana de Cabañas.",
+   ""
+  ]
+ ],
+ "zones": [
+  [
+   "Café",
+   "Desayunos y café en un entorno tranquilo."
+  ],
+  [
+   "Cerámica",
+   "El barro como parte de la experiencia."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario pendiente de confirmar en su Instagram.",
+ "reserve": "Instagram @terralfarcafe.",
+ "theme": {
+  "bg": "#f6efe6",
+  "surf": "#fffaf2",
+  "ink": "#3d2c20",
+  "muted": "#7d6a58",
+  "line": "#e3d3bd",
+  "acc": "#a9602f",
+  "acc2": "#5f7355",
+  "hero": "#3d2c20",
+  "heroInk": "#f6efe6"
+ },
+ "font": [
+  "Cormorant Garamond",
+  "Inter"
+ ]
+}

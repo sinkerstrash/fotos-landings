@@ -1,0 +1,77 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "ingobernable-ciudad-real-foo7",
+ "name": "Ingobernable",
+ "city": "Ciudad Real",
+ "cat": "Brunch y cocina casera de producto local",
+ "opened": "primavera 2026",
+ "addr": "C. Estación Vía Crucis, 5, 13003 Ciudad Real",
+ "ig": "@brunch.ingobernable",
+ "tagline": "Good brunch & much more, con cocina casera y producto local.",
+ "intro": "Espacio de brunch abierto en primavera de 2026 en el centro de Ciudad Real, dirigido en cocina por Elena Viso. Cocina casera con proveedores locales, talleres y eventos privados, lejos de la moda del café de especialidad.",
+ "logo": "ingobernable-ciudad-real/logo.webp",
+ "logo_style": "",
+ "hero_img": "ingobernable-ciudad-real/hero.webp",
+ "stars": [
+  [
+   "Bikini de carrilleras",
+   "Uno de los intocables de la casa."
+  ],
+  [
+   "Bowl de brunch",
+   "Fruta, granola y cuchara, para empezar sin prisas.",
+   "ingobernable-ciudad-real/bowl.webp"
+  ],
+  [
+   "Talleres",
+   "Talleres y cenas especiales en el propio local.",
+   "ingobernable-ciudad-real/talleres.webp"
+  ],
+  [
+   "Eventos privados",
+   "Celebraciones en un espacio céntrico y acogedor."
+  ]
+ ],
+ "zones": [
+  [
+   "El brunch",
+   "Desayunos y brunch con cocina non-stop."
+  ],
+  [
+   "Talleres y eventos",
+   "Cenas para grupos reducidos y talleres."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes, jueves y viernes",
+   "9:30 – 18:30"
+  ],
+  [
+   "Sábado y domingo",
+   "10:30 – 18:30"
+  ],
+  [
+   "Martes y miércoles",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario otoño-invierno publicado en su Instagram.",
+ "reserve": "Reserva por teléfono 603 91 78 98 o por Instagram @brunch.ingobernable.",
+ "theme": {
+  "bg": "#faf7f0",
+  "surf": "#ffffff",
+  "ink": "#1e2a22",
+  "muted": "#5f6f63",
+  "line": "#e3e0d2",
+  "acc": "#1f5c46",
+  "acc2": "#c98a2d",
+  "hero": "#12241b",
+  "heroInk": "#eef3e6"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

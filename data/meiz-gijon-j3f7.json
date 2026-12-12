@@ -1,0 +1,79 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "meiz-gijon-j3f7",
+ "name": "Meiz",
+ "city": "Gijón",
+ "cat": "Taquería de maíz asturiano nixtamalizado",
+ "opened": "20 nov 2026",
+ "addr": "C. Santa Elena, 5, 33201 Gijón",
+ "ig": "@meiz.dorado",
+ "tagline": "La oda al maíz de Diego Fernández. Sin reservas.",
+ "intro": "Meiz abrió el 20 de noviembre de 2026 en el centro de Gijón. Diego Fernández, de Regueiro, reivindica el maíz asturiano con nixtamalización ancestral: nueve elaboraciones saladas, dos dulces, kombuchas y coctelería propia, sin reservas y por orden de llegada.",
+ "logo": "meiz-gijon/logo.webp",
+ "logo_style": "",
+ "hero_img": "meiz-gijon/hero.webp",
+ "stars": [
+  [
+   "Maíz con ternera",
+   "Ternera melosa confitada en manteca con aromáticos, tortilla crujiente y vinagreta de mostaza.",
+   "meiz-gijon/hero.webp"
+  ],
+  [
+   "Maíz frito",
+   "Como las clásicas quesadillas, con la tortilla de maíz nixtamalizado como protagonista.",
+   "meiz-gijon/maiz-frito.webp"
+  ],
+  [
+   "Maíz tostado con lechazo",
+   "Lechazo adobado y asado lentamente en hoja de plátano.",
+   "meiz-gijon/lechazo.webp"
+  ],
+  [
+   "Diablito",
+   "Mezcal macerado, salsa de tamarindo y sirope.",
+   "meiz-gijon/diablito.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Mesa central",
+   "Un espacio casi clandestino articulado en torno a una mesa compartida."
+  ],
+  [
+   "Sin reservas",
+   "Aforo para 40 personas, por orden de llegada."
+  ]
+ ],
+ "hours": [
+  [
+   "Jueves",
+   "20:30 – 23:00"
+  ],
+  [
+   "Viernes a lunes",
+   "13:30 – 16:00 · 20:30 – 23:00"
+  ],
+  [
+   "Martes y miércoles",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario publicado en sus historias de Instagram.",
+ "reserve": "Sin reservas. Instagram @meiz.dorado.",
+ "theme": {
+  "bg": "#f6efe3",
+  "surf": "#ffffff",
+  "ink": "#241a10",
+  "muted": "#75634d",
+  "line": "#e6d9c3",
+  "acc": "#c46a1b",
+  "acc2": "#8c5a1d",
+  "hero": "#171008",
+  "heroInk": "#f3e5cb"
+ },
+ "font": [
+  "Bebas Neue",
+  "Inter"
+ ]
+}

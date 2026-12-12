@@ -1,0 +1,72 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "hair-beauty-alhama-de-granada-qne5",
+ "name": "Hair & Beauty",
+ "city": "Alhama de Granada",
+ "cat": "Peluquería y estética unisex",
+ "opened": "19 sep 2026",
+ "addr": "C/ Blas Infante, 2 – bajo, Alhama de Granada",
+ "ig": "",
+ "tagline": "Peluquería y estética unisex en el corazón de Alhama.",
+ "intro": "Centro de peluquería y estética unisex de María José Ortiz, inaugurado el 19 de septiembre de 2026 en Alhama de Granada. Cortes, color, alisados, maquillaje y un espacio pensado para cuidarte de la cabeza a los pies.",
+ "stars": [
+  [
+   "Cortes y color",
+   "Cortes, mechas y colorimetría para renovar tu imagen."
+  ],
+  [
+   "Alisados e hidratación",
+   "Tratamientos de alisado e hidratación para un pelo sano y brillante."
+  ],
+  [
+   "Maquillaje profesional",
+   "Maquillaje para novias y madrinas, también a domicilio."
+  ],
+  [
+   "Estética",
+   "Depilación de cejas y cuidados de belleza en un mismo centro."
+  ]
+ ],
+ "zones": [
+  [
+   "Zona de maquillaje",
+   "Un rincón dedicado al maquillaje profesional."
+  ],
+  [
+   "Lavacabezas y tocadores",
+   "Puestos cómodos para peluquería y estética."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a viernes",
+   "10:00 – 14:00 · 16:00 – 20:00"
+  ],
+  [
+   "Sábado",
+   "9:00 – 14:00"
+  ],
+  [
+   "Domingo y lunes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "",
+ "reserve": "Pide cita por teléfono en el 671 859 402.",
+ "theme": {
+  "bg": "#fdf6f2",
+  "surf": "#ffffff",
+  "ink": "#33231f",
+  "muted": "#8a6f66",
+  "line": "#eedfd6",
+  "acc": "#b5654d",
+  "acc2": "#d9a441",
+  "hero": "#3a231c",
+  "heroInk": "#fbeee6"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

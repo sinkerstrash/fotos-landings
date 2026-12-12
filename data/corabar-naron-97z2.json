@@ -1,0 +1,66 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "corabar-naron-97z2",
+ "name": "Corabar",
+ "city": "Narón",
+ "cat": "Bar saludable y sin gluten",
+ "opened": "19 jun 2026",
+ "addr": "Estrada de Castela, 407, Narón",
+ "ig": "@corabarnaron",
+ "tagline": "Dulce y salado, 90% sin gluten, con cócteles de autor.",
+ "intro": "Bar abierto el 19 de junio de 2026 en la carretera de Castilla de Narón, impulsado por Wendy Escobar. Carta saludable con un 90% de opciones sin gluten: empanadas venezolanas, waffles, batidos, brunch sin gluten y cócteles de autor, en ambiente familiar.",
+ "logo": "corabar-naron/logo.webp",
+ "logo_style": "",
+ "hero_img": "corabar-naron/hero.webp",
+ "stars": [
+  [
+   "El local",
+   "Rincón acogedor con su neón en la carretera de Castilla.",
+   "corabar-naron/hero.webp"
+  ],
+  [
+   "Waffles",
+   "Waffles sin gluten, dulce y salado.",
+   "corabar-naron/waffles.webp"
+  ],
+  [
+   "Batidos",
+   "Batidos y cafés especiales con sello Cora.",
+   "corabar-naron/batidos.webp"
+  ],
+  [
+   "Cócteles",
+   "Combinados de autor, como su Sol de Fuego.",
+   "corabar-naron/cocteles.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Cócteles y tapa del día para los vecinos."
+  ],
+  [
+   "Las mesas",
+   "Brunch sin gluten los fines de semana."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Abre las tardes y los fines de semana desde la mañana, según su Instagram; horario exacto pendiente de confirmar.",
+ "reserve": "Información por Instagram @corabarnaron.",
+ "theme": {
+  "bg": "#fdf4ec",
+  "surf": "#ffffff",
+  "ink": "#3d2018",
+  "muted": "#8a6558",
+  "line": "#f2ddcd",
+  "acc": "#b03030",
+  "acc2": "#d98a4a",
+  "hero": "#571e1e",
+  "heroInk": "#fdeee2"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

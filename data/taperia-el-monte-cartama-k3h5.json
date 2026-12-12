@@ -1,0 +1,72 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "taperia-el-monte-cartama-k3h5",
+ "name": "Tapería El Monte",
+ "city": "Cártama",
+ "cat": "Tapería",
+ "opened": "26 feb 2026",
+ "addr": "Calle Viento, 23, 29570 Cártama",
+ "ig": "",
+ "tagline": "Donde el Monte sabe a tapa.",
+ "intro": "Tapería inaugurada el 26 de febrero de 2026 en Cártama. Tapas, raciones y cerveza bien tirada en un local de barrio con mucho ambiente, de jueves a domingo.",
+ "stars": [
+  [
+   "Tapas",
+   "Ensaladilla y tapas de la casa para compartir."
+  ],
+  [
+   "Raciones",
+   "Para picar en barra o en mesa."
+  ],
+  [
+   "Cerveza de grifo",
+   "Bien tirada, como manda la tradición."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "El corazón de la tapería."
+  ],
+  [
+   "El salón",
+   "Mesas para tapear sin prisa."
+  ]
+ ],
+ "hours": [
+  [
+   "Jueves",
+   "20:00 – 00:00"
+  ],
+  [
+   "Viernes y sábado",
+   "12:00 – 17:00 · 20:00 – 00:00"
+  ],
+  [
+   "Domingo",
+   "12:00 – 17:00"
+  ],
+  [
+   "Lunes a miércoles",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorio; confirmar por teléfono.",
+ "reserve": "Reservas y contacto: 616 570 087.",
+ "theme": {
+  "bg": "#f8f1e7",
+  "surf": "#ffffff",
+  "ink": "#33241a",
+  "muted": "#8a715c",
+  "line": "#e8d9c4",
+  "acc": "#9c4a1f",
+  "acc2": "#5c7a3a",
+  "hero": "#2e1d12",
+  "heroInk": "#f6e8d4"
+ },
+ "font": [
+  "Bitter",
+  "Inter"
+ ]
+}

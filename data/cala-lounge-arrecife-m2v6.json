@@ -1,0 +1,60 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "cala-lounge-arrecife-m2v6",
+ "name": "Cala Lounge",
+ "city": "Arrecife, Lanzarote",
+ "cat": "Restaurante y bar mediterráneo",
+ "opened": "16 oct 2026",
+ "addr": "Plaza de las Palmas, 5, 35500 Arrecife",
+ "ig": "",
+ "tagline": "La terraza de la plaza de las Palmas, frente a San Ginés.",
+ "intro": "Abrió su primera noche el 16 de octubre de 2026: restaurante y bar mediterráneo con terraza bajo los árboles de la plaza, guirnaldas de luces, sombrillas blancas y música en directo, del desayuno a los cócteles.",
+ "stars": [
+  [
+   "Desayunos y tostas",
+   "Para empezar el día en la plaza."
+  ],
+  [
+   "Tapas para compartir",
+   "Cocina mediterránea sin rodeos, y platos a la plancha."
+  ],
+  [
+   "Cócteles y vinos",
+   "La noche, entre guirnaldas y música en directo."
+  ]
+ ],
+ "zones": [
+  [
+   "La terraza",
+   "Bajo los árboles, asomada al Atlántico."
+  ],
+  [
+   "El interior",
+   "Un ventanal a la plaza para no perderte nada."
+  ]
+ ],
+ "hours": [
+  [
+   "Consulta",
+   "Horario pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "No se localizó horario exacto confirmado; un directorio publica franjas poco fiables. Confirmar antes de publicar.",
+ "reserve": "Reservas por teléfono 631 11 58 34.",
+ "theme": {
+  "bg": "#eef4f2",
+  "surf": "#ffffff",
+  "ink": "#1d2f2c",
+  "muted": "#5f7770",
+  "line": "#d3e2dc",
+  "acc": "#177e70",
+  "acc2": "#d9a441",
+  "hero": "#12241f",
+  "heroInk": "#eef4f2"
+ },
+ "font": [
+  "Manrope",
+  "Inter"
+ ]
+}

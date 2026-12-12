@@ -1,0 +1,60 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "la-petit-delice-castellon-fzj2",
+ "name": "La Petit Delice",
+ "city": "Castellón de la Plana",
+ "cat": "Cafetería, panadería y pastelería",
+ "opened": "sep 2026",
+ "addr": "Calle Herrero, 16, 12002 Castellón de la Plana",
+ "ig": "",
+ "tagline": "Café, pan y dulces desde la mañana hasta la noche.",
+ "intro": "Cafetería-panadería-pastelería abierta en septiembre de 2026 en la calle Herrero de Castellón. Desayunos, café, pan y dulces en horario amplio, de 7:00 a 22:00 todos los días.",
+ "stars": [
+  [
+   "Desayunos",
+   "Café y croissant para empezar el día desde las 7:00."
+  ],
+  [
+   "Panadería",
+   "Pan y bollería para llevar o tomar en el local."
+  ],
+  [
+   "Pastelería",
+   "Dulces para la merienda, hasta las 22:00."
+  ]
+ ],
+ "zones": [
+  [
+   "El local",
+   "En la calle Herrero, en el centro de Castellón."
+  ],
+  [
+   "Todo el día",
+   "Abierto de lunes a domingo en horario continuo."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a domingo",
+   "7:00 – 22:00"
+  ]
+ ],
+ "hours_note": "Horario publicado en prensa local y directorio.",
+ "reserve": "Llámanos al 964 84 12 99.",
+ "theme": {
+  "bg": "#fdf4f2",
+  "surf": "#ffffff",
+  "ink": "#3a2320",
+  "muted": "#8a6a62",
+  "line": "#f0dcd4",
+  "acc": "#b0526b",
+  "acc2": "#d9a441",
+  "hero": "#4a2432",
+  "heroInk": "#fdf4f2"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

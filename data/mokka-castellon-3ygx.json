@@ -1,0 +1,80 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "mokka-castellon-3ygx",
+ "name": "Mokka",
+ "city": "Castellón de la Plana",
+ "cat": "Cafetería de especialidad y brunch · pet friendly",
+ "opened": "ene 2026",
+ "addr": "Carrer Riu Volga, 7, 12005 Castellón de la Plana",
+ "ig": "@mokka.coffee_",
+ "tagline": "Real coffee, real food.",
+ "intro": "Cafetería de especialidad y brunch abierta en enero de 2026 en el barrio de Sensal. Flat white, matcha, tostadas, focaccias, tartas caseras y smoothies naturales, en un ambiente tranquilo y pet friendly, con terraza amplia y zona de juegos.",
+ "logo": "mokka-castellon/logo.webp",
+ "logo_style": "",
+ "hero_img": "mokka-castellon/hero.webp",
+ "stars": [
+  [
+   "Tostada de salmón",
+   "Salmón ahumado, queso crema y eneldo sobre pan de masa madre.",
+   "mokka-castellon/hero.webp"
+  ],
+  [
+   "Focaccias",
+   "Ingredientes frescos y seleccionados, recién horneadas.",
+   "mokka-castellon/focaccias.webp"
+  ],
+  [
+   "Tarta de queso casera",
+   "Todas sus tartas son caseras.",
+   "mokka-castellon/tarta-queso.webp"
+  ],
+  [
+   "Brownie casero",
+   "Intenso sabor a chocolate, para acompañar el café.",
+   "mokka-castellon/brownie.webp"
+  ],
+  [
+   "Pet friendly",
+   "En Mokka hay sitio para todos, también para tu perro.",
+   "mokka-castellon/local.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El salón",
+   "Un espacio tranquilo para desayunar, trabajar o merendar."
+  ],
+  [
+   "La terraza",
+   "Terraza amplia en el barrio de Sensal."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "8:00 – 20:30"
+  ],
+  [
+   "Sábado y domingo",
+   "9:00 – 20:30"
+  ]
+ ],
+ "hours_note": "Horario según su perfil de Instagram.",
+ "reserve": "Escríbenos por WhatsApp al 612 22 66 55 o por Instagram @mokka.coffee_.",
+ "theme": {
+  "bg": "#f5f2ee",
+  "surf": "#ffffff",
+  "ink": "#2a2422",
+  "muted": "#6f645c",
+  "line": "#e2dacf",
+  "acc": "#6f4a2f",
+  "acc2": "#a98a68",
+  "hero": "#2e2a28",
+  "heroInk": "#f5f2ee"
+ },
+ "font": [
+  "Montserrat",
+  "Inter"
+ ]
+}

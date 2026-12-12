@@ -1,0 +1,78 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "el-clavao-madrid-levy",
+ "name": "El Clavao",
+ "city": "Madrid",
+ "cat": "Barrio, comedor y barra · cocina casera",
+ "opened": "jul 2026",
+ "addr": "C/ del Parque Eugenia de Montijo, 30, 28047 Madrid (Carabanchel)",
+ "ig": "@elclavao.madrid",
+ "tagline": "Cocina casera desde cero, en pleno Carabanchel.",
+ "intro": "Abierto en la segunda quincena de julio de 2026 por José Martínez y Mercedes Grande, que tomaron un bar de barrio a punto de cerrar por jubilación. Carta corta según mercado: tartar de corvina con ajoblanco, puerro asado con carbonara y torreznos y croquetas caseras.",
+ "logo": "el-clavao-madrid/logo.webp",
+ "logo_style": "",
+ "hero_img": "el-clavao-madrid/hero.webp",
+ "stars": [
+  [
+   "Puerro asado",
+   "Con carbonara y torreznos, citado por la Guía Repsol.",
+   "el-clavao-madrid/puerro.webp"
+  ],
+  [
+   "Croquetas caseras",
+   "Hechas en su propia cocina, como todo lo demás.",
+   "el-clavao-madrid/croquetas.webp"
+  ],
+  [
+   "La fachada",
+   "Barrio, comedor y barra en Eugenia de Montijo 30.",
+   "el-clavao-madrid/hero.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "El comedor",
+   "Almuerzos de miércoles a domingo."
+  ],
+  [
+   "La barra",
+   "Tapeo de barrio, de jueves a sábado también en cena."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles",
+   "13:30 – 16:30"
+  ],
+  [
+   "Jueves a sábado",
+   "13:30 – 16:00 · 20:30 – 23:00"
+  ],
+  [
+   "Domingo",
+   "13:00 – 16:30"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario de ficha de directorio y bio de Instagram.",
+ "reserve": "Reserva por teléfono 624 29 66 72 o por Instagram @elclavao.madrid.",
+ "theme": {
+  "bg": "#faf0e6",
+  "surf": "#ffffff",
+  "ink": "#33150f",
+  "muted": "#8a6a5f",
+  "line": "#eed9c8",
+  "acc": "#7a1f1f",
+  "acc2": "#c9a227",
+  "hero": "#4a0f0f",
+  "heroInk": "#faf0e6"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

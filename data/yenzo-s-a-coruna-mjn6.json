@@ -1,0 +1,62 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "yenzo-s-a-coruna-mjn6",
+ "name": "Yenzo's Bar & Lounge",
+ "city": "A Coruña",
+ "cat": "Bar lounge de tapas y copas",
+ "opened": "6 nov 2026",
+ "addr": "Rúa Federico Tapia, 55, A Coruña",
+ "ig": "@yenzosbar",
+ "tagline": "Tapas, raciones y cocina siempre abierta, del desayuno a la primera copa.",
+ "intro": "Bar lounge abierto el 6 de noviembre de 2026 en Federico Tapia, junto a la plaza de Vigo, de la mano de una hostelera con 30 años de oficio. Tapas, raciones, burgers y cócteles, con cocina siempre abierta.",
+ "logo": "yenzo-s-a-coruna/logo.webp",
+ "logo_style": "",
+ "stars": [
+  [
+   "Raxo de cerdo",
+   "Dados de cerdo doraditos con patatas, sabor tradicional con un toque especial."
+  ],
+  [
+   "Tabla de embutidos",
+   "Embutidos de Salamanca para picar en compañía."
+  ],
+  [
+   "Cócteles",
+   "Mojitos y cócteles de la casa, como su Yenzo's Sunset."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Tapas y raciones a cualquier hora."
+  ],
+  [
+   "El lounge",
+   "Copas y buen ambiente hasta tarde."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "08:00 – 02:00"
+  ]
+ ],
+ "hours_note": "Horario publicado en su Instagram: cocina siempre abierta.",
+ "reserve": "Reserva por WhatsApp al 673 10 20 96 o por Instagram @yenzosbar.",
+ "theme": {
+  "bg": "#f7f5ec",
+  "surf": "#ffffff",
+  "ink": "#1e2b1c",
+  "muted": "#5f6d58",
+  "line": "#dde3cf",
+  "acc": "#2e6b34",
+  "acc2": "#c9a227",
+  "hero": "#12240f",
+  "heroInk": "#f3ecd2"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

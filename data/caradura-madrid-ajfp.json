@@ -1,0 +1,75 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "caradura-madrid-ajfp",
+ "name": "Caradura Bistro",
+ "city": "Madrid",
+ "cat": "Bistró contemporáneo",
+ "opened": "may 2026",
+ "addr": "Calle de Hartzenbusch, 9, 28010 Madrid",
+ "ig": "@caradura.madrid",
+ "tagline": "Not so fine dining en Chamberí.",
+ "intro": "Bistró de Tomás Prodel y Ralph Rebeyrol en Chamberí, abierto en mayo de 2026. Clásicos reinterpretados sin rigidez: brunch de día, cenas de noche y mucho carácter.",
+ "logo": "caradura-madrid/logo.webp",
+ "logo_style": "",
+ "hero_img": "caradura-madrid/hero.webp",
+ "stars": [
+  [
+   "Zanahorias",
+   "Dos horas de preparación para tres minutos en desaparecer.",
+   "caradura-madrid/zanahorias.webp"
+  ],
+  [
+   "Puerros",
+   "Nadie espera nada de unos puerros, hasta que prueba los suyos.",
+   "caradura-madrid/puerros.webp"
+  ],
+  [
+   "El Matrimonio",
+   "Carne a cuchillo con jamón y queso, inseparables.",
+   "caradura-madrid/matrimonio.webp"
+  ],
+  [
+   "Pancakes del brunch",
+   "Brunch con pancakes, bacon y mantequilla.",
+   "caradura-madrid/pancakes.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "Cara A: brunch",
+   "De día, sándwiches, brioches y pancakes."
+  ],
+  [
+   "Cara B: cena",
+   "De noche, clásicos y vinos."
+  ]
+ ],
+ "hours": [
+  [
+   "Jueves a domingo",
+   "11:30 – 15:30"
+  ],
+  [
+   "Miércoles a domingo",
+   "20:00 – 00:00"
+  ]
+ ],
+ "hours_note": "Horario según su Instagram.",
+ "reserve": "WhatsApp 609 70 26 73 o Instagram @caradura.madrid.",
+ "theme": {
+  "bg": "#f7f2e9",
+  "surf": "#ffffff",
+  "ink": "#241a12",
+  "muted": "#7d6a58",
+  "line": "#e6d9c6",
+  "acc": "#9a3418",
+  "acc2": "#2e5c4a",
+  "hero": "#1f150e",
+  "heroInk": "#f7ecdc"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

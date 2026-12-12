@@ -1,0 +1,56 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "laser-illiberis-atarfe-v1n0",
+ "name": "Láser Illiberis",
+ "city": "Atarfe",
+ "cat": "Centro de estética",
+ "opened": "3 ago 2026",
+ "addr": "Calle Peonia, 9, Atarfe",
+ "ig": "@laser_illiberis",
+ "tagline": "Depilación láser y estética avanzada en Atarfe.",
+ "intro": "Centro de estética abierto el 3 de agosto de 2026 en Atarfe. Depilación láser de diodo y tratamientos faciales y corporales, con cita y consulta por WhatsApp.",
+ "stars": [
+  [
+   "Depilación láser de diodo",
+   "La especialidad del centro, para una piel suave todo el año."
+  ],
+  [
+   "Tratamientos faciales",
+   "Cuidado facial profesional en cabina."
+  ],
+  [
+   "Tratamientos corporales",
+   "Tratamientos corporales a medida."
+  ]
+ ],
+ "zones": [
+  [
+   "El centro",
+   "En la calle Peonia de Atarfe."
+  ]
+ ],
+ "hours": [
+  [
+   "Horario",
+   "Pendiente de confirmar"
+  ]
+ ],
+ "hours_note": "Pide cita por WhatsApp.",
+ "reserve": "Cita por WhatsApp: 624 645 640 o Instagram @laser_illiberis.",
+ "theme": {
+  "bg": "#101418",
+  "surf": "#1a2129",
+  "ink": "#eef2f5",
+  "muted": "#9fb0bd",
+  "line": "#2c3844",
+  "acc": "#7fd069",
+  "acc2": "#c0c8d0",
+  "hero": "#0b0f13",
+  "heroInk": "#e8f0e6"
+ },
+ "font": [
+  "Space Grotesk",
+  "Inter"
+ ]
+}

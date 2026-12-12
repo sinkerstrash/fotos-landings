@@ -1,0 +1,64 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "bbq-korean-cartagena-z5n7",
+ "name": "BBQ Korean",
+ "city": "Cartagena",
+ "cat": "Barbacoa coreana y buffet asiático",
+ "opened": "abr 2026",
+ "addr": "Calle Carlos III, 73, 30203 Cartagena",
+ "ig": "",
+ "tagline": "Tu propia parrilla coreana, en el centro de tu mesa.",
+ "intro": "Llegada en abril de 2026 a la calle Carlos III: cada mesa incorpora su parrilla para asar carnes marinadas al punto de cada uno, con buffet y carta asiática de sushi, arroces y tallarines.",
+ "stars": [
+  [
+   "Parrilla en mesa",
+   "Carnes marinadas que se asan en tu propia mesa, a tu punto."
+  ],
+  [
+   "Sushi y buffet",
+   "Sushi, rollitos thai y de primavera, edamame y ensalada wakame."
+  ],
+  [
+   "Arroces y tallarines",
+   "Clásicos asiáticos para acompañar la barbacoa."
+  ]
+ ],
+ "zones": [
+  [
+   "Las mesas-parrilla",
+   "El ritual coreano de compartir fuego y mesa."
+  ],
+  [
+   "El buffet",
+   "Para probar un poco de todo antes de la parrilla."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes y martes",
+   "12:30 – 16:30"
+  ],
+  [
+   "Miércoles a domingo",
+   "12:30 – 16:30 · 19:00 – 23:30"
+  ]
+ ],
+ "hours_note": "Horario según directorio.",
+ "reserve": "Consulta por teléfono 868 05 74 38.",
+ "theme": {
+  "bg": "#191919",
+  "surf": "#242424",
+  "ink": "#f2ede4",
+  "muted": "#b8ad9c",
+  "line": "#3d3a34",
+  "acc": "#d8432f",
+  "acc2": "#e8a33d",
+  "hero": "#101010",
+  "heroInk": "#f2ede4"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

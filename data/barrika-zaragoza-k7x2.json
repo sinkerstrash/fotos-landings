@@ -1,0 +1,83 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "barrika-zaragoza-k7x2",
+ "name": "Barrika",
+ "city": "Zaragoza",
+ "cat": "Bar de vinos y platillos",
+ "opened": "2 may 2026",
+ "addr": "C. del Heroísmo, 52, 50002 Zaragoza",
+ "ig": "@barrikazgz",
+ "tagline": "El hermano pequeño de Lokal, dedicado al vino.",
+ "intro": "Barrika abrió el 2 de mayo de 2026 en la calle del Heroísmo, junto a Lokal. Barra siempre sin reservas, vinos que cuentan historias y platillos para compartir: cecina, trucha en escabeche o panceta ibérica con queso curado de Biota.",
+ "logo": "barrika-zaragoza/logo.webp",
+ "logo_style": "",
+ "hero_img": "barrika-zaragoza/hero.webp",
+ "stars": [
+  [
+   "Vino y platillos",
+   "Blancos, rosados y tintos de Rioja y de pequeños productores, con platillos para compartir.",
+   "barrika-zaragoza/hero.webp"
+  ],
+  [
+   "Trucha del Grado",
+   "En escabeche de zanahoria, uno de sus platillos de temporada.",
+   "barrika-zaragoza/trucha.webp"
+  ],
+  [
+   "Panceta ibérica",
+   "Panceta adobada de cerdo ibérico de bellota con queso curado de Biota.",
+   "barrika-zaragoza/panceta.webp"
+  ],
+  [
+   "Cecina Angus",
+   "Cecina Angus cruzada con Wagyu de Casalba, servida en la calle del Heroísmo.",
+   "barrika-zaragoza/cecina.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Barra siempre sin reservas, para una copa y un platillo."
+  ],
+  [
+   "Heroísmo",
+   "En pleno Casco Antiguo, a un paso de Lokal."
+  ]
+ ],
+ "hours": [
+  [
+   "Miércoles a viernes",
+   "19:00 – 23:00"
+  ],
+  [
+   "Sábado",
+   "13:00 – 16:00 · 19:00 – 23:00"
+  ],
+  [
+   "Domingo",
+   "13:00 – 16:00"
+  ],
+  [
+   "Lunes y martes",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorios; conviene confirmarlo en su Instagram.",
+ "reserve": "Sin reservas en barra. Teléfono 614 31 16 07 e Instagram @barrikazgz.",
+ "theme": {
+  "bg": "#faf6ef",
+  "surf": "#ffffff",
+  "ink": "#33120f",
+  "muted": "#7a5a52",
+  "line": "#e8d8cc",
+  "acc": "#8c1d2f",
+  "acc2": "#c9a227",
+  "hero": "#2b0d10",
+  "heroInk": "#f7ead9"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}

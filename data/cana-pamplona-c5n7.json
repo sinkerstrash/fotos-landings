@@ -1,0 +1,65 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "cana-pamplona-c5n7",
+ "name": "Caña",
+ "city": "Pamplona",
+ "cat": "Bar de cocina tradicional reinventada",
+ "opened": "22 oct 2026",
+ "addr": "C/ Comedias, 12, Casco Viejo, Pamplona",
+ "ig": "@cana.pamplona",
+ "tagline": "Menos rodeos y más caña: cocina de siempre, a su manera.",
+ "intro": "Bar abierto el 22 de octubre de 2026 en la calle Comedias, en el Casco Viejo de Pamplona, de la mano de Ignacio Mozaz y Rosa Láinez. Cocina tradicional reinventada con producto local, vinos de pequeñas producciones y un mural de libros que preside el local.",
+ "logo": "cana-pamplona/logo.webp",
+ "logo_style": "",
+ "hero_img": "cana-pamplona/hero.webp",
+ "stars": [
+  [
+   "Patatas bravas",
+   "Sabores que conoces de sobra, hechos a su manera: así entienden las bravas en Caña.",
+   "cana-pamplona/bravas.webp"
+  ],
+  [
+   "Ensalada con gracia",
+   "¿Quién dijo que una ensalada tenía que ser aburrida? Producto local y mucho color.",
+   "cana-pamplona/ensalada.webp"
+  ],
+  [
+   "El artista y la obra",
+   "Detrás de cada plato hay unas manos que lo cuidan al detalle, de la cocina a la mesa.",
+   "cana-pamplona/cocina.webp"
+  ],
+  [
+   "Vinos de pequeña producción",
+   "Referencias de pequeños productores para acompañar la cocina sin rodeos."
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Para la caña y el pintxo en pleno Casco Viejo, entre libros."
+  ],
+  [
+   "La mesa",
+   "Cocina tradicional reinventada para sentarse sin prisa."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario pendiente de confirmar con el local.",
+ "reserve": "Reserva por teléfono 608 705 107 o por Instagram @cana.pamplona.",
+ "theme": {
+  "bg": "#fff7f0",
+  "surf": "#ffffff",
+  "ink": "#33190a",
+  "muted": "#8a6a52",
+  "line": "#f0ddc9",
+  "acc": "#e85d04",
+  "acc2": "#c1121f",
+  "hero": "#7a2e0e",
+  "heroInk": "#fff3e6"
+ },
+ "font": [
+  "Archivo Black",
+  "Inter"
+ ]
+}

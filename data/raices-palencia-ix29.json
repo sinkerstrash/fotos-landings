@@ -1,0 +1,63 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "raices-palencia-ix29",
+ "name": "Raíces — Restaurante de Origen",
+ "city": "Palencia",
+ "cat": "Restaurante de cocina tradicional",
+ "opened": "29 oct 2026",
+ "addr": "C/ Valentín Calderón, 6, 34001 Palencia",
+ "ig": "@raices_palencia_rte_de_origen",
+ "tagline": "Hecho con el corazón, para los amantes de la cocina tradicional, esa que no se olvida.",
+ "intro": "Restaurante inaugurado el 29 de octubre de 2026 en la calle Valentín Calderón de Palencia. Cocina tradicional de menú del día y de fin de semana, con postre casero y menús para grupos y celebraciones.",
+ "logo": "raices-palencia/logo.webp",
+ "logo_style": "",
+ "hero_img": "raices-palencia/hero.webp",
+ "stars": [
+  [
+   "Cocina tradicional",
+   "Platos de cuchara y de siempre, como el cocido completo del menú del día.",
+   "raices-palencia/hero.webp"
+  ],
+  [
+   "Menú del día",
+   "19,90 € por persona con postre casero, Ribera de la casa, agua y pan (noviembre de 2026)."
+  ],
+  [
+   "Menú de fin de semana",
+   "24,90 € por persona: garbanzos con pulpo y langostinos, merluza rellena, solomillo ibérico…"
+  ],
+  [
+   "Grupos y celebraciones",
+   "Menús para comidas y cenas de empresa y celebraciones."
+  ]
+ ],
+ "zones": [
+  [
+   "El comedor",
+   "Para el menú del día y las comidas en familia."
+  ],
+  [
+   "Grupos",
+   "Cenas de empresa y celebraciones con menú cerrado."
+  ]
+ ],
+ "hours": [],
+ "hours_note": "Horario no publicado en las fuentes consultadas; confirmar antes de enviar.",
+ "reserve": "Reserva por teléfono 605 971 773 o por Instagram @raices_palencia_rte_de_origen.",
+ "theme": {
+  "bg": "#f5efe4",
+  "surf": "#fffdf7",
+  "ink": "#241a12",
+  "muted": "#77644f",
+  "line": "#e3d5bd",
+  "acc": "#6b4a2a",
+  "acc2": "#a67c3d",
+  "hero": "#1c130c",
+  "heroInk": "#f3e7d3"
+ },
+ "font": [
+  "Playfair Display",
+  "Inter"
+ ]
+}

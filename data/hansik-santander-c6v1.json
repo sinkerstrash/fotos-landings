@@ -1,0 +1,64 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "hansik-santander-c6v1",
+ "name": "Hansik BBQ & Sushi",
+ "city": "Santander",
+ "cat": "Barbacoa coreana y sushi",
+ "opened": "oct 2026",
+ "addr": "C. Rualasal, 1, 39001 Santander",
+ "ig": "",
+ "tagline": "Buffet de barbacoa coreana y cocina japonesa en Rualasal.",
+ "intro": "Hansik se instaló en 2026 en Rualasal, 1, con una propuesta que combina buffet de barbacoa coreana y cocina japonesa: sushi, sashimi, carnes para la parrilla y platos calientes, en pleno centro de Santander.",
+ "stars": [
+  [
+   "Barbacoa coreana",
+   "Carnes para hacer a la parrilla en la mesa, al estilo coreano."
+  ],
+  [
+   "Sushi y sashimi",
+   "Piezas de sushi y cortes de pescado del sashimi."
+  ],
+  [
+   "Para compartir",
+   "Un formato pensado para probar varias cosas en grupo."
+  ]
+ ],
+ "zones": [
+  [
+   "La sala",
+   "En Rualasal, a un paso de la plaza Porticada."
+  ],
+  [
+   "La parrilla",
+   "Barbacoa coreana en cada mesa."
+  ]
+ ],
+ "hours": [
+  [
+   "Lunes a domingo",
+   "12:30 – 16:00 · 20:00 – 23:30"
+  ],
+  [
+   "Viernes y sábado noche",
+   "20:00 – 24:00"
+  ]
+ ],
+ "hours_note": "Horario según su ficha de Google.",
+ "reserve": "Teléfono 942 26 98 71.",
+ "theme": {
+  "bg": "#f8f2ec",
+  "surf": "#ffffff",
+  "ink": "#2b1a14",
+  "muted": "#77604f",
+  "line": "#e9dccf",
+  "acc": "#a63d2a",
+  "acc2": "#d9a441",
+  "hero": "#33150e",
+  "heroInk": "#f6e7d8"
+ },
+ "font": [
+  "Archivo",
+  "Inter"
+ ]
+}

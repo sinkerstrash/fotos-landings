@@ -1,0 +1,79 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "tasca-malasana-castellon-l491",
+ "name": "Tasca Malasaña",
+ "city": "Castellón de la Plana",
+ "cat": "Tasca · tapas, marisco e ibéricos",
+ "opened": "ene 2026",
+ "addr": "Carrer del Bisbe Climent, 4, 12001 Castellón de la Plana",
+ "ig": "@jorge_malasana",
+ "tagline": "Tapas de barra frente a la plaza Santa Clara.",
+ "intro": "Tasca abierta a principios de enero de 2026 frente a la plaza Santa Clara, en el centro de Castellón. Zamburiñas, ortiguillas, croquetas de bogavante, ibéricos y quesos, con interior acogedor y terraza.",
+ "logo": "tasca-malasana-castellon/logo.webp",
+ "logo_style": "",
+ "hero_img": "tasca-malasana-castellon/hero.webp",
+ "stars": [
+  [
+   "Foie, la reina del Malasaña",
+   "Foie a la plancha, uno de los platos que más se piden.",
+   "tasca-malasana-castellon/hero.webp"
+  ],
+  [
+   "Ortiguillas",
+   "Producto del mar, directo a la barra.",
+   "tasca-malasana-castellon/ortiguillas.webp"
+  ],
+  [
+   "Bravas Malasaña",
+   "Su tapa de la Ruta de Tapas Sabores Castellón.",
+   "tasca-malasana-castellon/bravas.webp"
+  ],
+  [
+   "Ibéricos",
+   "Embutido y quesos para picar con una copa.",
+   "tasca-malasana-castellon/embutido.webp"
+  ]
+ ],
+ "zones": [
+  [
+   "La barra",
+   "Tapas y marisco en pleno centro, frente a Santa Clara."
+  ],
+  [
+   "La terraza",
+   "Para el aperitivo al aire libre."
+  ]
+ ],
+ "hours": [
+  [
+   "Martes a jueves",
+   "12:00 – 16:00 · 20:00 – 23:30"
+  ],
+  [
+   "Viernes y sábado",
+   "12:00 – 16:00 · 20:00 – 00:00"
+  ],
+  [
+   "Lunes y domingo",
+   "Cerrado"
+  ]
+ ],
+ "hours_note": "Horario según directorio de restaurantes, pendiente de confirmar.",
+ "reserve": "Reserva por teléfono o WhatsApp: 619 50 39 49.",
+ "theme": {
+  "bg": "#f7f4ef",
+  "surf": "#ffffff",
+  "ink": "#1c1c1c",
+  "muted": "#6b6259",
+  "line": "#e3ddd2",
+  "acc": "#a31621",
+  "acc2": "#c9a227",
+  "hero": "#161616",
+  "heroInk": "#f7f4ef"
+ },
+ "font": [
+  "Oswald",
+  "Inter"
+ ]
+}

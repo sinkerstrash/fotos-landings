@@ -1,0 +1,67 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/sinkerstrash/fotos-landings@<COMMIT>/",
+ "sent": "2026-12-12T00:00:00+01:00",
+ "slug": "indian-aroma-badajoz-mfhb",
+ "name": "Indian Aroma",
+ "city": "Badajoz",
+ "cat": "Restaurante indio · horno tandoori",
+ "opened": "29 jul 2026",
+ "addr": "Av. Sinforiano Madroñero, 7, 06011 Badajoz",
+ "ig": "",
+ "tagline": "Cocina india tradicional, con el tandoori como protagonista.",
+ "intro": "Restaurante indio abierto el 29 de julio de 2026 en la avenida Sinforiano Madroñero. Carta amplia de currys, platos al horno tandoori, biryanis y opciones vegetarianas.",
+ "logo": "",
+ "logo_style": "",
+ "hero_img": "",
+ "stars": [
+  [
+   "Pollo tikka masala",
+   "Uno de los clásicos de su carta de currys."
+  ],
+  [
+   "Butter chicken y cordero korma",
+   "Currys tradicionales junto a ternera balti."
+  ],
+  [
+   "Del tandoori",
+   "Carnes marinadas y panes naan hechos en horno de arcilla."
+  ],
+  [
+   "Vegetarianos",
+   "Palak paneer, chana masala, malai kofta y vegetable balti."
+  ]
+ ],
+ "zones": [
+  [
+   "La sala",
+   "Cocina india tradicional para comer sin prisas."
+  ],
+  [
+   "Para compartir",
+   "Menús para compartir y más de cien platos en carta."
+  ]
+ ],
+ "hours": [
+  [
+   "Todos los días",
+   "12:30 – 16:30 · 19:30 – 00:30"
+  ]
+ ],
+ "hours_note": "Horario según ficha de directorio; confirmar antes de ir.",
+ "reserve": "Reserva por teléfono 632 52 79 11.",
+ "theme": {
+  "bg": "#fdf6ec",
+  "surf": "#ffffff",
+  "ink": "#2a1608",
+  "muted": "#7a5a3a",
+  "line": "#ecdcc4",
+  "acc": "#b3540e",
+  "acc2": "#c9a227",
+  "hero": "#241005",
+  "heroInk": "#f7e8d0"
+ },
+ "font": [
+  "Fraunces",
+  "Inter"
+ ]
+}
